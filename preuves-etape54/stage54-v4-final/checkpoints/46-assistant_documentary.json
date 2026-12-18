@@ -1,0 +1,33 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "clarification_needed",
+    "trace": [],
+    "plan": {
+      "clarification": "Pour la recherche 10-Q, précisez un trimestre Q1, Q2 ou Q3 et une année ; Q4 nécessite une recherche 10-K distincte.",
+      "steps": []
+    },
+    "tool_calls": 0,
+    "model_calls": 0,
+    "reference": [],
+    "numeric_observed": [],
+    "numeric_hits": 0,
+    "numeric_provenance_hits": 0,
+    "numeric_total": 0,
+    "bank_period_match": null,
+    "success": true,
+    "topic_each_bank": null,
+    "research": [],
+    "ms": 1.88,
+    "mode": "clarification",
+    "protocol": "stage54-v4-final",
+    "case": 46,
+    "group": "ambiguity",
+    "question": "Risque de crédit BAC Q4 2025",
+    "strategy": "assistant_documentary",
+    "sequence": 66,
+    "recorded_at_utc": "2026-12-16T20:59:44.935096+00:00",
+    "load_before": null
+  },
+  "digest": "7dc85962ae943899e2cb97ce824af46793046ec45c2968803acabbf680a05aa3"
+}

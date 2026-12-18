@@ -1,0 +1,499 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "completed",
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 2
+      },
+      {
+        "tool": "research_documentary",
+        "status": "completed",
+        "elapsed_ms": 35
+      },
+      {
+        "tool": "research_documentary",
+        "status": "completed",
+        "elapsed_ms": 29
+      }
+    ],
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "C",
+        "MS"
+      ],
+      "intent": "mixed",
+      "quarters": [],
+      "overview": false,
+      "comparison": true,
+      "resolved_question": "Compare total assets and credit risk of C and MS in 2024",
+      "years": [
+        2024
+      ],
+      "metrics": [
+        "total_assets"
+      ],
+      "topics": [
+        "credit risk"
+      ],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Compare total assets and credit risk of C and MS in 2024",
+            "bank": null,
+            "year": null
+          }
+        },
+        {
+          "tool": "research_documentary",
+          "selection_reason": "Mode demandé explicitement par l'utilisateur.",
+          "arguments": {
+            "question": "credit risk",
+            "bank": "C",
+            "year": 2024
+          }
+        },
+        {
+          "tool": "research_documentary",
+          "selection_reason": "Mode demandé explicitement par l'utilisateur.",
+          "arguments": {
+            "question": "credit risk",
+            "bank": "MS",
+            "year": 2024
+          }
+        }
+      ]
+    },
+    "tool_calls": 3,
+    "model_calls": 0,
+    "reference": [
+      {
+        "bank": "C",
+        "year": 2024,
+        "metric": "total_assets",
+        "usd": "2352945000000",
+        "fact": "f-281",
+        "context_id": "c-6",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-281",
+            "context_id": "c-6",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-1171",
+            "context_id": "c-6",
+            "decimals": "-6"
+          }
+        ],
+        "document": "C_2024_000083100125000067.html",
+        "sha256": "636e71aeda499385a346726508bbbb33b352cfd194c802d417828e95950241ec"
+      },
+      {
+        "bank": "MS",
+        "year": 2024,
+        "metric": "total_assets",
+        "usd": "1215071000000",
+        "fact": "f-249",
+        "context_id": "c-18",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-249",
+            "context_id": "c-18",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-6172",
+            "context_id": "c-18",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-6181",
+            "context_id": "c-18",
+            "decimals": "-6"
+          }
+        ],
+        "document": "MS_2024_000089542125000304.html",
+        "sha256": "54384a92916835342ae93a64b5f39af540376b7051c72034033e1be70c8d1044"
+      }
+    ],
+    "numeric_observed": [
+      {
+        "id": "E1",
+        "ticker": "C",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2024",
+        "period_start": null,
+        "period_end": "2024-12-31",
+        "value": "2352945000000",
+        "display": "2 352,95 Md$",
+        "display_exact": "2 352 945 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Assets",
+        "document": "C_2024_000083100125000067.html",
+        "doc_type": "10-K",
+        "accession_number": "0000831001-25-000067",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100125000067/c-20241231.htm",
+        "sha256": "636e71aeda499385a346726508bbbb33b352cfd194c802d417828e95950241ec",
+        "fact_id": "f-281",
+        "context_id": "c-6",
+        "decimals": "-6",
+        "form": "10-K"
+      },
+      {
+        "id": "E2",
+        "ticker": "MS",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2024",
+        "period_start": null,
+        "period_end": "2024-12-31",
+        "value": "1215071000000",
+        "display": "1 215,07 Md$",
+        "display_exact": "1 215 071 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Assets",
+        "document": "MS_2024_000089542125000304.html",
+        "doc_type": "10-K",
+        "accession_number": "0000895421-25-000304",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000304/ms-20241231.htm",
+        "sha256": "54384a92916835342ae93a64b5f39af540376b7051c72034033e1be70c8d1044",
+        "fact_id": "f-249",
+        "context_id": "c-18",
+        "decimals": "-6",
+        "form": "10-K"
+      }
+    ],
+    "numeric_hits": 2,
+    "numeric_provenance_hits": 2,
+    "numeric_total": 2,
+    "bank_period_match": true,
+    "success": true,
+    "topic_each_bank": true,
+    "research": [
+      {
+        "bank": "C",
+        "result": {
+          "plan": {
+            "task": "SEC_DOCUMENT_RESEARCH",
+            "bank": "C",
+            "year": 2024,
+            "requires_sources": true,
+            "allow_estimates": false,
+            "rank_complete_passages": true
+          },
+          "sources": [
+            {
+              "source_id": "S1",
+              "bank": "C",
+              "year": 2024,
+              "document": "C_2024_000083100125000067.html",
+              "accession_number": "0000831001-25-000067",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100125000067/c-20241231.htm",
+              "sha256": "636e71aeda499385a346726508bbbb33b352cfd194c802d417828e95950241ec",
+              "doc_type": "10-K",
+              "chunk_id": 15081,
+              "excerpt": "on to the Executive Management committees listed above, management may establish ad-hoc committees in response to regulatory feedback or to manage additional activities when deemed necessary. The figure below illustrates the reporting lines between the Board and Executive Management committees: 71 CREDIT RISK Overview Credit risk is the risk of loss resulting from the decline in credit quality of a client, customer or counterparty (or downgrade risk) or the failure of a borrower, counterparty, third party or issuer to honor its financial or contractual obligations. For example, credit risk can arise from a deterioration in (i) the operating and financial performance of a borrower or (ii) a decline in the quality or value of any underlying collateral, both of which may also be impacted by adverse changes in macroeconomic, geopolitical, market and other factors. Credit risk is one of the most significant risks Citi faces as an institution (see “Risk Factors—Credit Risks” above). Credit risk arises in many of Citigroup’s business activities, including: • consumer, commercial and corporate lending; • capital markets derivative transactions; • structured finance; and • securities financing transactions (repurchase and reverse repurchase agreements, and securities loaned and borrowed). Credit risk also arises from clearing and settlement activities, when Citi transfers an asset in advance of receiving its counter-value or advances funds to settle a transaction on behalf of a client. Concentration risk, within credit risk, is the risk associated with having credit exposure concentrated within a specific client, industry, region or other category. Citi has an established",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S2",
+              "bank": "C",
+              "year": 2024,
+              "document": "C_2024_000083100125000067.html",
+              "accession_number": "0000831001-25-000067",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100125000067/c-20241231.htm",
+              "sha256": "636e71aeda499385a346726508bbbb33b352cfd194c802d417828e95950241ec",
+              "doc_type": "10-K",
+              "chunk_id": 15082,
+              "excerpt": "tion risk, within credit risk, is the risk associated with having credit exposure concentrated within a specific client, industry, region or other category. Citi has an established framework in place for managing credit risk across all businesses that includes a defined risk appetite, credit limits and credit policies. Citi’s credit risk management framework also includes policies and procedures to manage problem exposures. To manage concentration risk, Citi has in place a framework consisting of industry limits, single-name concentrations for each business and across Citigroup and a specialized product limit framework. Credit exposures are generally reported in notional terms for accrual loans, reflecting the value at which the loans as well as other off-balance sheet commitments are carried on the Consolidated Balance Sheet. Credit exposure arising from capital markets activities is generally expressed as the current mark-to-market, net of margin, reflecting the net value owed to Citi by a given counterparty. Citi’s loans are reported in two categories: corporate and consumer. These categories are classified primarily according to the operating segment, reporting unit and component that manage the loans in addition to the nature of the obligor, with corporate loans generally made for corporate institutional and public sector clients around the world and consumer loans to retail and small business customers. The credit risk associated with Citi’s credit exposures is a function of the idiosyncratic creditworthiness of the obligor, as well as the terms and conditions of the specific obligation. Citi assesses the credit risk associated with its credit exposures on a",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S3",
+              "bank": "C",
+              "year": 2024,
+              "document": "C_2024_000083100125000067.html",
+              "accession_number": "0000831001-25-000067",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100125000067/c-20241231.htm",
+              "sha256": "636e71aeda499385a346726508bbbb33b352cfd194c802d417828e95950241ec",
+              "doc_type": "10-K",
+              "chunk_id": 15069,
+              "excerpt": "d • Enterprise Programs —the key risk management programs performed across the risk management lifecycle for all risk categories. Each of these pillars is underpinned by supporting capabilities covering people, infrastructure and tools that are in place to enable the execution of the ERM Framework. Controls are established to mitigate the risks associated with the execution of these pillars and supporting capabilities. Citi’s approach to risk management requires that its risk-taking be consistent with its risk appetite. Risk appetite is the aggregate level of risk that Citi is willing to tolerate in order to achieve its strategic objectives and business plan. Risk limits and thresholds represent allocations of Citi’s risk appetite to businesses and risk categories. Concentration risks are controlled through a subset of these limits and thresholds. Citi’s risks are generally categorized and summarized as follows: • Credit risk is the risk of loss resulting from the decline in credit quality (or downgrade risk) or failure of a borrower, counterparty, third party or issuer to honor its financial or contractual obligations. • Liquidity risk is the risk that Citi will not be able to efficiently meet both expected and unexpected current and future cash flow and collateral needs without adversely affecting either daily operations or financial conditions of Citi. Risk may be exacerbated by the inability of the Company to access funding sources or monetize assets and the composition of liability funding and liquid assets. • Market risk ( trading and non-trading ): Market risk of trading portfolios is the risk of economic or trading loss arising from changes in the value of Citi’s",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S4",
+              "bank": "C",
+              "year": 2024,
+              "document": "C_2024_000083100125000067.html",
+              "accession_number": "0000831001-25-000067",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100125000067/c-20241231.htm",
+              "sha256": "636e71aeda499385a346726508bbbb33b352cfd194c802d417828e95950241ec",
+              "doc_type": "10-K",
+              "chunk_id": 15540,
+              "excerpt": "closures in this Note. 265 25. CONCENTRATIONS OF CREDIT RISK Concentrations of credit risk exist when changes in economic, industry or geographic factors similarly affect groups of counterparties whose aggregate credit exposure is material in relation to Citigroup’s total credit exposure. Although Citigroup’s portfolio of financial instruments is broadly diversified along industry, product and geographic lines, material transactions are completed with other financial institutions, particularly in the securities trading, derivatives and foreign exchange businesses. In connection with the Company’s efforts to maintain a diversified portfolio, the Company limits its exposure to any one geographic region, country or individual creditor and monitors this exposure on a continuous basis. At December 31, 2024, Citigroup’s most significant concentration of credit risk was in AFS and HTM securities and Trading-related assets (trading securities) (collectively referred to below as “securities exposure”) with the U.S. government and its agencies, foreign governments, and states and municipalities. At December 31, 2024 and 2023, the Company’s securities exposure to the U.S. government and its agencies was $ 493 billion and $ 517 billion; to foreign governments was $ 209 billion and $ 206 billion; and to states and municipalities was $ 11 billion and $ 12 billion, respectively. 266 This page intentionally left blank. 267 26. FAIR VALUE MEASUREMENT ASC 820-10, Fair Value Measurement , defines fair value, establishes a consistent framework for measuring fair value and requires disclosures about fair value measurements. Fair value is defined as the price that would be received to sell an",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S5",
+              "bank": "C",
+              "year": 2024,
+              "document": "C_2024_000083100125000067.html",
+              "accession_number": "0000831001-25-000067",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100125000067/c-20241231.htm",
+              "sha256": "636e71aeda499385a346726508bbbb33b352cfd194c802d417828e95950241ec",
+              "doc_type": "10-K",
+              "chunk_id": 15040,
+              "excerpt": "ber 31, 2024. For additional information on Citi’s corporate and consumer loan portfolios, see “Managing Global Risk—Corporate Credit” and “—Consumer Credit” below. For information on Citi’s credit and country risk, see also each respective business’s results of operations above and “Managing Global Risk—Other Risks—Country Risk” below and Notes 15 and 16. A default by or a significant downgrade in the credit ratings of a borrower or other counterparty, or a decline in the credit quality or value of any underlying collateral, exposes Citi to credit risk. Additionally, despite Citi’s target client strategy, various macroeconomic, geopolitical, market and other factors, among other things, can increase Citi’s credit risk and credit costs, particularly for vulnerable sectors, industries or countries (see the macroeconomic challenges and uncertainties and co-branding and private label credit card risk factors above and the emerging markets risk factor below). For example, a weakening of economic conditions can adversely affect borrowers’ ability to repay their obligations, as well as result in Citi being unable to liquidate the collateral it holds or forced to liquidate the collateral at prices that do not cover the full amount owed to Citi. Citi is also a member of various central clearing counterparties and could incur financial losses as a result of defaults by other clearing members due to the requirements of clearing members to share losses. Additionally, due to the interconnectedness among financial institutions, concerns about the creditworthiness of or defaults by a financial institution could spread to other financial market participants and result in market-wide",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S6",
+              "bank": "C",
+              "year": 2024,
+              "document": "C_2024_000083100125000067.html",
+              "accession_number": "0000831001-25-000067",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100125000067/c-20241231.htm",
+              "sha256": "636e71aeda499385a346726508bbbb33b352cfd194c802d417828e95950241ec",
+              "doc_type": "10-K",
+              "chunk_id": 15083,
+              "excerpt": "iosyncratic creditworthiness of the obligor, as well as the terms and conditions of the specific obligation. Citi assesses the credit risk associated with its credit exposures on a regular basis through its allowance for credit losses (ACL) process (see “Significant Accounting Policies and Significant Estimates—Allowance for Credit Losses” below and Notes 1 and 16), as well as through regular stress testing at the company, business, geography and product levels. These stress-testing processes typically estimate potential incremental credit costs that would occur as a result of either downgrades in the credit quality or defaults of the obligors or counterparties. See Notes 15 and 16 for additional information on Citi’s credit risk management. Loans The table below details the average loans, by segment and/or business, and the total Citigroup end-of-period loans for each of the periods indicated: In billions of dollars 4Q24 3Q24 4Q23 Services $ 87 $ 87 $ 83 Markets 122 119 115 Banking 84 88 89 Wealth 148 150 150 USPB Branded Cards $ 113 $ 111 $ 107 Retail Services 52 51 52 Retail Banking 51 48 43 Total USPB $ 216 $ 210 $ 202 All Other $ 31 $ 33 $ 36 Total Citigroup loans (AVG) $ 688 $ 687 $ 675 Total Citigroup loans (EOP) $ 694 $ 689 $ 689 On an average basis, loans increased 2% year-over-year and were relatively unchanged sequentially. The year-over-year increase was largely due to growth in USPB , Markets and Services . As of the fourth quarter of 2024, average loans for: • Services increased 5% year-over-year, primarily driven by strong demand in TTS for export and agency finance, as well as working capital loans. • Markets increased 6% year-over-year, largely driven by",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            }
+          ],
+          "agent_trace": [
+            {
+              "agent": "PlannerAgent",
+              "status": "done"
+            },
+            {
+              "agent": "RetrievalAgent",
+              "status": "done",
+              "retrieved": 6
+            }
+          ],
+          "execution_mode": "documentary",
+          "warning": "Recherche documentaire sans LLM ni vérification d'affirmation ; les extraits peuvent être incomplets. La correspondance textuelle ne garantit pas leur pertinence sémantique.",
+          "llm_error": null,
+          "status": "documentary_retrieval",
+          "answer": "Passages documentaires récupérés, à examiner dans leur contexte :\n\n[SEC:S1] Concentration risk, within credit risk, is the risk associated with having credit exposure concentrated within a specific client, industry, region or other category.\n\n[SEC:S2] Citi’s credit risk management framework also includes policies and procedures to manage problem exposures.\n\n[SEC:S3] Citi’s risks are generally categorized and summarized as follows: • Credit risk is the risk of loss resulting from the decline in credit quality (or downgrade risk) or failure of a borrower, counterparty, third party or issuer to honor its financial or contractual obligations.",
+          "claims": [],
+          "verification": {
+            "passed": null,
+            "reason": "NO_CLAIMS_TO_VERIFY"
+          }
+        },
+        "checks": {
+          "bank_match": true,
+          "year_match": true,
+          "document_identity_match": true,
+          "accession_match": true,
+          "sha256_match": true,
+          "provenance_match": true,
+          "passage_authentic": true,
+          "bank_period_match": true,
+          "passages": 6,
+          "source_ids_unique": true,
+          "citations": 3,
+          "resolved_references": 3,
+          "citation_resolution": true,
+          "citations_valid": 3,
+          "topic_hits": 3,
+          "topic_match": true,
+          "displayed_quotes_valid": 3,
+          "displayed_quotes_authentic": true,
+          "unmatched_quotes": 0,
+          "claims_aligned": true,
+          "documentary_pass": true
+        }
+      },
+      {
+        "bank": "MS",
+        "result": {
+          "plan": {
+            "task": "SEC_DOCUMENT_RESEARCH",
+            "bank": "MS",
+            "year": 2024,
+            "requires_sources": true,
+            "allow_estimates": false,
+            "rank_complete_passages": true
+          },
+          "sources": [
+            {
+              "source_id": "S1",
+              "bank": "MS",
+              "year": 2024,
+              "document": "MS_2024_000089542125000304.html",
+              "accession_number": "0000895421-25-000304",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000304/ms-20241231.htm",
+              "sha256": "54384a92916835342ae93a64b5f39af540376b7051c72034033e1be70c8d1044",
+              "doc_type": "10-K",
+              "chunk_id": 23011,
+              "excerpt": "various types of collateral, including marketable securities, private investments, commercial real estate and other financial assets; • single-family residential mortgage loans in conforming, non-conforming or HELOC form, primarily to existing Wealth Management clients; and • employee loans granted primarily to recruit certain Wealth Management representatives. Monitoring and Control The Credit Risk Management Department (“CRM”) establishes Firmwide practices to evaluate, monitor and control credit risk at the transaction, obligor and portfolio levels. The CRM approves extensions of credit, evaluates the creditworthiness of the counterparties and borrowers on a regular basis, and helps ensure that credit exposure is actively monitored and managed. The evaluation of counterparties and borrowers includes an assessment of the probability that an obligor will default on its financial obligations and any losses that may occur when an obligor defaults. In addition, credit risk exposure is actively managed by credit professionals and committees within the CRM and through various risk committees, whose membership includes individuals from the CRM. A comprehensive and global Credit Limits Framework is utilized to manage credit risk levels across the Firm. The Credit Limits Framework is calibrated within our risk December 2024 Form 10-K 62 Table of Contents Risk Disclosures tolerance and includes single-name limits and portfolio concentration limits by country, industry and product type. The CRM helps ensure timely and transparent communication of material credit risks, compliance with established limits and escalation of risk concentrations to appropriate senior management. The",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S2",
+              "bank": "MS",
+              "year": 2024,
+              "document": "MS_2024_000089542125000304.html",
+              "accession_number": "0000895421-25-000304",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000304/ms-20241231.htm",
+              "sha256": "54384a92916835342ae93a64b5f39af540376b7051c72034033e1be70c8d1044",
+              "doc_type": "10-K",
+              "chunk_id": 23036,
+              "excerpt": "86 22 23 Exposure before hedges 3,399 194 (333) (36) 1,726 Hedges 3 (35) (8) — — (29) Net exposure $ 3,364 $ 186 $ (333) $ (36) $ 1,697 Non-sovereign Net inventory 1 $ 118 $ 551 $ 365 $ 607 $ 281 Net counterparty exposure 2 842 479 701 1,106 753 Loans — 1,855 1,958 461 39 Lending commitments — 1,167 1,472 1,717 1,062 Exposure before hedges 960 4,052 4,496 3,891 2,135 Hedges 3 (35) (272) (448) (154) (348) Net exposure $ 925 $ 3,780 $ 4,048 $ 3,737 $ 1,787 Total net exposure $ 4,289 $ 3,966 $ 3,715 $ 3,701 $ 3,484 1. Net inventory represents exposure to both long and short single-name and index positions (i.e . , bonds and equities at fair value and CDS based on a notional amount assuming zero recovery adjusted for the fair value of any receivable or payable). 2. Net counterparty exposure (e.g, repurchase transactions, securities lending and OTC derivatives) is net of the benefit of collateral received and also is net by counterparty when legally enforceable master netting agreements are in place. For more information, see “Additional Information—Top 10 Non-U.S. Country Exposures” herein. 3. Amounts represent net CDS hedges (purchased and sold) on net counterparty exposure and lending executed by trading desks responsible for hedging counterparty and lending credit risk exposures. Amounts are based on the CDS notional amount assuming zero recovery adjusted for the fair value of any receivable or payable. For further description of the contractual terms for purchased credit protection and whether they may limit the effectiveness of our hedges, see “Quantitative and Qualitative Disclosures about Risk—Credit Risk—Derivatives\" herein. December 2024 Form 10-K 70 Table of",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S3",
+              "bank": "MS",
+              "year": 2024,
+              "document": "MS_2024_000089542125000304.html",
+              "accession_number": "0000895421-25-000304",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000304/ms-20241231.htm",
+              "sha256": "54384a92916835342ae93a64b5f39af540376b7051c72034033e1be70c8d1044",
+              "doc_type": "10-K",
+              "chunk_id": 23012,
+              "excerpt": "ensure timely and transparent communication of material credit risks, compliance with established limits and escalation of risk concentrations to appropriate senior management. The CRM also works closely with the Market Risk Department and applicable business units to monitor risk exposures and to perform stress tests to identify, analyze and control credit risk concentrations arising from lending and trading activities. The stress tests shock market factors (e.g . , interest rates, commodity prices, credit spreads), risk parameters (e.g. , probability of default and loss given default), recovery rates and expected losses in order to assess the impact of stresses on exposures, profit and loss, and our capital position. Stress tests are conducted in accordance with our established policies and procedures. Credit Evaluation The evaluation of corporate and institutional counterparties and borrowers includes assigning credit ratings, which reflect an assessment of an obligor’s probability of default and loss given default. Credit evaluations typically involve the assessment of financial statements; leverage; liquidity; capital strength; asset composition and quality; market capitalization; access to capital markets; adequacy of collateral, if applicable; and, in the case of certain loans, cash flow projections and debt service requirements. The CRM also evaluates strategy, market position, industry dynamics, exposure to changes in international trade policies and supply chain constraints, management and other factors such as country risks and legal and contingent risks that could affect the obligor’s risk profile. Additionally, the CRM evaluates the relative position of our",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S4",
+              "bank": "MS",
+              "year": 2024,
+              "document": "MS_2024_000089542125000304.html",
+              "accession_number": "0000895421-25-000304",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000304/ms-20241231.htm",
+              "sha256": "54384a92916835342ae93a64b5f39af540376b7051c72034033e1be70c8d1044",
+              "doc_type": "10-K",
+              "chunk_id": 22991,
+              "excerpt": "Officer and Chief Administrative Officer. The Head of Non-Financial Risk oversees the compliance, financial crimes and operational risk management functions; independently reviews non-financial risks, including compliance (including conduct), financial crimes, and operational (including cybersecurity) risks, as well as material regulatory risks; and reviews results of risk management processes with the Board, the BAC, the BOTC, the BRC, and the CMDS Committee, as appropriate. The Head of Non-Financial Risk also reports to the Chief Risk Officer as part of his oversight of the ERM Framework. Independent Risk Management Functions The Financial Risk Management functions (Market Risk, Credit Risk, Model Risk and Liquidity Risk Management Departments) and Non-Financial Risk Management functions (Compliance, Global Financial Crimes, and Operational Risk Departments) are independent of our business units and report to the Chief Risk Officer and Head of Non-Financial Risk, respectively. These functions assist senior management and the FRC in monitoring and controlling our risk through a number of control processes. Each function maintains its own risk governance structure with specified individuals and committees responsible for aspects of managing risk. Further discussion about the responsibilities of the risk management functions may be found under “Market Risk,” “Credit Risk,” “Operational Risk,” “Model Risk,” “Liquidity Risk,” and “Legal, Regulatory and Compliance Risk” herein. Support and Control Functions Our support and control groups include, but are not limited to, Legal, the Finance Division, the Technology Division (“Technology”), the Operations Division",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S5",
+              "bank": "MS",
+              "year": 2024,
+              "document": "MS_2024_000089542125000304.html",
+              "accession_number": "0000895421-25-000304",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000304/ms-20241231.htm",
+              "sha256": "54384a92916835342ae93a64b5f39af540376b7051c72034033e1be70c8d1044",
+              "doc_type": "10-K",
+              "chunk_id": 23014,
+              "excerpt": "on on the allowance for credit losses, see Notes 2 and 9 to the financial statements. Risk Mitigation We may seek to mitigate credit risk from our lending and trading activities in multiple ways, including collateral provisions, guarantees and hedges. At the transaction level, we seek to mitigate risk through management of key risk elements such as size, tenor, financial covenants, seniority and collateral. We actively hedge our lending and derivatives exposures. Hedging activities consist of the purchase, sale or transfer of positions in related securities and financial instruments, including a variety of derivative products (e.g., futures, forwards, swaps and options). Additionally, we may sell, assign or syndicate loans and lending commitments to other financial institutions in the primary and secondary loan markets. In connection with our derivatives trading activities, we generally enter into master netting agreements and collateral arrangements with counterparties. These agreements provide us with the ability to demand collateral, as well as to liquidate collateral and offset receivables and payables covered under the same master agreement in the event of a counterparty default. A collateral management group monitors collateral levels against requirements and oversees the administration of the collateral function. See Note 8 to the financial statements for additional information about our collateralized transactions. Loans and Lending Commitments At December 31, 2024 $ in millions HFI HFS FVO 1 Total Institutional Securities: Corporate $ 6,889 $ 9,183 $ — $ 16,072 Secured lending facilities 48,842 2,507 — 51,349 Commercial and Residential real estate 8,412 628",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S6",
+              "bank": "MS",
+              "year": 2024,
+              "document": "MS_2024_000089542125000304.html",
+              "accession_number": "0000895421-25-000304",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000304/ms-20241231.htm",
+              "sha256": "54384a92916835342ae93a64b5f39af540376b7051c72034033e1be70c8d1044",
+              "doc_type": "10-K",
+              "chunk_id": 23086,
+              "excerpt": "in foreign operations at the spot rate is reported within AOCI. The forward points on the hedging instruments are excluded from hedge effectiveness testing and changes in the fair value of this excluded component are recorded currently in Interest income. Cash Flow Hedges—Interest Rate Risk The Firm’s designated cash flow hedges consist of interest rate derivatives designated as hedges of variability in forecasted cash flows from floating-rate assets due to changes in the contractually specified interest rates. The Firm uses regression analysis to perform an ongoing prospective and retrospective assessment of the effectiveness of these hedging relationships. The objective of this strategy is to hedge the risk of changes in the hedged item’s cash flows attributable to changes in the contractually specified interest rate. For qualifying cash flow hedges of contractually specified interest rates, changes in the fair value of the derivative are recorded in OCI and subsequently reclassified to earnings in the same periods when the hedged item affects earnings. If cash flow hedge accounting is discontinued, AOCI is released into earnings immediately if the cash flow of the hedged item is probable of not occurring. Otherwise the amount in AOCI is released into earnings as the forecasted transaction affects earnings. Other Hedges In addition to hedges that are designated and qualify for hedge accounting, the Firm uses derivatives to economically hedge credit risk associated with certain held-for-sale and held-for-investment corporate loans and lending commitments, and the related gains and losses are reported within Other revenues in the income statement. For further",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            }
+          ],
+          "agent_trace": [
+            {
+              "agent": "PlannerAgent",
+              "status": "done"
+            },
+            {
+              "agent": "RetrievalAgent",
+              "status": "done",
+              "retrieved": 6
+            }
+          ],
+          "execution_mode": "documentary",
+          "warning": "Recherche documentaire sans LLM ni vérification d'affirmation ; les extraits peuvent être incomplets. La correspondance textuelle ne garantit pas leur pertinence sémantique.",
+          "llm_error": null,
+          "status": "documentary_retrieval",
+          "answer": "Passages documentaires récupérés, à examiner dans leur contexte :\n\n[SEC:S1] Monitoring and Control The Credit Risk Management Department (“CRM”) establishes Firmwide practices to evaluate, monitor and control credit risk at the transaction, obligor and portfolio levels.\n\n[SEC:S2] Amounts represent net CDS hedges (purchased and sold) on net counterparty exposure and lending executed by trading desks responsible for hedging counterparty and lending credit risk exposures.\n\n[SEC:S3] The CRM also works closely with the Market Risk Department and applicable business units to monitor risk exposures and to perform stress tests to identify, analyze and control credit risk concentrations arising from lending and trading activities.",
+          "claims": [],
+          "verification": {
+            "passed": null,
+            "reason": "NO_CLAIMS_TO_VERIFY"
+          }
+        },
+        "checks": {
+          "bank_match": true,
+          "year_match": true,
+          "document_identity_match": true,
+          "accession_match": true,
+          "sha256_match": true,
+          "provenance_match": true,
+          "passage_authentic": true,
+          "bank_period_match": true,
+          "passages": 6,
+          "source_ids_unique": true,
+          "citations": 3,
+          "resolved_references": 3,
+          "citation_resolution": true,
+          "citations_valid": 3,
+          "topic_hits": 3,
+          "topic_match": true,
+          "displayed_quotes_valid": 3,
+          "displayed_quotes_authentic": true,
+          "unmatched_quotes": 0,
+          "claims_aligned": true,
+          "documentary_pass": true
+        }
+      }
+    ],
+    "ms": 72.88,
+    "mode": "deterministic_and_extractive",
+    "protocol": "stage54-v4-final",
+    "case": 37,
+    "group": "mixed",
+    "question": "Compare total assets and credit risk of C and MS in 2024",
+    "strategy": "assistant_documentary",
+    "sequence": 57,
+    "recorded_at_utc": "2026-12-16T20:59:44.718091+00:00",
+    "load_before": null
+  },
+  "digest": "df142b2a94394b76752029577199152066bd109bed3e7f7f5cb4992c6f1cc68c"
+}

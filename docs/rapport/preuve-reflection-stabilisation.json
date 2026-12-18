@@ -1,0 +1,625 @@
+[
+  {
+    "case": 7,
+    "question": "What does BAC report about liquidity risk in 2024?",
+    "status": "generated_grounded_checks_passed",
+    "answer": "Extrait SEC : « We provide centralized funding and liquidity management through a variety of activities, including monitoring of 53 Bank of America established limits and liquidity risk appetites, reviews of liquidity risk management controls and production, and reviews of regulatory and internally defined liquidity risk metrics. » [SEC:S1]",
+    "trace": [
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 1
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "rejected",
+        "attempt": 1,
+        "reason": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S1",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 1,
+            "source_id": "S2",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 2,
+            "source_id": "S3",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          }
+        ]
+      },
+      {
+        "agent": "Reflection",
+        "status": "revised_request",
+        "attempt": 2,
+        "feedback_source": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S1",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 1,
+            "source_id": "S2",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 2,
+            "source_id": "S3",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          }
+        ],
+        "action": "request_corrected_claims"
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 2
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "passed",
+        "attempt": 2,
+        "reason": "EVIDENCE_CHECKS_PASSED",
+        "rejected_claims": []
+      },
+      {
+        "agent": "CitationDisplayGuard",
+        "status": "passed",
+        "attempt": 2,
+        "discarded": 0,
+        "rejected_claims": []
+      }
+    ],
+    "model": "llama3.2:3b",
+    "verification": {
+      "passed": true,
+      "valid_claims": 1,
+      "rejected_claims": [],
+      "partial": false,
+      "reason": "EVIDENCE_CHECKS_PASSED",
+      "warning": "Citations et chiffres contrôlés textuellement ; pas de validation sémantique ou financière indépendante."
+    },
+    "bank_period_match": true,
+    "sources": [
+      {
+        "source_id": "S1",
+        "bank": "BAC",
+        "year": 2024,
+        "document": "BAC_2024_000007085825000139.html",
+        "accession_number": "0000070858-25-000139",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000139/bac-20241231.htm",
+        "sha256": "877139afcf546ba36f10b441336e1a457fc81a389cd46eeb78674f1c51197629",
+        "doc_type": "10-K",
+        "chunk_id": 7323,
+        "excerpt": "ility to monitor liquidity requirements, maximizes access to funding sources, minimizes borrowing costs and facilitates timely responses to liquidity events. We provide centralized funding and liquidity management through a variety of activities, including monitoring of 53 Bank of America established limits and liquidity risk appetites, reviews of liquidity risk management controls and production, and reviews of regulatory and internally defined liquidity risk metrics. In addition, GRM provides oversight of centralized liquidity and funding management as well as oversight of liquidity management across FLUs and legal entities. GRM oversees the liquidity risk management governance structure, establishes liquidity risk policies, reports and monitors liquidity risk limits and provides review and challenge of the Corporation's liquidity risk management processes. The Board, its risk committee and various management committees oversee the Corporation’s liquidity activities and risk governance. The Board and/or ERC approve our liquidity risk policy, Financial Contingency and Recovery Plan and liquidity risk appetite limits. Management committees responsible for liquidity governance include the Corporation’s Management Risk Committee, Asset and Liability Governance Committee, Liquidity Risk Committee and Asset and Liability Management Investment Committee. For more information, see Managing Risk on page 45. Under this governance framework, we developed certain funding and liquidity risk management practices which include: maintaining liquidity at Bank of America Corporation (Parent) and selected subsidiaries, including our bank subsidiaries and other regulated entities;",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S2",
+        "bank": "BAC",
+        "year": 2024,
+        "document": "BAC_2024_000007085825000139.html",
+        "accession_number": "0000070858-25-000139",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000139/bac-20241231.htm",
+        "sha256": "877139afcf546ba36f10b441336e1a457fc81a389cd46eeb78674f1c51197629",
+        "doc_type": "10-K",
+        "chunk_id": 7322,
+        "excerpt": "t. The entities are also registered as swap dealers with the CFTC and met applicable capital requirements at December 31, 2024. Liquidity Risk Funding and Liquidity Risk Management Our primary liquidity risk management objective is to meet expected or unexpected cash flow and collateral requirements, including payments under long-term debt agreements, commitments to extend credit and customer deposit withdrawals, while continuing to support our businesses and customers under a range of economic conditions. To achieve that objective, we analyze and monitor our liquidity risk under expected and stressed conditions, maintain liquidity and access to diverse funding sources, including our stable deposit base, and seek to align liquidity-related incentives and risks. These liquidity risk management practices have allowed us to effectively manage market fluctuations from the elevated interest rate environment, inflationary pressures and changes in the macroeconomic environment. We define liquidity as readily available assets, limited to cash and high-quality, liquid, unencumbered securities that we can use to meet our contractual and contingent financial obligations as they arise. We manage our liquidity position through line-of-business and ALM activities, as well as through our legal entity funding strategy, on both a forward and current (including intraday) basis under both expected and stressed conditions. We believe that a centralized approach to funding and liquidity management enhances our ability to monitor liquidity requirements, maximizes access to funding sources, minimizes borrowing costs and facilitates timely responses to liquidity events. We provide centralized",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S3",
+        "bank": "BAC",
+        "year": 2024,
+        "document": "BAC_2024_000007085825000139.html",
+        "accession_number": "0000070858-25-000139",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000139/bac-20241231.htm",
+        "sha256": "877139afcf546ba36f10b441336e1a457fc81a389cd46eeb78674f1c51197629",
+        "doc_type": "10-K",
+        "chunk_id": 7389,
+        "excerpt": "ups of issuers. Our portfolio is exposed to issuer credit risk where the value of an asset may be adversely impacted by changes in the levels of credit spreads, by credit migration or by defaults. Hedging instruments used to mitigate this risk include bonds, CDS and other credit fixed-income instruments. Market Liquidity Risk Market liquidity risk represents the risk that the level of expected market activity changes dramatically and, in certain cases, may even cease. This exposes us to the risk that we will not be able to transact business and execute trades in an orderly manner which may impact our results. This impact could be further exacerbated if expected hedging or pricing correlations are compromised by disproportionate demand or lack of demand for certain instruments. We utilize various risk mitigating techniques as discussed in more detail in Trading Risk Management. Trading Risk Management To evaluate risks in our trading activities, we focus on the actual and potential volatility of revenues generated by individual positions as well as portfolios of positions. Various techniques and procedures are utilized to enable the most complete understanding of these risks. Quantitative measures of market risk are evaluated on a daily basis from a single position to the portfolio of the Corporation. These measures include sensitivities of positions to various market risk factors, such as the potential impact on revenue from a one basis point change in interest rates, and statistical measures utilizing both actual and hypothetical market moves, such as VaR and stress testing. Periods of extreme market stress influence the reliability of these techniques to varying",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S4",
+        "bank": "BAC",
+        "year": 2024,
+        "document": "BAC_2024_000007085825000139.html",
+        "accession_number": "0000070858-25-000139",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000139/bac-20241231.htm",
+        "sha256": "877139afcf546ba36f10b441336e1a457fc81a389cd46eeb78674f1c51197629",
+        "doc_type": "10-K",
+        "chunk_id": 7253,
+        "excerpt": "d agency securities, mortgage-backed securities (MBS), principally agency MBS, non-U.S. bonds, corporate bonds and municipal debt. We reinvest cash in the debt securities portfolio primarily to manage interest rate and liquidity risk. Debt securities increased $45.9 billion primarily due to investment of excess cash from higher deposits. For more information on debt securities, see Note 4 – Securities to the Consolidated Financial Statements. Loans and Leases Loans and leases increased $42.1 billion primarily driven by growth in commercial loans. For more information on the loan portfolio, see Credit Risk Management on page 58. Allowance for Loan and Lease Losses The allowance for loan and lease losses decreased $102 million primarily due to a reserve release in our commercial portfolio due to a favorable macroeconomic environment and reduced exposure in our commercial real estate portfolio. For more information, see Allowance for Credit Losses on page 72. All Other Assets All other assets increased $5.1 billion primarily driven by activity within Global Markets . Liabilities At December 31, 2024, total liabilities were approximately $3.0 trillion, up $77.5 billion from December 31, 2023, primarily due to higher federal funds purchased and securities loaned or sold under agreements to repurchase, deposits, and short-term borrowings, partially offset by lower long-term debt. Deposits Deposits increased $41.6 billion primarily driven by growth in commercial client balances and time deposits. Federal Funds Purchased and Securities Loaned or Sold Under Agreements to Repurchase Federal funds transactions involve borrowing reserve balances on a short-term basis. Securities",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S5",
+        "bank": "BAC",
+        "year": 2024,
+        "document": "BAC_2024_000007085825000139.html",
+        "accession_number": "0000070858-25-000139",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000139/bac-20241231.htm",
+        "sha256": "877139afcf546ba36f10b441336e1a457fc81a389cd46eeb78674f1c51197629",
+        "doc_type": "10-K",
+        "chunk_id": 7339,
+        "excerpt": "those agreements may require us to provide additional collateral, or to terminate these contracts or agreements, which could cause us to sustain losses and/or adversely impact our liquidity. If the short-term credit ratings of our Parent, bank or broker-dealer subsidiaries were downgraded by one or more levels, the potential loss of access to short-term funding sources such as repo financing and the effect on our incremental cost of funds could be material. While certain potential impacts are contractual and quantifiable, the full scope of the consequences of a credit rating downgrade to a financial institution is inherently uncertain, as it depends upon numerous dynamic, complex and inter-related factors and assumptions, including whether any downgrade of a company’s long-term credit ratings precipitates downgrades to its short-term credit ratings, and assumptions about the potential behaviors of various customers, investors and counterparties. For more information on potential impacts of credit rating downgrades, see Liquidity Risk – Liquidity Stress Analysis on page 55. For more information on additional collateral and termination payments that could be required in connection with certain over- the-counter derivative contracts and other trading agreements in the event of a credit rating downgrade, see Note 3 – Derivatives to the Consolidated Financial Statements and Item 1A. Risk Factors. Common Stock Dividends For a summary of our declared quarterly cash dividends on common stock during 2024 and through February 25, 2025, see Note 13 – Shareholders’ Equity to the Consolidated Financial Statements. Finance Subsidiary Issuers and Parent Guarantor BofA Finance LLC, a",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S6",
+        "bank": "BAC",
+        "year": 2024,
+        "document": "BAC_2024_000007085825000139.html",
+        "accession_number": "0000070858-25-000139",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000139/bac-20241231.htm",
+        "sha256": "877139afcf546ba36f10b441336e1a457fc81a389cd46eeb78674f1c51197629",
+        "doc_type": "10-K",
+        "chunk_id": 7342,
+        "excerpt": "ally all of its assets to one or more direct or indirect majority-owned subsidiaries, under the indenture governing the Guaranteed Notes, the subsidiary or subsidiaries will not be required to assume the Corporation’s obligations under its guarantee of the Guaranteed Notes. For more information on factors that may affect payments to holders of the Guaranteed Securities, see Liquidity Risk – NB Holdings Corporation in this section, Item 1. Business – Insolvency and the Orderly Liquidation Authority on page 6 and Item 1A. Risk Factors – Liquidity on page 9. Representations and Warranties Obligations For information on representations and warranties obligations in connection with the sale of mortgage loans, see Note 12 – Commitments and Contingencies to the Consolidated Financial Statements. Credit Risk Management Credit risk is the risk of loss arising from the inability or failure of a borrower or counterparty to meet its obligations. Credit risk can also arise from operational failures that result in an erroneous advance, commitment or investment of funds. We define the credit exposure to a borrower or counterparty as the loss potential arising from all product classifications including loans and leases, deposit overdrafts, derivatives, assets held-for-sale and unfunded lending commitments, which include loan commitments, letters of credit and financial guarantees. Derivative positions are recorded at fair value, and assets held-for-sale are recorded at either fair value or the lower of cost or fair value. Certain loans and unfunded commitments are accounted for under the fair value option. Credit risk for categories of assets carried at fair value is not accounted for",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "We provide centralized funding and liquidity management through a variety of activities, including monitoring of 53 Bank of America established limits and liquidity risk appetites, reviews of liquidity risk management controls and production, and reviews of regulatory and internally defined liquidity risk metrics.",
+        "evidence_quote": "We provide centralized funding and liquidity management through a variety of activities, including monitoring of 53 Bank of America established limits and liquidity risk appetites, reviews of liquidity risk management controls and production, and reviews of regulatory and internally defined liquidity risk metrics.",
+        "source_id": "S1",
+        "quote_start": 158,
+        "quote_end": 473
+      }
+    ],
+    "citation_references": 1,
+    "resolved_references": 1,
+    "verified_citations": true,
+    "fallback": false,
+    "corrected": true,
+    "tool_calls": 1,
+    "model_calls": 2
+  },
+  {
+    "case": 8,
+    "question": "What does GS report about market risk in 2023?",
+    "status": "extractive_fallback",
+    "answer": "Les affirmations générées n'ont pas passé tous les contrôles. Extraits SEC à consulter, sans synthèse financière vérifiée :\n\n[SEC:S1] Managers in revenue-producing units, Treasury and Market Risk discuss market information, positions and estimated loss scenarios on an ongoing basis.\n\n[SEC:S2] Goldman Sachs 2023 Form 10-K 103 THE GOLDMAN SACHS GROUP, INC. AND SUBSIDIARIES Management’s Discussion and Analysis Market Risk Management Overview Market risk is the risk of an adverse impact to our earnings due to changes in market conditions.\n\n[SEC:S3] The table below presents certain assets and liabilities accounted for at fair value or accounted for at the lower of cost or fair value in our consolidated balance sheets and the market risk measures used to assess those assets and liabilities.",
+    "trace": [
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 1
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "passed",
+        "attempt": 1,
+        "reason": "EVIDENCE_CHECKS_PASSED",
+        "rejected_claims": [
+          {
+            "claim_index": 1,
+            "source_id": "S2",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 2,
+            "source_id": "S3",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          }
+        ]
+      },
+      {
+        "agent": "CitationDisplayGuard",
+        "status": "rejected",
+        "attempt": 1,
+        "discarded": 1,
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S2",
+            "stage": "CitationDisplayGuard",
+            "reason": "NO_COMPLETE_VERBATIM_SENTENCE"
+          }
+        ]
+      },
+      {
+        "agent": "Reflection",
+        "status": "revised_request",
+        "attempt": 2,
+        "feedback_source": "NO_COMPLETE_VERBATIM_SENTENCE",
+        "rejected_claims": [
+          {
+            "claim_index": 1,
+            "source_id": "S2",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 2,
+            "source_id": "S3",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 0,
+            "source_id": "S2",
+            "stage": "CitationDisplayGuard",
+            "reason": "NO_COMPLETE_VERBATIM_SENTENCE"
+          }
+        ],
+        "action": "request_corrected_claims"
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 2
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "passed",
+        "attempt": 2,
+        "reason": "EVIDENCE_CHECKS_PASSED",
+        "rejected_claims": []
+      },
+      {
+        "agent": "CitationDisplayGuard",
+        "status": "rejected",
+        "attempt": 2,
+        "discarded": 1,
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S2",
+            "stage": "CitationDisplayGuard",
+            "reason": "NO_COMPLETE_VERBATIM_SENTENCE"
+          }
+        ]
+      }
+    ],
+    "model": "llama3.2:3b",
+    "verification": {
+      "passed": false,
+      "valid_claims": 0,
+      "rejected_claims": [
+        {
+          "claim_index": 0,
+          "source_id": "S2",
+          "stage": "CitationDisplayGuard",
+          "reason": "NO_COMPLETE_VERBATIM_SENTENCE"
+        }
+      ],
+      "partial": false,
+      "reason": "NO_COMPLETE_VERBATIM_SENTENCE",
+      "warning": "Citations et chiffres contrôlés textuellement ; pas de validation sémantique ou financière indépendante.",
+      "verification_valid_claims": 1,
+      "display_guard_discarded": 1
+    },
+    "bank_period_match": true,
+    "sources": [
+      {
+        "source_id": "S1",
+        "bank": "GS",
+        "year": 2023,
+        "document": "GS_2023_000088698224000006.html",
+        "accession_number": "0000886982-24-000006",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698224000006/gs-20231231.htm",
+        "sha256": "8b510580fbc3fd3f3e9415fc22f6a6d9f3af64715b746d921396cfda3fac9b1f",
+        "doc_type": "10-K",
+        "chunk_id": 18912,
+        "excerpt": "cer, has primary responsibility for assessing, monitoring and managing our market risk through firmwide oversight across our global businesses. Managers in revenue-producing units, Treasury and Market Risk discuss market information, positions and estimated loss scenarios on an ongoing basis. Managers in revenue-producing units and Treasury are accountable for managing risk within prescribed limits. These managers have in-depth knowledge of their positions, markets and the instruments available to hedge their exposures. Market Risk Management Process Our process for managing market risk includes the critical components of our risk management framework described in the “Overview and Structure of Risk Management,” as well as the following: • Monitoring compliance with established market risk limits and reporting our exposures; • Diversifying exposures; • Controlling position sizes; and • Evaluating mitigants, such as economic hedges in related securities or derivatives. Our market risk management systems enable us to perform an independent calculation of Value-at-Risk (VaR), Earnings-at-Risk (EaR) and other stress measures, capture risk measures at individual position levels, attribute risk measures to individual risk factors of each position, report many different views of the risk measures (e.g., by desk, business, product type or entity) and produce ad hoc analyses in a timely manner. Risk Measures We produce risk measures and monitor them against established market risk limits. These measures reflect an extensive range of scenarios and the results are aggregated at product, business and firmwide levels. We use a variety of risk measures to estimate the size of",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S2",
+        "bank": "GS",
+        "year": 2023,
+        "document": "GS_2023_000088698224000006.html",
+        "accession_number": "0000886982-24-000006",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698224000006/gs-20231231.htm",
+        "sha256": "8b510580fbc3fd3f3e9415fc22f6a6d9f3af64715b746d921396cfda3fac9b1f",
+        "doc_type": "10-K",
+        "chunk_id": 18911,
+        "excerpt": "ns” in our Annual Report on Form 10-K for the year ended December 31, 2022 . Goldman Sachs 2023 Form 10-K 103 THE GOLDMAN SACHS GROUP, INC. AND SUBSIDIARIES Management’s Discussion and Analysis Market Risk Management Overview Market risk is the risk of an adverse impact to our earnings due to changes in market conditions. Our assets and liabilities that give rise to market risk primarily include positions held for market making for our clients and for our investing and financing activities, and these positions change based on client demands and our investment opportunities. We employ a variety of risk measures, each described in the respective sections below, to monitor market risk. Categories of market risk include the following: • Interest rate risk: results from exposures to changes in the level, slope and curvature of yield curves, the volatilities of interest rates, prepayment speeds and credit spreads; • Equity price risk: results from exposures to changes in prices and volatilities of individual equities, baskets of equities and equity indices; • Currency rate risk: results from exposures to changes in spot prices, forward prices and volatilities of currency rates; and • Commodity price risk: results from exposures to changes in spot prices, forward prices and volatilities of commodities, such as crude oil, petroleum products, natural gas, electricity, and precious and base metals. Market Risk, which is independent of our revenue-producing units and reports to our chief risk officer, has primary responsibility for assessing, monitoring and managing our market risk through firmwide oversight across our global businesses. Managers in revenue-producing units,",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S3",
+        "bank": "GS",
+        "year": 2023,
+        "document": "GS_2023_000088698224000006.html",
+        "accession_number": "0000886982-24-000006",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698224000006/gs-20231231.htm",
+        "sha256": "8b510580fbc3fd3f3e9415fc22f6a6d9f3af64715b746d921396cfda3fac9b1f",
+        "doc_type": "10-K",
+        "chunk_id": 18926,
+        "excerpt": "onsolidated financial statements for further information. Direct investments in real estate are accounted for at cost less accumulated depreciation. See Note 12 to the consolidated financial statements for further information about other assets. 108 Goldman Sachs 2023 Form 10-K THE GOLDMAN SACHS GROUP, INC. AND SUBSIDIARIES Management’s Discussion and Analysis Financial Statement Linkages to Market Risk Measures We employ a variety of risk measures, each described in the respective sections above, to monitor market risk across the consolidated balance sheets and consolidated statements of earnings. The related gains and losses on these positions are included in market making, other principal transactions, interest income and interest expense in the consolidated statements of earnings, and debt valuation adjustment and unrealized gains/(losses) on available-for-sale securities in the consolidated statements of comprehensive income. The table below presents certain assets and liabilities accounted for at fair value or accounted for at the lower of cost or fair value in our consolidated balance sheets and the market risk measures used to assess those assets and liabilities. Assets or Liabilities Market Risk Measures Collateralized agreements and financings VaR Customer and other receivables 10% Sensitivity Measures Trading assets and liabilities VaR Credit Spread Sensitivity 10% Sensitivity Measures Investments VaR 10% Sensitivity Measures Loans VaR 10% Sensitivity Measures Other assets and liabilities VaR Deposits VaR Credit Spread Sensitivity Unsecured borrowings VaR Credit Spread Sensitivity In addition to the above, we measure the interest rate risk for all positions",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S4",
+        "bank": "GS",
+        "year": 2023,
+        "document": "GS_2023_000088698224000006.html",
+        "accession_number": "0000886982-24-000006",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698224000006/gs-20231231.htm",
+        "sha256": "8b510580fbc3fd3f3e9415fc22f6a6d9f3af64715b746d921396cfda3fac9b1f",
+        "doc_type": "10-K",
+        "chunk_id": 18927,
+        "excerpt": "bilities VaR Deposits VaR Credit Spread Sensitivity Unsecured borrowings VaR Credit Spread Sensitivity In addition to the above, we measure the interest rate risk for all positions within our consolidated balance sheets using the EaR metric. Credit Risk Management Overview Credit risk represents the potential for loss due to the default or deterioration in credit quality of a counterparty (e.g., an OTC derivatives counterparty or a borrower) or an issuer of securities or other instruments we hold. Our exposure to credit risk comes mostly from client transactions in OTC derivatives and loans and lending commitments. Credit risk also comes from cash placed with banks, securities financing transactions (i.e., resale and repurchase agreements and securities borrowing and lending activities) and customer and other receivables. Credit Risk, which is independent of our revenue-producing units and reports to our chief risk officer, has primary responsibility for assessing, monitoring and managing our credit risk through firmwide oversight across our global businesses. In addition, we hold other positions that give rise to credit risk (e.g., bonds and secondary bank loans). These credit risks are captured as a component of market risk measures, which are monitored and managed by Market Risk. We also enter into derivatives to manage market risk exposures. Such derivatives also give rise to credit risk, which is monitored and managed by Credit Risk. Credit Risk Management Process Our process for managing credit risk includes the critical components of our risk management framework described in the “Overview and Structure of Risk Management,” as well as the following: • Monitoring",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S5",
+        "bank": "GS",
+        "year": 2023,
+        "document": "GS_2023_000088698224000006.html",
+        "accession_number": "0000886982-24-000006",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698224000006/gs-20231231.htm",
+        "sha256": "8b510580fbc3fd3f3e9415fc22f6a6d9f3af64715b746d921396cfda3fac9b1f",
+        "doc_type": "10-K",
+        "chunk_id": 18923,
+        "excerpt": "ve by their nature. Goldman Sachs 2023 Form 10-K 107 THE GOLDMAN SACHS GROUP, INC. AND SUBSIDIARIES Management’s Discussion and Analysis Sensitivity Measures Certain portfolios and individual positions are not included in VaR because VaR is not the most appropriate risk measure. Other sensitivity measures we use to analyze market risk are described below. 10% Sensitivity Measures. The table below presents our market risk by asset category for positions accounted for at fair value or accounted for at the lower of cost or fair value, that are not included in VaR. As of December $ in millions 2023 2022 Equity $ 1,562 $ 1,593 Debt 2,446 2,577 Total $ 4,008 $ 4,170 In the table above: • The 10% sensitivity measures for equity and debt positions reflect the impact of the change in VaR described above. Prior period amounts have been conformed to the current presentation. • The market risk of these positions is determined by estimating the potential reduction in net revenues of a 10% decline in the value of the underlying positions. • Equity positions relate to private and public equity securities, which primarily include investments in corporate, real estate and infrastructure assets. Substantially all such equity positions are included within Asset & Wealth Management. • Debt positions include mezzanine and senior debt, and corporate and real estate loans, substantially all of which are included within Asset & Wealth Management. As of December 2023, debt positions also included approximately $3.0 billion of GreenSky loans and approximately $2.0 billion of GM co-branded credit card loans within Platform Solutions that were classified as held for sale. • Funded equity and debt",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S6",
+        "bank": "GS",
+        "year": 2023,
+        "document": "GS_2023_000088698224000006.html",
+        "accession_number": "0000886982-24-000006",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698224000006/gs-20231231.htm",
+        "sha256": "8b510580fbc3fd3f3e9415fc22f6a6d9f3af64715b746d921396cfda3fac9b1f",
+        "doc_type": "10-K",
+        "chunk_id": 18970,
+        "excerpt": "he application of experienced and informed judgment. As a general matter, Conflicts Resolution reviews financing and advisory assignments in Global Banking & Markets and certain of our investing, lending and other activities. In addition, we have various transaction oversight committees, such as the Firmwide Capital, Commitments and Suitability Committees and other committees that also review new underwritings, loans, investments and structured products. These groups and committees work with internal and external counsel and Compliance to evaluate and address any actual or potential conflicts. The head of Conflicts Resolution reports to our chief legal officer, who reports to our chief executive officer. We regularly assess our policies and procedures that address conflicts of interest in an effort to conduct our business in accordance with the highest ethical standards and in compliance with all applicable laws, rules and regulations. For further information about our risk management processes, see “Overview and Structure of Risk Management” and “Risk Factors” in Part I, Item 1A of this Form 10-K. Goldman Sachs 2023 Form 10-K 123 THE GOLDMAN SACHS GROUP, INC. AND SUBSIDIARIES Item 7A. Quantitative and Qualitative Disclosures About Market Risk Quantitative and qualitative disclosures about market risk are set forth in “Management’s Discussion and Analysis of Financial Condition and Results of Operations — Risk Management” in Part II, Item 7 of this Form 10-K. Item 8. Financial Statements and Supplementary Data Management’s Report on Internal Control over Financial Reporting Management of The Goldman Sachs Group, Inc., together with its consolidated subsidiaries (the",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      }
+    ],
+    "claims": [],
+    "citation_references": 3,
+    "resolved_references": 3,
+    "verified_citations": false,
+    "fallback": true,
+    "corrected": false,
+    "tool_calls": 1,
+    "model_calls": 2
+  },
+  {
+    "case": 6,
+    "question": "What does JPM report about credit risk in 2025?",
+    "status": "generated_grounded_checks_passed",
+    "answer": "Extrait SEC : « In its consumer businesses, the Firm is exposed to credit risk primarily through its home lending, credit card, auto, and business banking businesses. » [SEC:S1]",
+    "trace": [
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 1
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "passed",
+        "attempt": 1,
+        "reason": "EVIDENCE_CHECKS_PASSED",
+        "rejected_claims": [
+          {
+            "claim_index": 2,
+            "source_id": "S4",
+            "stage": "VerificationAgent",
+            "reason": "QUOTE_NOT_VERBATIM_IN_SEC_CHUNK"
+          }
+        ]
+      },
+      {
+        "agent": "CitationDisplayGuard",
+        "status": "partial",
+        "attempt": 1,
+        "discarded": 1,
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S1",
+            "stage": "CitationDisplayGuard",
+            "reason": "NO_COMPLETE_VERBATIM_SENTENCE"
+          }
+        ]
+      }
+    ],
+    "model": "llama3.2:3b",
+    "verification": {
+      "passed": true,
+      "valid_claims": 1,
+      "rejected_claims": [
+        {
+          "claim_index": 2,
+          "source_id": "S4",
+          "stage": "VerificationAgent",
+          "reason": "QUOTE_NOT_VERBATIM_IN_SEC_CHUNK"
+        },
+        {
+          "claim_index": 0,
+          "source_id": "S1",
+          "stage": "CitationDisplayGuard",
+          "reason": "NO_COMPLETE_VERBATIM_SENTENCE"
+        }
+      ],
+      "partial": true,
+      "reason": "EVIDENCE_CHECKS_PASSED",
+      "warning": "Citations et chiffres contrôlés textuellement ; pas de validation sémantique ou financière indépendante.",
+      "verification_valid_claims": 2,
+      "display_guard_discarded": 1
+    },
+    "bank_period_match": true,
+    "sources": [
+      {
+        "source_id": "S1",
+        "bank": "JPM",
+        "year": 2025,
+        "document": "JPM_2025_000162828026008131.html",
+        "accession_number": "0001628280-26-008131",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+        "sha256": "241a25e6cc2d0f47ed5bf7b6ca1a6a8804ccc0d28e758df7dbf541990dcf0124",
+        "doc_type": "10-K",
+        "chunk_id": 271,
+        "excerpt": "k is the risk associated with the default or change in credit profile of a client, counterparty or customer; or loss of principal or a reduction in expected returns on investments, including consumer credit risk, wholesale credit risk, and investment portfolio risk. Credit risk management Credit risk is the risk associated with the default or change in credit profile of a client, counterparty or customer. The Firm provides credit to a variety of clients and customers, ranging from large corporate and institutional clients to individual consumers and small businesses. In its consumer businesses, the Firm is exposed to credit risk primarily through its home lending, credit card, auto, and business banking businesses. In its wholesale businesses, the Firm is exposed to credit risk through its underwriting, lending, market-making, and hedging activities with and for clients and counterparties, as well as through its operating services activities (such as cash management and clearing activities), and securities financing activities. The Firm is also exposed to credit risk through its investment securities portfolio and cash placed with banks. Credit Risk Management monitors and measures credit risk throughout the Firm, and defines credit risk policies, procedures and limits. The Firm’s credit risk management governance includes the following activities: • Maintaining a credit risk policy framework • Monitoring and measuring credit risk across all portfolio segments, including transaction and exposure approval • Setting industry and geographic concentration limits, as appropriate, and setting guidelines for credit review and analysis • Assigning and maintaining credit approval",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S2",
+        "bank": "JPM",
+        "year": 2025,
+        "document": "JPM_2025_000162828026008131.html",
+        "accession_number": "0001628280-26-008131",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+        "sha256": "241a25e6cc2d0f47ed5bf7b6ca1a6a8804ccc0d28e758df7dbf541990dcf0124",
+        "doc_type": "10-K",
+        "chunk_id": 276,
+        "excerpt": "levels and risk profile changes are reported regularly to senior members of Credit Risk Management. Detailed portfolio reporting of industry, clients, counterparties and customers, product and geography are prepared, and the appropriateness of the allowance for credit losses is reviewed by senior management at least on a quarterly basis. Through the risk reporting and governance structure, credit risk trends and limit exceptions are provided regularly to, and discussed with, risk committees, senior management and the Board of Directors. 110 JPMorgan Chase & Co./2025 Form 10-K CREDIT PORTFOLIO Credit risk is the risk associated with the default or change in credit profile of a client, counterparty or customer. In the following tables, total loans include loans retained (i.e., held-for-investment); loans held-for-sale; and certain loans accounted for at fair value. The following tables do not include loans which the Firm accounts for at fair value and classifies as trading assets; refer to Notes 2 and 3 for further information regarding these loans. Refer to Notes 12, 28, and 5 for additional information on the Firm’s loans, lending-related commitments and derivative receivables, including the Firm’s related accounting policies. Refer to Note 10 for information regarding the credit risk inherent in the Firm’s investment securities portfolio; and refer to Note 11 for information regarding credit risk inherent in the securities financing portfolio. Refer to Consumer Credit Portfolio on pages 112–117 and Note 12 for further discussions of the consumer credit environment, consumer loans and nonperforming exposure. Refer to Wholesale Credit Portfolio on pages 118–128 and Note",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S3",
+        "bank": "JPM",
+        "year": 2025,
+        "document": "JPM_2025_000162828026008131.html",
+        "accession_number": "0001628280-26-008131",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+        "sha256": "241a25e6cc2d0f47ed5bf7b6ca1a6a8804ccc0d28e758df7dbf541990dcf0124",
+        "doc_type": "10-K",
+        "chunk_id": 275,
+        "excerpt": "ored regularly at an aggregate portfolio, industry, and individual client and counterparty level with established concentration limits that are reviewed and revised periodically as deemed appropriate by management. Industry and counterparty limits, as measured in terms of exposure and risk appetite, are subject to stress-based loss constraints. Management of the Firm’s wholesale credit risk exposure is accomplished through a number of means, including: • Loan underwriting and credit approval processes • Loan syndications and participations • Loan sales and securitizations • Credit derivatives • Master netting agreements, and • Collateral and other risk-reduction techniques In addition to Credit Risk Management, an independent Credit Review function is responsible for: • I ndependently assessing risk ratings assigned to exposures in the Firm’s wholesale credit portfolio and the timeliness of risk rating changes initiated by responsible business units; and • Evaluating the effectiveness of the credit management processes of the LOBs and Corporate, including the adequacy of credit analyses and risk rating/loss given default (“LGD”) rationales, proper monitoring and management of credit exposures, and compliance with applicable grading policies and underwriting guidelines. Refer to Note 12 for further discussion of consumer and wholesale loans. Risk reporting To enable monitoring of credit risk and effective decision-making, aggregate credit exposure, credit quality forecasts, concentration levels and risk profile changes are reported regularly to senior members of Credit Risk Management. Detailed portfolio reporting of industry, clients, counterparties and customers,",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S4",
+        "bank": "JPM",
+        "year": 2025,
+        "document": "JPM_2025_000162828026008131.html",
+        "accession_number": "0001628280-26-008131",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+        "sha256": "241a25e6cc2d0f47ed5bf7b6ca1a6a8804ccc0d28e758df7dbf541990dcf0124",
+        "doc_type": "10-K",
+        "chunk_id": 272,
+        "excerpt": "e approval • Setting industry and geographic concentration limits, as appropriate, and setting guidelines for credit review and analysis • Assigning and maintaining credit approval authorities in connection with the approval of credit exposure • Monitoring and independent assessment of criticized exposures and delinquent loans, and • Estimating credit losses, including periodic review and refinement of underlying assumptions, and supporting appropriate credit risk-based capital management Risk identification and measurement To measure credit risk, the Firm employs several methodologies for estimating the likelihood of obligor or counterparty default. Methodologies for measuring credit risk vary depending on several factors, including type of asset (e.g., consumer versus wholesale), risk measurement parameters (e.g., delinquency status and borrower’s credit score versus wholesale risk-rating) and risk management and collection processes (e.g., retail collection center versus centrally managed workout groups). Credit risk measurement is based on the probability of default of an obligor or counterparty, the loss severity given a default event and the exposure at default. Based on these factors and the methodology and estimates described in Note 13 and Note 10, the Firm estimates credit losses for its exposures. The allowance for loan losses reflects estimated credit losses related to the consumer and wholesale held-for-investment loan portfolios, the allowance for lending-related commitments reflects estimated credit losses related to the Firm’s lending-related commitments and the allowance for investment securities reflects estimated credit losses related to the investment",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S5",
+        "bank": "JPM",
+        "year": 2025,
+        "document": "JPM_2025_000162828026008131.html",
+        "accession_number": "0001628280-26-008131",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+        "sha256": "241a25e6cc2d0f47ed5bf7b6ca1a6a8804ccc0d28e758df7dbf541990dcf0124",
+        "doc_type": "10-K",
+        "chunk_id": 274,
+        "excerpt": "e both at a Firm and LOB level, as well as to assess the impact of stress on individual counterparties. JPMorgan Chase & Co./2025 Form 10-K 109 Management’s discussion and analysis Risk monitoring and management The Firm has developed policies and practices that are designed to preserve the independence and integrity of the approval and decision-making process for extending credit so that credit risks are assessed accurately, approved properly, and monitored regularly at both the transaction and portfolio levels. The policy framework establishes credit approval authorities, concentration limits, risk-rating methodologies, portfolio review parameters and guidelines for management of distressed exposures. In addition, certain models, assumptions and inputs used in evaluating and monitoring credit risk are independently validated by groups that are separate from the LOBs. Consumer credit risk is monitored for delinquency and other trends, including any concentrations at the portfolio level, as certain of these trends can be addressed through changes in underwriting policies and portfolio guidelines. Consumer Risk Management evaluates delinquency and other trends against business expectations, current and forecasted economic conditions, and industry benchmarks. Historical and forecasted economic performance and trends are incorporated into the modeling of estimated consumer credit losses and are part of the monitoring of the credit risk profile of the portfolio. Wholesale credit risk is monitored regularly at an aggregate portfolio, industry, and individual client and counterparty level with established concentration limits that are reviewed and revised periodically as",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S6",
+        "bank": "JPM",
+        "year": 2025,
+        "document": "JPM_2025_000162828026008131.html",
+        "accession_number": "0001628280-26-008131",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+        "sha256": "241a25e6cc2d0f47ed5bf7b6ca1a6a8804ccc0d28e758df7dbf541990dcf0124",
+        "doc_type": "10-K",
+        "chunk_id": 511,
+        "excerpt": "gate credit risk associated with lending exposures in the Firm’s wholesale businesses. These derivatives do not include credit derivatives used to mitigate counterparty credit risk arising from derivative receivables, which is included in gains and losses on derivatives related to market-making activities and other derivatives. Gains and losses were recorded in principal transactions revenue. (c) Primarily relates to derivatives used to mitigate foreign exchange risk of specified foreign currency-denominated assets and liabilities. Gains and losses were recorded in principal transactions revenue. (d) Gains and losses were recorded in principal transactions revenue. Gains and losses on derivatives related to market-making activities and other derivatives The Firm makes markets in derivatives in order to meet the needs of clients and uses derivatives to manage certain risks associated with net open risk positions from its market-making activities, including the counterparty credit risk arising from derivative receivables. All derivatives not included in the hedge accounting or specified risk management categories above are included in this category. Gains and losses on these derivatives are primarily recorded in principal transactions revenue. Refer to Note 6 for information on principal transactions revenue. 214 JPMorgan Chase & Co./2025 Form 10-K Credit derivatives Credit derivatives are financial instruments whose value is derived from the credit risk associated with the debt of a third-party issuer (the reference entity) and which allow one party (the protection purchaser) to transfer that risk to another party (the protection seller). Credit derivatives expose the",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "In its consumer businesses, the Firm is exposed to credit risk primarily through its home lending, credit card, auto, and business banking businesses.",
+        "evidence_quote": "In its consumer businesses, the Firm is exposed to credit risk primarily through its home lending, credit card, auto, and business banking businesses.",
+        "source_id": "S1",
+        "quote_start": 574,
+        "quote_end": 724
+      }
+    ],
+    "citation_references": 1,
+    "resolved_references": 1,
+    "verified_citations": true,
+    "fallback": false,
+    "corrected": null,
+    "tool_calls": 1,
+    "model_calls": 1
+  }
+]

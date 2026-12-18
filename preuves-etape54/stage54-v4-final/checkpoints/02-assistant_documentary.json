@@ -1,0 +1,122 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "completed",
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 214
+      }
+    ],
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "BAC"
+      ],
+      "intent": "quantitative",
+      "quarters": [],
+      "overview": false,
+      "comparison": false,
+      "resolved_question": "Total assets BAC 2024",
+      "years": [
+        2024
+      ],
+      "metrics": [
+        "total_assets"
+      ],
+      "topics": [],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Total assets BAC 2024",
+            "bank": null,
+            "year": null
+          }
+        }
+      ]
+    },
+    "tool_calls": 1,
+    "model_calls": 0,
+    "reference": [
+      {
+        "bank": "BAC",
+        "year": 2024,
+        "metric": "total_assets",
+        "usd": "3261519000000",
+        "fact": "f-258",
+        "context_id": "c-25",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-258",
+            "context_id": "c-25",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-7573",
+            "context_id": "c-25",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-8216",
+            "context_id": "c-25",
+            "decimals": "-6"
+          }
+        ],
+        "document": "BAC_2024_000007085825000139.html",
+        "sha256": "877139afcf546ba36f10b441336e1a457fc81a389cd46eeb78674f1c51197629"
+      }
+    ],
+    "numeric_observed": [
+      {
+        "id": "E1",
+        "ticker": "BAC",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2024",
+        "period_start": null,
+        "period_end": "2024-12-31",
+        "value": "3261519000000",
+        "display": "3 261,52 Md$",
+        "display_exact": "3 261 519 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [
+          "Valeur retraitée dans le rapport FY2025 : 3,261,299,000,000 (publiée initialement : 3,261,519,000,000). La valeur du rapport d'origine est utilisée."
+        ],
+        "concept": "us-gaap:Assets",
+        "document": "BAC_2024_000007085825000139.html",
+        "doc_type": "10-K",
+        "accession_number": "0000070858-25-000139",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000139/bac-20241231.htm",
+        "sha256": "877139afcf546ba36f10b441336e1a457fc81a389cd46eeb78674f1c51197629",
+        "fact_id": "f-258",
+        "context_id": "c-25",
+        "decimals": "-6",
+        "form": "10-K"
+      }
+    ],
+    "numeric_hits": 1,
+    "numeric_provenance_hits": 1,
+    "numeric_total": 1,
+    "bank_period_match": true,
+    "success": true,
+    "topic_each_bank": null,
+    "research": [],
+    "ms": 217.02,
+    "mode": "deterministic_financial",
+    "protocol": "stage54-v4-final",
+    "case": 2,
+    "group": "financial",
+    "question": "Total assets BAC 2024",
+    "strategy": "assistant_documentary",
+    "sequence": 2,
+    "recorded_at_utc": "2026-12-16T20:59:25.589139+00:00",
+    "load_before": null
+  },
+  "digest": "13f0debd54a78facd604349f93535db56c60f4e3db2163cc8a8ee39e131cc592"
+}

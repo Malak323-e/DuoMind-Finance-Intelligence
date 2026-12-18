@@ -1,0 +1,263 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "plan": {
+      "task": "SEC_DOCUMENT_RESEARCH",
+      "bank": "JPM",
+      "year": 2025,
+      "requires_sources": true,
+      "allow_estimates": false,
+      "rank_complete_passages": true
+    },
+    "sources": [
+      {
+        "source_id": "S1",
+        "bank": "JPM",
+        "year": 2025,
+        "document": "JPM_2025_000162828026008131.html",
+        "accession_number": "0001628280-26-008131",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+        "sha256": "241a25e6cc2d0f47ed5bf7b6ca1a6a8804ccc0d28e758df7dbf541990dcf0124",
+        "doc_type": "10-K",
+        "chunk_id": 272,
+        "excerpt": "e approval • Setting industry and geographic concentration limits, as appropriate, and setting guidelines for credit review and analysis • Assigning and maintaining credit approval authorities in connection with the approval of credit exposure • Monitoring and independent assessment of criticized exposures and delinquent loans, and • Estimating credit losses, including periodic review and refinement of underlying assumptions, and supporting appropriate credit risk-based capital management Risk identification and measurement To measure credit risk, the Firm employs several methodologies for estimating the likelihood of obligor or counterparty default. Methodologies for measuring credit risk vary depending on several factors, including type of asset (e.g., consumer versus wholesale), risk measurement parameters (e.g., delinquency status and borrower’s credit score versus wholesale risk-rating) and risk management and collection processes (e.g., retail collection center versus centrally managed workout groups). Credit risk measurement is based on the probability of default of an obligor or counterparty, the loss severity given a default event and the exposure at default. Based on these factors and the methodology and estimates described in Note 13 and Note 10, the Firm estimates credit losses for its exposures. The allowance for loan losses reflects estimated credit losses related to the consumer and wholesale held-for-investment loan portfolios, the allowance for lending-related commitments reflects estimated credit losses related to the Firm’s lending-related commitments and the allowance for investment securities reflects estimated credit losses related to the investment",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S2",
+        "bank": "JPM",
+        "year": 2025,
+        "document": "JPM_2025_000162828026008131.html",
+        "accession_number": "0001628280-26-008131",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+        "sha256": "241a25e6cc2d0f47ed5bf7b6ca1a6a8804ccc0d28e758df7dbf541990dcf0124",
+        "doc_type": "10-K",
+        "chunk_id": 58,
+        "excerpt": "a decline in the value of financial instruments that JPMorganChase owns or in which it makes markets, which could have an adverse effect on its results of operations. Furthermore, JPMorganChase’s hedging and other risk management strategies may not always be effective, and it could incur significant losses, if extreme market events were to occur. Credit JPMorganChase could be negatively affected by adverse changes in the financial condition of clients, counterparties, CCPs and other market participants. JPMorganChase routinely executes transactions with clients and counterparties such as corporations, financial institutions, asset managers, hedge funds, securities exchanges and government entities globally. Many of these transactions expose JPMorganChase to the credit risk of its clients and counterparties, and JPMorganChase could incur losses and become involved in disputes and litigation in connection with a default by a client or counterparty. JPMorganChase could also face losses or liability if a financial institution providing custodial services for client assets becomes insolvent. If a CCP through which JPMorganChase executes contracts suffers a financial or operational failure or otherwise defaults, JPMorganChase would be required to replace the relevant contracts, which would increase its operational costs and potentially result in losses. In addition, if a member of a CCP in which JPMorganChase is also a member defaults on its obligations to the CCP, JPMorganChase could incur losses due to requirements that each member of the CCP absorb a portion of those losses. Furthermore, JPMorganChase could be subject to bearing its share of non-default losses incurred by",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S3",
+        "bank": "JPM",
+        "year": 2025,
+        "document": "JPM_2025_000162828026008131.html",
+        "accession_number": "0001628280-26-008131",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+        "sha256": "241a25e6cc2d0f47ed5bf7b6ca1a6a8804ccc0d28e758df7dbf541990dcf0124",
+        "doc_type": "10-K",
+        "chunk_id": 271,
+        "excerpt": "k is the risk associated with the default or change in credit profile of a client, counterparty or customer; or loss of principal or a reduction in expected returns on investments, including consumer credit risk, wholesale credit risk, and investment portfolio risk. Credit risk management Credit risk is the risk associated with the default or change in credit profile of a client, counterparty or customer. The Firm provides credit to a variety of clients and customers, ranging from large corporate and institutional clients to individual consumers and small businesses. In its consumer businesses, the Firm is exposed to credit risk primarily through its home lending, credit card, auto, and business banking businesses. In its wholesale businesses, the Firm is exposed to credit risk through its underwriting, lending, market-making, and hedging activities with and for clients and counterparties, as well as through its operating services activities (such as cash management and clearing activities), and securities financing activities. The Firm is also exposed to credit risk through its investment securities portfolio and cash placed with banks. Credit Risk Management monitors and measures credit risk throughout the Firm, and defines credit risk policies, procedures and limits. The Firm’s credit risk management governance includes the following activities: • Maintaining a credit risk policy framework • Monitoring and measuring credit risk across all portfolio segments, including transaction and exposure approval • Setting industry and geographic concentration limits, as appropriate, and setting guidelines for credit review and analysis • Assigning and maintaining credit approval",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S4",
+        "bank": "JPM",
+        "year": 2025,
+        "document": "JPM_2025_000162828026008131.html",
+        "accession_number": "0001628280-26-008131",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+        "sha256": "241a25e6cc2d0f47ed5bf7b6ca1a6a8804ccc0d28e758df7dbf541990dcf0124",
+        "doc_type": "10-K",
+        "chunk_id": 309,
+        "excerpt": "ge, equity and commodity derivative contracts. The below graph shows exposure profiles to the Firm’s current derivatives portfolio over the next 10 years as calculated by the Peak, DRE and AVG metrics. The three measures generally show that exposure will decline after the first year, if no new trades are added to the portfolio. Exposure profile of derivatives measures December 31, 2025 (in billions) JPMorgan Chase & Co./2025 Form 10-K 127 Management’s discussion and analysis Credit derivatives The Firm uses credit derivatives for two primary purposes: first, in its capacity as a market-maker, and second, as an end-user to manage the Firm’s own credit risk associated with various exposures. Credit portfolio management activities Included in the Firm’s end-user activities are credit derivatives used to mitigate the credit risk associated with traditional lending activities (loans and lending-related commitments) and derivatives counterparty exposure in the Firm’s wholesale businesses (collectively, “credit portfolio management activities”). Information on credit portfolio management activities is provided in the table below. The Firm also uses credit derivatives as an end-user to manage other exposures, including credit risk arising from certain securities held in the Firm’s market-making businesses. These credit derivatives are not included in credit portfolio management activities. Credit derivatives and credit-related notes used in credit portfolio management activities December 31, (in millions) Notional amount of protection purchased and sold (a) 2025 2024 Credit derivatives and credit-related notes used to manage: Loans and lending-related commitments $ 9,899 $",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S5",
+        "bank": "JPM",
+        "year": 2025,
+        "document": "JPM_2025_000162828026008131.html",
+        "accession_number": "0001628280-26-008131",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+        "sha256": "241a25e6cc2d0f47ed5bf7b6ca1a6a8804ccc0d28e758df7dbf541990dcf0124",
+        "doc_type": "10-K",
+        "chunk_id": 485,
+        "excerpt": "these factors and may expose counterparties to risks and rewards of an underlying asset or liability without having to initially invest in, own or exchange the asset or liability. JPMorganChase makes markets in derivatives for clients and also uses derivatives to hedge or manage its own risk exposures. Predominantly all of the Firm’s derivatives are entered into for market-making or risk management purposes. Market-making derivatives The majority of the Firm’s derivatives are entered into for market-making purposes. Clients use derivatives to mitigate or modify interest rate, credit, foreign exchange, equity and commodity risks. The Firm actively manages the risks from its exposure to these derivatives by entering into other derivative contracts or by purchasing or selling other financial instruments that partially or fully offset the exposure from client derivatives. Risk management derivatives The Firm manages certain market and credit risk exposures using derivative instruments, including derivatives in hedge accounting relationships and other derivatives that are used to manage risks associated with specified assets and liabilities. The Firm generally uses interest rate derivatives to manage the risk associated with changes in interest rates. Fixed-rate assets and liabilities appreciate or depreciate in market value as interest rates change. Similarly, interest income and expense increase or decrease as a result of variable-rate assets and liabilities resetting to current market rates, and as a result of the repayment and subsequent origination or issuance of fixed-rate assets and liabilities at current market rates. Gains and losses on the derivative instruments",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S6",
+        "bank": "JPM",
+        "year": 2025,
+        "document": "JPM_2025_000162828026008131.html",
+        "accession_number": "0001628280-26-008131",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+        "sha256": "241a25e6cc2d0f47ed5bf7b6ca1a6a8804ccc0d28e758df7dbf541990dcf0124",
+        "doc_type": "10-K",
+        "chunk_id": 275,
+        "excerpt": "ored regularly at an aggregate portfolio, industry, and individual client and counterparty level with established concentration limits that are reviewed and revised periodically as deemed appropriate by management. Industry and counterparty limits, as measured in terms of exposure and risk appetite, are subject to stress-based loss constraints. Management of the Firm’s wholesale credit risk exposure is accomplished through a number of means, including: • Loan underwriting and credit approval processes • Loan syndications and participations • Loan sales and securitizations • Credit derivatives • Master netting agreements, and • Collateral and other risk-reduction techniques In addition to Credit Risk Management, an independent Credit Review function is responsible for: • I ndependently assessing risk ratings assigned to exposures in the Firm’s wholesale credit portfolio and the timeliness of risk rating changes initiated by responsible business units; and • Evaluating the effectiveness of the credit management processes of the LOBs and Corporate, including the adequacy of credit analyses and risk rating/loss given default (“LGD”) rationales, proper monitoring and management of credit exposures, and compliance with applicable grading policies and underwriting guidelines. Refer to Note 12 for further discussion of consumer and wholesale loans. Risk reporting To enable monitoring of credit risk and effective decision-making, aggregate credit exposure, credit quality forecasts, concentration levels and risk profile changes are reported regularly to senior members of Credit Risk Management. Detailed portfolio reporting of industry, clients, counterparties and customers,",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      }
+    ],
+    "agent_trace": [
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      },
+      {
+        "agent": "CitationSelector",
+        "status": "candidates_ready",
+        "candidate_count": 8
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 1
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "passed",
+        "attempt": 1,
+        "reason": "EVIDENCE_CHECKS_PASSED",
+        "rejected_claims": []
+      },
+      {
+        "agent": "CitationDisplayGuard",
+        "status": "passed",
+        "attempt": 1,
+        "discarded": 0,
+        "rejected_claims": []
+      }
+    ],
+    "execution_mode": "agentic",
+    "warning": "Extraits sélectionnés par le modèle et vérifiés textuellement ; leur pertinence et leur interprétation ne sont pas certifiées.",
+    "llm_error": null,
+    "citation_method": "indexed_sentence_ids",
+    "status": "generated_grounded_checks_passed",
+    "answer": "Extrait SEC : « In its wholesale businesses, the Firm is exposed to credit risk through its underwriting, lending, market-making, and hedging activities with and for clients and counterparties, as well as through its operating services activities (such as cash management and clearing activities), and securities financing activities. » [SEC:S3]\nExtrait SEC : « Credit Risk Management monitors and measures credit risk throughout the Firm, and defines credit risk policies, procedures and limits. » [SEC:S3]",
+    "verification": {
+      "passed": true,
+      "valid_claims": 2,
+      "rejected_claims": [],
+      "partial": false,
+      "reason": "EVIDENCE_CHECKS_PASSED",
+      "warning": "Citations et chiffres contrôlés textuellement ; pas de validation sémantique ou financière indépendante."
+    },
+    "claims": [
+      {
+        "text": "In its wholesale businesses, the Firm is exposed to credit risk through its underwriting, lending, market-making, and hedging activities with and for clients and counterparties, as well as through its operating services activities (such as cash management and clearing activities), and securities financing activities.",
+        "evidence_quote": "In its wholesale businesses, the Firm is exposed to credit risk through its underwriting, lending, market-making, and hedging activities with and for clients and counterparties, as well as through its operating services activities (such as cash management and clearing activities), and securities financing activities.",
+        "source_id": "S3",
+        "quote_start": 725,
+        "quote_end": 1043,
+        "sentence_id": "S3-P2",
+        "document_fiscal_year": 2025
+      },
+      {
+        "text": "Credit Risk Management monitors and measures credit risk throughout the Firm, and defines credit risk policies, procedures and limits.",
+        "evidence_quote": "Credit Risk Management monitors and measures credit risk throughout the Firm, and defines credit risk policies, procedures and limits.",
+        "source_id": "S3",
+        "quote_start": 1156,
+        "quote_end": 1290,
+        "sentence_id": "S3-P4",
+        "document_fiscal_year": 2025
+      }
+    ],
+    "protocol": "stage54-v4-final",
+    "case": 21,
+    "strategy": "tools_reflection",
+    "question": "What does JPM report about credit risk in 2025?",
+    "recorded_at_utc": "2026-12-16T20:59:35.156501+00:00",
+    "bank": "JPM",
+    "year": 2025,
+    "topic": "credit risk",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "timeout_s": 18.0,
+    "attempts_allowed": 2,
+    "source_sha256": "fcb8df1a0ff62f72b0c8de2cbcf8ccd863680c8e6de28bb89fbc1c0f30bd1a5b",
+    "ms": 326.26,
+    "calls": [
+      {
+        "request_sha256": "97a3afdfe4a14dd40def68e84b6024356740021dd2b4991c37171694f46e734c",
+        "options": {
+          "temperature": 0,
+          "num_predict": 200,
+          "num_ctx": 8192
+        },
+        "candidate_ids": [
+          "S1-P2",
+          "S2-P1",
+          "S3-P2",
+          "S3-P4",
+          "S4-P2",
+          "S5-P1",
+          "S6-P1",
+          "S3-P1"
+        ],
+        "ms": 296.73,
+        "selected_ids": [
+          "S3-P2",
+          "S3-P4"
+        ]
+      }
+    ],
+    "model_calls": 1,
+    "verified_citations": true,
+    "selection_exact": true,
+    "fallback": false,
+    "checks": {
+      "bank_match": true,
+      "year_match": true,
+      "document_identity_match": true,
+      "accession_match": true,
+      "sha256_match": true,
+      "provenance_match": true,
+      "passage_authentic": true,
+      "bank_period_match": true,
+      "passages": 6,
+      "source_ids_unique": true,
+      "citations": 2,
+      "resolved_references": 2,
+      "citation_resolution": true,
+      "citations_valid": 2,
+      "topic_hits": 1,
+      "topic_match": true,
+      "displayed_quotes_valid": 2,
+      "displayed_quotes_authentic": true,
+      "unmatched_quotes": 0,
+      "claims_aligned": true,
+      "documentary_pass": true
+    },
+    "partial": false,
+    "success": true,
+    "revisions": 0,
+    "corrected": null,
+    "rejections": [],
+    "failed_attempts": 0,
+    "tool_calls": 1,
+    "mode": "llm_sentence_selection",
+    "group": "documentary",
+    "sequence": 23,
+    "load_before": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 8192,
+      "size_vram": 3118863482
+    },
+    "load_after": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 8192,
+      "size_vram": 3118863482
+    }
+  },
+  "digest": "971f51e11db77802ea2c684f85365f2071a187e57c4fa8b7454e85e5edd24223"
+}

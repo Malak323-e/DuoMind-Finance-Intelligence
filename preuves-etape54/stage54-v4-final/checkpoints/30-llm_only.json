@@ -1,0 +1,36 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "answer": "I don't have have access to real-time data or specific reports from 2022. However, I can provide some general information about market risk as reported by the Financial Stability Board (FSB) and the Bank for International Settlements (BIS).\n\nIn 2022, the FSB and BIS reported on market risk trends and challenges in their respective annual reports. Here are some key findings:\n\n1. Market risk: The FSB reported that market risk remained a significant concern in 2022, with risks associated with asset prices, interest rates, and credit markets.\n2. Asset price",
+    "model": "llama3.2:3b",
+    "status": "unverified",
+    "tool_calls": 0,
+    "model_calls": 1,
+    "verified_citations": null,
+    "corrected": null,
+    "ms": 1452.29,
+    "mode": "free_generation_unverified",
+    "success": null,
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "protocol": "stage54-v4-final",
+    "case": 30,
+    "group": "documentary",
+    "question": "What does MS report about market risk in 2022?",
+    "strategy": "llm_only",
+    "sequence": 80,
+    "recorded_at_utc": "2026-12-16T21:00:10.084421+00:00",
+    "load_before": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 4096,
+      "size_vram": 2561000078
+    },
+    "load_after": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 4096,
+      "size_vram": 2561000078
+    }
+  },
+  "digest": "bd063d6b2186b38fdc3a05096840754061e87be6aabd32c01a38c64ae5f24153"
+}

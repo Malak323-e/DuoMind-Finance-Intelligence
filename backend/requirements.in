@@ -1,0 +1,12 @@
+# Dépendances directes de l'API, des extracteurs locaux et des tests unittest.
+beautifulsoup4
+fastapi
+groq
+httpx
+lxml
+openpyxl
+pydantic
+python-dotenv
+reportlab
+tzdata
+uvicorn

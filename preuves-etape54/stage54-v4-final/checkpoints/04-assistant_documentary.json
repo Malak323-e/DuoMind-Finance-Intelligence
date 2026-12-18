@@ -1,0 +1,110 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "completed",
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 162
+      }
+    ],
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "C"
+      ],
+      "intent": "quantitative",
+      "quarters": [],
+      "overview": false,
+      "comparison": false,
+      "resolved_question": "Total liabilities C 2025",
+      "years": [
+        2025
+      ],
+      "metrics": [
+        "total_liabilities"
+      ],
+      "topics": [],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Total liabilities C 2025",
+            "bank": null,
+            "year": null
+          }
+        }
+      ]
+    },
+    "tool_calls": 1,
+    "model_calls": 0,
+    "reference": [
+      {
+        "bank": "C",
+        "year": 2025,
+        "metric": "total_liabilities",
+        "usd": "2443380000000",
+        "fact": "f-301",
+        "context_id": "c-6",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-301",
+            "context_id": "c-6",
+            "decimals": "-6"
+          }
+        ],
+        "document": "C_2025_000083100126000011.html",
+        "sha256": "0480cff399b02d85ebb18d582a46ba85b438441af5b6ec6d398016ece1644c82"
+      }
+    ],
+    "numeric_observed": [
+      {
+        "id": "E1",
+        "ticker": "C",
+        "metric": "total_liabilities",
+        "metric_label": "Total des passifs",
+        "period": "FY2025",
+        "period_start": null,
+        "period_end": "2025-12-31",
+        "value": "2443380000000",
+        "display": "2 443,38 Md$",
+        "display_exact": "2 443 380 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Liabilities",
+        "document": "C_2025_000083100126000011.html",
+        "doc_type": "10-K",
+        "accession_number": "0000831001-26-000011",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000011/c-20251231.htm",
+        "sha256": "0480cff399b02d85ebb18d582a46ba85b438441af5b6ec6d398016ece1644c82",
+        "fact_id": "f-301",
+        "context_id": "c-6",
+        "decimals": "-6",
+        "form": "10-K"
+      }
+    ],
+    "numeric_hits": 1,
+    "numeric_provenance_hits": 1,
+    "numeric_total": 1,
+    "bank_period_match": true,
+    "success": true,
+    "topic_each_bank": null,
+    "research": [],
+    "ms": 164.79,
+    "mode": "deterministic_financial",
+    "protocol": "stage54-v4-final",
+    "case": 4,
+    "group": "financial",
+    "question": "Total liabilities C 2025",
+    "strategy": "assistant_documentary",
+    "sequence": 4,
+    "recorded_at_utc": "2026-12-16T20:59:25.899626+00:00",
+    "load_before": null
+  },
+  "digest": "95a22717175c9cb7479cf3541e7236828126f1526a74d3627fc0ed2a8a482486"
+}

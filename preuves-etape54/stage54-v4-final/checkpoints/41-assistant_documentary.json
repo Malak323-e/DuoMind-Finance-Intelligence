@@ -1,0 +1,33 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "clarification_needed",
+    "trace": [],
+    "plan": {
+      "clarification": "Quelle banque souhaitez-vous étudier ?",
+      "steps": []
+    },
+    "tool_calls": 0,
+    "model_calls": 0,
+    "reference": [],
+    "numeric_observed": [],
+    "numeric_hits": 0,
+    "numeric_provenance_hits": 0,
+    "numeric_total": 0,
+    "bank_period_match": null,
+    "success": true,
+    "topic_each_bank": null,
+    "research": [],
+    "ms": 1.33,
+    "mode": "clarification",
+    "protocol": "stage54-v4-final",
+    "case": 41,
+    "group": "ambiguity",
+    "question": "Que dit le rapport ?",
+    "strategy": "assistant_documentary",
+    "sequence": 61,
+    "recorded_at_utc": "2026-12-16T20:59:44.912088+00:00",
+    "load_before": null
+  },
+  "digest": "40f9b5287b7f5c025d96e9f76db06ca475a47124580956b1fe5e2423c81284b3"
+}

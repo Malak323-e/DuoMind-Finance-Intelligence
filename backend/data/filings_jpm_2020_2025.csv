@@ -1,0 +1,7 @@
+﻿ticker,company,cik,fiscal_year,status,form,filing_date,period_end,accession_number,document_url,source_api,matching_filings
+JPM,JPMORGAN CHASE & CO,19617,2020,found,10-K,2021-02-23,2020-12-31,0000019617-21-000236,https://www.sec.gov/Archives/edgar/data/19617/000001961721000236/jpm-20201231.htm,https://data.sec.gov/submissions/CIK0000019617.json,1
+JPM,JPMORGAN CHASE & CO,19617,2021,found,10-K,2022-02-22,2021-12-31,0000019617-22-000272,https://www.sec.gov/Archives/edgar/data/19617/000001961722000272/jpm-20211231.htm,https://data.sec.gov/submissions/CIK0000019617.json,1
+JPM,JPMORGAN CHASE & CO,19617,2022,found,10-K,2023-02-21,2022-12-31,0000019617-23-000231,https://www.sec.gov/Archives/edgar/data/19617/000001961723000231/jpm-20221231.htm,https://data.sec.gov/submissions/CIK0000019617.json,1
+JPM,JPMORGAN CHASE & CO,19617,2023,found,10-K,2024-02-16,2023-12-31,0000019617-24-000225,https://www.sec.gov/Archives/edgar/data/19617/000001961724000225/jpm-20231231.htm,https://data.sec.gov/submissions/CIK0000019617.json,1
+JPM,JPMORGAN CHASE & CO,19617,2024,found,10-K,2025-02-14,2024-12-31,0000019617-25-000270,https://www.sec.gov/Archives/edgar/data/19617/000001961725000270/jpm-20241231.htm,https://data.sec.gov/submissions/CIK0000019617.json,1
+JPM,JPMORGAN CHASE & CO,19617,2025,found,10-K,2026-02-13,2025-12-31,0001628280-26-008131,https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm,https://data.sec.gov/submissions/CIK0000019617.json,1

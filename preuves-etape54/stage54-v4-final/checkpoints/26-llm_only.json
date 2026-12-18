@@ -1,0 +1,36 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "answer": "I can't provide information on the World Financial Council (WFC) as it is not a real organization. However, I can provide information on the World Economic Forum (WEF) or the World Financial Markets Group (WFMG) if that would be helpful.\n\nThe World Economic Forum (WEF) publishes an annual report on global risks, which includes a section on credit risk. The 2022 Global Risks Report by the World Economic Forum highlights the following credit risk-related issues:\n\n1. Sovereign debt risks: The report notes that sovereign debt risks have increased, particularly in emerging markets",
+    "model": "llama3.2:3b",
+    "status": "unverified",
+    "tool_calls": 0,
+    "model_calls": 1,
+    "verified_citations": null,
+    "corrected": null,
+    "ms": 1461.08,
+    "mode": "free_generation_unverified",
+    "success": null,
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "protocol": "stage54-v4-final",
+    "case": 26,
+    "group": "documentary",
+    "question": "What does WFC report about credit risk in 2022?",
+    "strategy": "llm_only",
+    "sequence": 76,
+    "recorded_at_utc": "2026-12-16T21:00:05.362161+00:00",
+    "load_before": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 4096,
+      "size_vram": 2561000078
+    },
+    "load_after": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 4096,
+      "size_vram": 2561000078
+    }
+  },
+  "digest": "8e7e094d97c198f1d59bbdb41f70040bdd1b5820023f2cf8969b8330ce7a773b"
+}

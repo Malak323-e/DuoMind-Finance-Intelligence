@@ -1,0 +1,170 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "completed",
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 352
+      }
+    ],
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "C",
+        "MS"
+      ],
+      "intent": "quantitative",
+      "quarters": [],
+      "overview": false,
+      "comparison": true,
+      "resolved_question": "Compare total assets of C and MS in 2021",
+      "years": [
+        2021
+      ],
+      "metrics": [
+        "total_assets"
+      ],
+      "topics": [],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Compare total assets of C and MS in 2021",
+            "bank": null,
+            "year": null
+          }
+        }
+      ]
+    },
+    "tool_calls": 1,
+    "model_calls": 0,
+    "reference": [
+      {
+        "bank": "C",
+        "year": 2021,
+        "metric": "total_assets",
+        "usd": "2291413000000",
+        "fact": "id3VybDovL2RvY3MudjEvZG9jOmY1ZWFlMjRlZjU1MTRiZmM5N2M2MWIzNTJkMDE3YWNhL3NlYzpmNWVhZTI0ZWY1NTE0YmZjOTdjNjFiMzUyZDAxN2FjYV8xNzgvZnJhZzo2MjQ4MGIyNzkxYWY0ZmU2OGJhMTA3ZGE5NzVjOTQ1MC90YWJsZTo2NDk3NTllYmMwOTI0NmY1YjU2MTNhYTQxYzQ5N2ZlYy90YWJsZXJhbmdlOjY0OTc1OWViYzA5MjQ2ZjViNTYxM2FhNDFjNDk3ZmVjXzIzLTEtMS0xLTA_bee02fc6-e5c4-43fd-afc1-f2e231834eac",
+        "context_id": "i54d4d48ca50d4410b24a1412c935ff1f_I20211231",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "id3VybDovL2RvY3MudjEvZG9jOmY1ZWFlMjRlZjU1MTRiZmM5N2M2MWIzNTJkMDE3YWNhL3NlYzpmNWVhZTI0ZWY1NTE0YmZjOTdjNjFiMzUyZDAxN2FjYV8xNzgvZnJhZzo2MjQ4MGIyNzkxYWY0ZmU2OGJhMTA3ZGE5NzVjOTQ1MC90YWJsZTo2NDk3NTllYmMwOTI0NmY1YjU2MTNhYTQxYzQ5N2ZlYy90YWJsZXJhbmdlOjY0OTc1OWViYzA5MjQ2ZjViNTYxM2FhNDFjNDk3ZmVjXzIzLTEtMS0xLTA_bee02fc6-e5c4-43fd-afc1-f2e231834eac",
+            "context_id": "i54d4d48ca50d4410b24a1412c935ff1f_I20211231",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "id3VybDovL2RvY3MudjEvZG9jOmY1ZWFlMjRlZjU1MTRiZmM5N2M2MWIzNTJkMDE3YWNhL3NlYzpmNWVhZTI0ZWY1NTE0YmZjOTdjNjFiMzUyZDAxN2FjYV8zMjgvZnJhZzo1OTkwMTkyN2E2ZmI0MWM3YTBhYTJlNzBiZDk1MzZhNi90YWJsZToyMDFhMGY4Mzk3YmI0NzBmODU1YzU4ODI2ODFiZjY0My90YWJsZXJhbmdlOjIwMWEwZjgzOTdiYjQ3MGY4NTVjNTg4MjY4MWJmNjQzXzIwLTUtMS0xLTA_a8527b9e-1d5c-4a7f-abde-cb30ad04debd",
+            "context_id": "i54d4d48ca50d4410b24a1412c935ff1f_I20211231",
+            "decimals": "-6"
+          }
+        ],
+        "document": "C_2021_000083100122000036.html",
+        "sha256": "8a6a5d07930b1cb421729f5d8b9912ea002d0a3324900ae8f9ce1a1d7ad59a50"
+      },
+      {
+        "bank": "MS",
+        "year": 2021,
+        "metric": "total_assets",
+        "usd": "1188140000000",
+        "fact": "id3VybDovL2RvY3MudjEvZG9jOjJmNjk3NWE1NjM2MDRiMGNiMWJmZmEwMGE1MGRiM2VkL3NlYzoyZjY5NzVhNTYzNjA0YjBjYjFiZmZhMDBhNTBkYjNlZF8xMTIvZnJhZzo5NjU2NjM4ODUxMmI0MGFjOWFlNjIwY2I2NTAwZjA1Zi90YWJsZTpkNWYzOGY5YTU0MGI0MjI1OTg0YmQ4OGYyYTAxZTUyZC90YWJsZXJhbmdlOmQ1ZjM4ZjlhNTQwYjQyMjU5ODRiZDg4ZjJhMDFlNTJkXzE0LTEtMS0xLTA_01501c80-73e5-45fb-a2d4-acf35624f07e",
+        "context_id": "ic99fa9f590ad4729820c7d8bf24fd6d5_I20211231",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "id3VybDovL2RvY3MudjEvZG9jOjJmNjk3NWE1NjM2MDRiMGNiMWJmZmEwMGE1MGRiM2VkL3NlYzoyZjY5NzVhNTYzNjA0YjBjYjFiZmZhMDBhNTBkYjNlZF8xMTIvZnJhZzo5NjU2NjM4ODUxMmI0MGFjOWFlNjIwY2I2NTAwZjA1Zi90YWJsZTpkNWYzOGY5YTU0MGI0MjI1OTg0YmQ4OGYyYTAxZTUyZC90YWJsZXJhbmdlOmQ1ZjM4ZjlhNTQwYjQyMjU5ODRiZDg4ZjJhMDFlNTJkXzE0LTEtMS0xLTA_01501c80-73e5-45fb-a2d4-acf35624f07e",
+            "context_id": "ic99fa9f590ad4729820c7d8bf24fd6d5_I20211231",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "id3VybDovL2RvY3MudjEvZG9jOjJmNjk3NWE1NjM2MDRiMGNiMWJmZmEwMGE1MGRiM2VkL3NlYzoyZjY5NzVhNTYzNjA0YjBjYjFiZmZhMDBhNTBkYjNlZF8xOTYvZnJhZzoxMDQ3MzAyYzE4NDk0YmQ4OWJiNDhkYmM2M2QwMjUzOC90YWJsZTo5MGU0ZmFlN2QzZGQ0MzQ5YWRkNWI4NzNkNTg1MjA2NC90YWJsZXJhbmdlOjkwZTRmYWU3ZDNkZDQzNDlhZGQ1Yjg3M2Q1ODUyMDY0XzQtMS0xLTEtMA_d99c837d-1162-4d80-b7f4-9a55a7efb659",
+            "context_id": "ic99fa9f590ad4729820c7d8bf24fd6d5_I20211231",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "id3VybDovL2RvY3MudjEvZG9jOjJmNjk3NWE1NjM2MDRiMGNiMWJmZmEwMGE1MGRiM2VkL3NlYzoyZjY5NzVhNTYzNjA0YjBjYjFiZmZhMDBhNTBkYjNlZF8xOTYvZnJhZzoxMDQ3MzAyYzE4NDk0YmQ4OWJiNDhkYmM2M2QwMjUzOC90YWJsZTpkYjIxMTJmZWRmNzk0YzEyYmUxYjc3Yjk3Y2FlMzJhNC90YWJsZXJhbmdlOmRiMjExMmZlZGY3OTRjMTJiZTFiNzdiOTdjYWUzMmE0XzQtMS0xLTEtMA_455ddb73-a98a-4aae-8493-2cb76edab97e",
+            "context_id": "ic99fa9f590ad4729820c7d8bf24fd6d5_I20211231",
+            "decimals": "-6"
+          }
+        ],
+        "document": "MS_2021_000089542122000400.html",
+        "sha256": "0faaaff0321c4628598bb1211a05fd7bb8569d3eacb59bdc1d5e896b3ca44ad1"
+      }
+    ],
+    "numeric_observed": [
+      {
+        "id": "E1",
+        "ticker": "C",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2021",
+        "period_start": null,
+        "period_end": "2021-12-31",
+        "value": "2291413000000",
+        "display": "2 291,41 Md$",
+        "display_exact": "2 291 413 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Assets",
+        "document": "C_2021_000083100122000036.html",
+        "doc_type": "10-K",
+        "accession_number": "0000831001-22-000036",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100122000036/c-20211231.htm",
+        "sha256": "8a6a5d07930b1cb421729f5d8b9912ea002d0a3324900ae8f9ce1a1d7ad59a50",
+        "fact_id": "id3VybDovL2RvY3MudjEvZG9jOmY1ZWFlMjRlZjU1MTRiZmM5N2M2MWIzNTJkMDE3YWNhL3NlYzpmNWVhZTI0ZWY1NTE0YmZjOTdjNjFiMzUyZDAxN2FjYV8xNzgvZnJhZzo2MjQ4MGIyNzkxYWY0ZmU2OGJhMTA3ZGE5NzVjOTQ1MC90YWJsZTo2NDk3NTllYmMwOTI0NmY1YjU2MTNhYTQxYzQ5N2ZlYy90YWJsZXJhbmdlOjY0OTc1OWViYzA5MjQ2ZjViNTYxM2FhNDFjNDk3ZmVjXzIzLTEtMS0xLTA_bee02fc6-e5c4-43fd-afc1-f2e231834eac",
+        "context_id": "i54d4d48ca50d4410b24a1412c935ff1f_I20211231",
+        "decimals": "-6",
+        "form": "10-K"
+      },
+      {
+        "id": "E2",
+        "ticker": "MS",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2021",
+        "period_start": null,
+        "period_end": "2021-12-31",
+        "value": "1188140000000",
+        "display": "1 188,14 Md$",
+        "display_exact": "1 188 140 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Assets",
+        "document": "MS_2021_000089542122000400.html",
+        "doc_type": "10-K",
+        "accession_number": "0000895421-22-000400",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542122000400/ms-20211231.htm",
+        "sha256": "0faaaff0321c4628598bb1211a05fd7bb8569d3eacb59bdc1d5e896b3ca44ad1",
+        "fact_id": "id3VybDovL2RvY3MudjEvZG9jOjJmNjk3NWE1NjM2MDRiMGNiMWJmZmEwMGE1MGRiM2VkL3NlYzoyZjY5NzVhNTYzNjA0YjBjYjFiZmZhMDBhNTBkYjNlZF8xMTIvZnJhZzo5NjU2NjM4ODUxMmI0MGFjOWFlNjIwY2I2NTAwZjA1Zi90YWJsZTpkNWYzOGY5YTU0MGI0MjI1OTg0YmQ4OGYyYTAxZTUyZC90YWJsZXJhbmdlOmQ1ZjM4ZjlhNTQwYjQyMjU5ODRiZDg4ZjJhMDFlNTJkXzE0LTEtMS0xLTA_01501c80-73e5-45fb-a2d4-acf35624f07e",
+        "context_id": "ic99fa9f590ad4729820c7d8bf24fd6d5_I20211231",
+        "decimals": "-6",
+        "form": "10-K"
+      }
+    ],
+    "numeric_hits": 2,
+    "numeric_provenance_hits": 2,
+    "numeric_total": 2,
+    "bank_period_match": true,
+    "success": true,
+    "topic_each_bank": null,
+    "research": [],
+    "ms": 355.22,
+    "mode": "deterministic_financial",
+    "protocol": "stage54-v4-final",
+    "case": 20,
+    "group": "comparison",
+    "question": "Compare total assets of C and MS in 2021",
+    "strategy": "assistant_documentary",
+    "sequence": 20,
+    "recorded_at_utc": "2026-12-16T20:59:29.383625+00:00",
+    "load_before": null
+  },
+  "digest": "7b14af0ea16abcd940b9d571df173c6b7bb48b41671fbd74683ad1c1ac120bb3"
+}

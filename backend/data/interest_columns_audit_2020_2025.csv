@@ -1,0 +1,13 @@
+﻿bank,year,indicator,status,value_pct,table_index,logical_column,candidate_table_count,candidate_count,source_file
+GS,2020,net_yield_on_interest_earning_assets,COLUMN_MATCH_FOUND,0.48,1013,3,1,1,.cache/sec_filings_catalogue/GS_2020_000119312521049380.html
+GS,2021,net_yield_on_interest_earning_assets,COLUMN_MATCH_FOUND,0.53,1067,3,1,1,.cache/sec_filings_catalogue/GS_2021_000119312522052682.html
+GS,2022,net_yield_on_interest_earning_assets,COLUMN_MATCH_FOUND,0.55,456,3,1,1,.cache/sec_filings_catalogue/GS_2022_000088698223000003.html
+GS,2023,net_yield_on_interest_earning_assets,COLUMN_MATCH_FOUND,0.44,467,3,1,1,.cache/sec_filings_catalogue/GS_2023_000088698224000006.html
+GS,2024,net_yield_on_interest_earning_assets,COLUMN_MATCH_FOUND,0.51,469,3,1,1,.cache/sec_filings_catalogue/GS_2024_000088698225000005.html
+GS,2025,net_yield_on_interest_earning_assets,COLUMN_MATCH_FOUND,0.82,468,3,1,1,.cache/sec_filings_catalogue/GS_2025_000088698226000091.html
+MS,2020,net_interest_rate_spread,COLUMN_MATCH_FOUND,0.8,615,9,2,1,.cache/sec_filings_catalogue/MS_2020_000089542121000286.html
+MS,2021,net_interest_rate_spread,COLUMN_MATCH_FOUND,0.9,581,9,2,1,.cache/sec_filings_catalogue/MS_2021_000089542122000400.html
+MS,2022,net_interest_rate_spread,COLUMN_MATCH_FOUND,1.0,583,9,2,1,.cache/sec_filings_catalogue/MS_2022_000089542123000284.html
+MS,2023,net_interest_rate_spread,COLUMN_MATCH_FOUND,0.8,597,9,2,1,.cache/sec_filings_catalogue/MS_2023_000089542124000300.html
+MS,2024,net_interest_rate_spread,COLUMN_MATCH_FOUND,0.9,593,9,2,1,.cache/sec_filings_catalogue/MS_2024_000089542125000304.html
+MS,2025,net_interest_rate_spread,COLUMN_MATCH_FOUND,0.9,587,9,2,1,.cache/sec_filings_catalogue/MS_2025_000089542126000086.html

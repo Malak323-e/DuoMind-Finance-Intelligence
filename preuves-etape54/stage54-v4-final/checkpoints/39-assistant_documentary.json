@@ -1,0 +1,459 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "completed",
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 2
+      },
+      {
+        "tool": "research_documentary",
+        "status": "completed",
+        "elapsed_ms": 13
+      },
+      {
+        "tool": "research_documentary",
+        "status": "completed",
+        "elapsed_ms": 15
+      }
+    ],
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "BAC",
+        "MS"
+      ],
+      "intent": "mixed",
+      "quarters": [],
+      "overview": false,
+      "comparison": true,
+      "resolved_question": "Compare total assets and liquidity risk of BAC and MS in 2025",
+      "years": [
+        2025
+      ],
+      "metrics": [
+        "total_assets"
+      ],
+      "topics": [
+        "liquidity risk"
+      ],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Compare total assets and liquidity risk of BAC and MS in 2025",
+            "bank": null,
+            "year": null
+          }
+        },
+        {
+          "tool": "research_documentary",
+          "selection_reason": "Mode demandé explicitement par l'utilisateur.",
+          "arguments": {
+            "question": "liquidity risk",
+            "bank": "BAC",
+            "year": 2025
+          }
+        },
+        {
+          "tool": "research_documentary",
+          "selection_reason": "Mode demandé explicitement par l'utilisateur.",
+          "arguments": {
+            "question": "liquidity risk",
+            "bank": "MS",
+            "year": 2025
+          }
+        }
+      ]
+    },
+    "tool_calls": 3,
+    "model_calls": 0,
+    "reference": [
+      {
+        "bank": "BAC",
+        "year": 2025,
+        "metric": "total_assets",
+        "usd": "3411738000000",
+        "fact": "f-258",
+        "context_id": "c-25",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-258",
+            "context_id": "c-25",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-7595",
+            "context_id": "c-25",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-8241",
+            "context_id": "c-25",
+            "decimals": "-6"
+          }
+        ],
+        "document": "BAC_2025_000007085826000157.html",
+        "sha256": "ec4e02fcf8b3b9226d93d553eda77a129bf211be6b4f67f69738343768349bb1"
+      },
+      {
+        "bank": "MS",
+        "year": 2025,
+        "metric": "total_assets",
+        "usd": "1420270000000",
+        "fact": "f-251",
+        "context_id": "c-18",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-251",
+            "context_id": "c-18",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-6171",
+            "context_id": "c-18",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-6180",
+            "context_id": "c-18",
+            "decimals": "-6"
+          }
+        ],
+        "document": "MS_2025_000089542126000086.html",
+        "sha256": "3ab74aeffe5c31cba28efad7518b2d45605730fa879e5a38fdf32c203585891f"
+      }
+    ],
+    "numeric_observed": [
+      {
+        "id": "E1",
+        "ticker": "BAC",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2025",
+        "period_start": null,
+        "period_end": "2025-12-31",
+        "value": "3411738000000",
+        "display": "3 411,74 Md$",
+        "display_exact": "3 411 738 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Assets",
+        "document": "BAC_2025_000007085826000157.html",
+        "doc_type": "10-K",
+        "accession_number": "0000070858-26-000157",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm",
+        "sha256": "ec4e02fcf8b3b9226d93d553eda77a129bf211be6b4f67f69738343768349bb1",
+        "fact_id": "f-258",
+        "context_id": "c-25",
+        "decimals": "-6",
+        "form": "10-K"
+      },
+      {
+        "id": "E2",
+        "ticker": "MS",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2025",
+        "period_start": null,
+        "period_end": "2025-12-31",
+        "value": "1420270000000",
+        "display": "1 420,27 Md$",
+        "display_exact": "1 420 270 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Assets",
+        "document": "MS_2025_000089542126000086.html",
+        "doc_type": "10-K",
+        "accession_number": "0000895421-26-000086",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm",
+        "sha256": "3ab74aeffe5c31cba28efad7518b2d45605730fa879e5a38fdf32c203585891f",
+        "fact_id": "f-251",
+        "context_id": "c-18",
+        "decimals": "-6",
+        "form": "10-K"
+      }
+    ],
+    "numeric_hits": 2,
+    "numeric_provenance_hits": 2,
+    "numeric_total": 2,
+    "bank_period_match": true,
+    "success": true,
+    "topic_each_bank": true,
+    "research": [
+      {
+        "bank": "BAC",
+        "result": {
+          "plan": {
+            "task": "SEC_DOCUMENT_RESEARCH",
+            "bank": "BAC",
+            "year": 2025,
+            "requires_sources": true,
+            "allow_estimates": false,
+            "rank_complete_passages": true
+          },
+          "sources": [
+            {
+              "source_id": "S1",
+              "bank": "BAC",
+              "year": 2025,
+              "document": "BAC_2025_000007085826000157.html",
+              "accession_number": "0000070858-26-000157",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm",
+              "sha256": "ec4e02fcf8b3b9226d93d553eda77a129bf211be6b4f67f69738343768349bb1",
+              "doc_type": "10-K",
+              "chunk_id": 7904,
+              "excerpt": "h-quality, liquid, unencumbered securities that we can use to meet our contractual and contingent financial obligations as they arise. We manage our liquidity position through line of business and ALM activities, as well as through our legal entity funding strategy, on both a forward and current (including intraday) basis under both expected and stressed conditions. We believe that a centralized approach to funding and liquidity management enhances our ability to monitor liquidity requirements, maximizes access to funding sources, minimizes borrowing costs and facilitates timely responses to liquidity events. We provide centralized funding and liquidity management through a variety of activities, including monitoring of established limits, assessing exposures under both normal and stressed conditions and reviewing liquidity risk management processes and controls. GRM provides oversight of liquidity management across the Corporation, including FLUs and legal entities. GRM oversees the liquidity risk management governance structure, establishes liquidity risk policies, and provides independent review and challenge of the Corporation's liquidity risk management processes. The Board, its risk committee and various management committees oversee the Corporation’s liquidity activities and risk governance. The Board and/or ERC approve our liquidity risk policy, Financial Contingency and Recovery Plan and liquidity risk appetite limits. Management committees responsible for liquidity governance include the Corporation’s Management Risk Committee, Asset and Liability Governance Committee, Liquidity Risk Committee and Asset and Liability Management Investment Committee. For more",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S2",
+              "bank": "BAC",
+              "year": 2025,
+              "document": "BAC_2025_000007085826000157.html",
+              "accession_number": "0000070858-26-000157",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm",
+              "sha256": "ec4e02fcf8b3b9226d93d553eda77a129bf211be6b4f67f69738343768349bb1",
+              "doc_type": "10-K",
+              "chunk_id": 7903,
+              "excerpt": "rvised under the Single Supervisory Mechanism by the European Central Bank. At December 31, 2025, BofASE's capital resources were $11.8 billion, which exceeded the minimum Pillar 1 requirement of $4.0 billion. 53 Bank of America In addition, MLI and BofASE remained conditionally registered with the SEC as security-based swap dealers, and maintained net liquid assets at December 31, 2025 that exceeded the applicable minimum requirements under the Exchange Act. The entities are also registered as swap dealers with the CFTC and met applicable capital requirements at December 31, 2025. Liquidity Risk Funding and Liquidity Risk Management Our primary liquidity risk management objective is to meet expected or unexpected cash flow and collateral requirements, including payments under long-term debt agreements, commitments to extend credit and customer deposit withdrawals, while continuing to support our businesses and customers under a range of economic conditions. To achieve that objective, we analyze and monitor our liquidity risk under expected and stressed conditions, maintain liquidity and access to diverse funding sources, including our stable deposit base, and seek to align liquidity-related incentives and risks. These liquidity risk management practices have allowed us to effectively manage market fluctuations from the elevated interest rate environment, inflationary pressures and changes in the macroeconomic environment. We define liquidity as readily available assets, limited to cash and high-quality, liquid, unencumbered securities that we can use to meet our contractual and contingent financial obligations as they arise. We manage our liquidity position through line",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S3",
+              "bank": "BAC",
+              "year": 2025,
+              "document": "BAC_2025_000007085826000157.html",
+              "accession_number": "0000070858-26-000157",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm",
+              "sha256": "ec4e02fcf8b3b9226d93d553eda77a129bf211be6b4f67f69738343768349bb1",
+              "doc_type": "10-K",
+              "chunk_id": 7763,
+              "excerpt": "ial real estate or our clients’ ability and/or willingness to pay fees, outstanding loans or afford new products. This could also cause insurability risk and/or increased insurance costs to clients. Economic weaknesses, increased or sustained elevated inflation, adverse business conditions, market disruptions, adverse economic or market events, rising interest or capitalization rates, declining asset prices, greater volatility in areas where we have concentrated credit risk or deterioration in real estate values or household incomes may cause us to experience higher credit losses in our portfolios or write down the value of certain assets. We could also experience continued and long-term negative impacts to commercial credit exposure and increased credit losses in industries that may be permanently impacted by changes in consumer preferences, tariffs or other industry disruptions, including from emerging technologies. We also enter into transactions with sovereign nations, U.S. states and municipalities. Uncertain economic or political conditions or policies, such as economic sanctions or increased tariffs, disruptions to capital markets, currency fluctuations, changes in commodity prices and social instability, could adversely impact the operating budgets or credit ratings of government entities and expose us to credit and liquidity risk. Liquidity disruptions in the financial markets may result in our inability to sell, syndicate or realize the value of our positions, increasing concentrations, which could increase RWA and the credit and market risk associated with our positions, and increase operational and litigation costs. We may be adversely affected by weaknesses",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            }
+          ],
+          "agent_trace": [
+            {
+              "agent": "PlannerAgent",
+              "status": "done"
+            },
+            {
+              "agent": "RetrievalAgent",
+              "status": "done",
+              "retrieved": 3
+            }
+          ],
+          "execution_mode": "documentary",
+          "warning": "Recherche documentaire sans LLM ni vérification d'affirmation ; les extraits peuvent être incomplets. La correspondance textuelle ne garantit pas leur pertinence sémantique.",
+          "llm_error": null,
+          "status": "documentary_retrieval",
+          "answer": "Passages documentaires récupérés, à examiner dans leur contexte :\n\n[SEC:S1] We provide centralized funding and liquidity management through a variety of activities, including monitoring of established limits, assessing exposures under both normal and stressed conditions and reviewing liquidity risk management processes and controls.\n\n[SEC:S2] To achieve that objective, we analyze and monitor our liquidity risk under expected and stressed conditions, maintain liquidity and access to diverse funding sources, including our stable deposit base, and seek to align liquidity-related incentives and risks.\n\n[SEC:S3] Uncertain economic or political conditions or policies, such as economic sanctions or increased tariffs, disruptions to capital markets, currency fluctuations, changes in commodity prices and social instability, could adversely impact the operating budgets or credit ratings of government entities and expose us to credit and liquidity risk.",
+          "claims": [],
+          "verification": {
+            "passed": null,
+            "reason": "NO_CLAIMS_TO_VERIFY"
+          }
+        },
+        "checks": {
+          "bank_match": true,
+          "year_match": true,
+          "document_identity_match": true,
+          "accession_match": true,
+          "sha256_match": true,
+          "provenance_match": true,
+          "passage_authentic": true,
+          "bank_period_match": true,
+          "passages": 3,
+          "source_ids_unique": true,
+          "citations": 3,
+          "resolved_references": 3,
+          "citation_resolution": true,
+          "citations_valid": 3,
+          "topic_hits": 3,
+          "topic_match": true,
+          "displayed_quotes_valid": 3,
+          "displayed_quotes_authentic": true,
+          "unmatched_quotes": 0,
+          "claims_aligned": true,
+          "documentary_pass": true
+        }
+      },
+      {
+        "bank": "MS",
+        "result": {
+          "plan": {
+            "task": "SEC_DOCUMENT_RESEARCH",
+            "bank": "MS",
+            "year": 2025,
+            "requires_sources": true,
+            "allow_estimates": false,
+            "rank_complete_passages": true
+          },
+          "sources": [
+            {
+              "source_id": "S1",
+              "bank": "MS",
+              "year": 2025,
+              "document": "MS_2025_000089542126000086.html",
+              "accession_number": "0000895421-26-000086",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm",
+              "sha256": "3ab74aeffe5c31cba28efad7518b2d45605730fa879e5a38fdf32c203585891f",
+              "doc_type": "10-K",
+              "chunk_id": 23559,
+              "excerpt": "as a going concern. Liquidity risk also encompasses the associated funding risks triggered by the market or idiosyncratic stress events that may negatively affect our liquidity and may impact our ability to raise new funding or the cost of new funding. Generally, we incur liquidity and funding risk as a result of our trading, lending, investing and client facilitation activities. Our Liquidity Risk Management Framework is critical to helping ensure that we maintain sufficient liquidity reserves and durable funding sources to meet our daily obligations and to withstand unanticipated stress events. The Liquidity Risk Department is a distinct area in Risk Management responsible for the oversight and monitoring of liquidity risk. The Liquidity Risk Department ensures transparency of material liquidity and funding risks, compliance with established risk limits and escalation of risk concentrations to appropriate senior management. To execute these responsibilities, the Liquidity Risk Department establishes limits in line with our risk appetite, identifies and analyzes emerging liquidity and funding risks to ensure such risks are appropriately mitigated, monitors and reports risk exposures against metrics and limits, and reviews the methodologies and assumptions underpinning our Liquidity Stress Tests to ensure sufficient liquidity and funding under a range of adverse scenarios. The Treasury Department and applicable business units have primary responsibility for evaluating, monitoring and controlling the liquidity and funding risks arising from our business activities and for maintaining processes and controls to manage the key risks inherent in their respective areas. The",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S2",
+              "bank": "MS",
+              "year": 2025,
+              "document": "MS_2025_000089542126000086.html",
+              "accession_number": "0000895421-26-000086",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm",
+              "sha256": "3ab74aeffe5c31cba28efad7518b2d45605730fa879e5a38fdf32c203585891f",
+              "doc_type": "10-K",
+              "chunk_id": 23462,
+              "excerpt": "Risk Management Framework is to ensure that we have access to adequate funding across a wide range of market conditions and time horizons. The framework is designed to enable us to fulfill our financial obligations and support the execution of our business strategies. The following principles guide our Liquidity Risk Management Framework: • Sufficient liquidity resources, which consist of HQLA and cash deposits with banks (“Liquidity Resources”) should be maintained to cover maturing liabilities and other planned and contingent outflows; • Maturity profile of assets and liabilities should be aligned, with limited reliance on short-term funding; • Source, counterparty, currency, region and term of funding should be diversified; and • Liquidity Stress Tests should anticipate, and account for, periods of limited access to funding. The core components of our Liquidity Risk Management Framework are the Required Liquidity Framework, Liquidity Stress Tests and Liquidity Resources, which support our target liquidity profile. Required Liquidity Framework Our Required Liquidity Framework establishes the amount of liquidity we must hold in both normal and stressed environments to ensure that our financial condition and overall soundness are not adversely affected by an inability (or perceived inability) to meet our financial obligations in a timely manner. The Required Liquidity Framework considers the most constraining liquidity requirement to satisfy all regulatory and internal limits at a consolidated and legal entity level. Liquidity Stress Tests We use Liquidity Stress Tests to model external and intercompany liquidity flows across multiple scenarios and a range of time",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S3",
+              "bank": "MS",
+              "year": 2025,
+              "document": "MS_2025_000089542126000086.html",
+              "accession_number": "0000895421-26-000086",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm",
+              "sha256": "3ab74aeffe5c31cba28efad7518b2d45605730fa879e5a38fdf32c203585891f",
+              "doc_type": "10-K",
+              "chunk_id": 23329,
+              "excerpt": "financial condition of the banking organization. For information about the Federal Reserve’s restrictions on capital distributions for large BHCs, see “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Regulatory Requirements—Capital Plans, Stress Tests and the Stress Capital Buffer.” All of these policies and other requirements could affect our ability to pay dividends and/or repurchase stock or require us to provide capital assistance to our U.S. Bank Subsidiaries under circumstances that we would not otherwise decide to do. Liquidity Requirements. In addition to capital regulations, the U.S. banking agencies have adopted liquidity and funding standards, including the LCR, the NSFR, liquidity stress testing and associated liquidity reserve requirements. For more information, see “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Balance Sheet—Regulatory Liquidity Framework.” Systemic Risk Regime. Under rules issued by the Federal Reserve, large BHCs, including Morgan Stanley, must conduct internal liquidity stress tests, maintain unencumbered highly liquid assets to meet projected net cash outflows for 30 days over the range of liquidity stress scenarios used in internal stress tests, and comply with various liquidity risk management requirements. These large BHCs also must comply with a range of risk management and corporate governance requirements. The Federal Reserve also imposes single-counterparty credit limits (“SCCL”) for large banking organizations. U.S. global systemically important banks (“G-SIBs”), including us, are subject",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S4",
+              "bank": "MS",
+              "year": 2025,
+              "document": "MS_2025_000089542126000086.html",
+              "accession_number": "0000895421-26-000086",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm",
+              "sha256": "3ab74aeffe5c31cba28efad7518b2d45605730fa879e5a38fdf32c203585891f",
+              "doc_type": "10-K",
+              "chunk_id": 23501,
+              "excerpt": "excessive risk taking. Head of Non-Financial Risk The Head of Non-Financial Risk, who is independent of business units, reports to the Chief Legal Officer and Chief Administrative Officer. The Head of Non-Financial Risk oversees the compliance, financial crimes and operational risk management functions; independently reviews non-financial risks, including compliance (including conduct), financial crimes, and operational (including cybersecurity) risks, as well as material regulatory risks; and reviews results of risk management processes with the Board, the BAC, the BOTC, the BRC, and the CMDS Committee, as appropriate. The Head of Non-Financial Risk also reports to the Chief Risk Officer as part of his oversight of the ERM Framework. Independent Risk Management Functions The Financial Risk Management functions (Market Risk, Credit Risk, Model Risk, Liquidity Risk, Climate Risk, Electronic Trading Risk and Risk Analytics) and Non-Financial Risk Management functions (Compliance, Global Financial Crimes, and Operational Risk) are independent of our business units and report to the Chief Risk Officer and Head of Non-Financial Risk, respectively. These functions assist senior management and the FRC in monitoring and controlling our risk through a number of control processes. Each function maintains its own risk governance structure with specified individuals and committees responsible for aspects of managing risk. Further discussion about the responsibilities of the risk management functions may be found under “Market Risk,” “Credit Risk,” “Operational Risk,” “Model Risk,” “Liquidity Risk,” “Legal, Regulatory and Compliance Risk,” and “Climate Risk” herein. Support and",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S5",
+              "bank": "MS",
+              "year": 2025,
+              "document": "MS_2025_000089542126000086.html",
+              "accession_number": "0000895421-26-000086",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm",
+              "sha256": "3ab74aeffe5c31cba28efad7518b2d45605730fa879e5a38fdf32c203585891f",
+              "doc_type": "10-K",
+              "chunk_id": 23461,
+              "excerpt": "Other assets 2 17,058 10,703 1,281 29,042 Total assets $ 969,553 $ 433,017 $ 17,700 $ 1,420,270 At December 31, 2024 $ in millions IS WM IM Total Assets Cash and cash equivalents $ 74,079 $ 31,072 $ 235 $ 105,386 Trading assets at fair value 320,003 6,915 4,966 331,884 Investment securities 38,096 121,583 — 159,679 Securities purchased under agreements to resell 100,404 18,161 — 118,565 Securities borrowed 121,901 1,958 — 123,859 Customer and other receivables 47,321 37,196 1,641 86,158 Loans 1 78,607 159,542 4 238,153 Goodwill 435 10,190 6,081 16,706 Intangible assets 27 2,939 3,487 6,453 Other assets 2 15,735 11,292 1,201 28,228 Total assets $ 796,608 $ 400,848 $ 17,615 $ 1,215,071 1. Amounts include loans held for investment, net of ACL, and loans held for sale but exclude loans at fair value, which are included in Trading assets in the balance sheet (see Note 9 to the financial statements). 2. Other assets primarily includes premises, equipment and software, ROU assets related to leases, other investments and deferred tax assets. A substantial portion of total assets consists of cash and cash equivalents, liquid marketable securities and short-term receivables. In the Institutional Securities business segment, these arise from market-making, financing and prime brokerage activities, and in the Wealth Management business segment, these arise from banking activities, including management of the investment portfolio. Liquidity Risk Management Framework The primary goal of our Liquidity Risk Management Framework is to ensure that we have access to adequate funding across a wide range of market conditions and time horizons. The framework is designed to enable us to",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S6",
+              "bank": "MS",
+              "year": 2025,
+              "document": "MS_2025_000089542126000086.html",
+              "accession_number": "0000895421-26-000086",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm",
+              "sha256": "3ab74aeffe5c31cba28efad7518b2d45605730fa879e5a38fdf32c203585891f",
+              "doc_type": "10-K",
+              "chunk_id": 23468,
+              "excerpt": "based on the tenor and interest rate profile of the assets being funded. Treasury similarly allocates interest income to businesses carrying deposit products and other liabilities across the businesses based on the characteristics of those deposits and other liabilities. Secured Financing The liquid nature of the marketable securities and short-term receivables arising principally from sales and trading activities in the Institutional Securities business segment provides us with flexibility in managing the composition of our balance sheet. Secured financing investors principally focus on the quality of the eligible collateral posted. Accordingly, we actively manage our secured financings based on the quality of the assets being funded. We have established longer-tenor secured funding requirements for less liquid asset classes, for which funding may be at risk in the event of a market disruption. We define highly liquid assets as government-issued or government-guaranteed securities with a high degree of fundability and less liquid assets as those that do not meet these criteria. To further minimize the refinancing risk of secured financing for less liquid assets, we have established concentration limits to diversify our investor base and reduce the amount of monthly maturities for secured financing of less liquid assets. As a component of the Liquidity Risk Management Framework, we hold a portion of our Liquidity Resources against the potential disruption to our secured financing capabilities. In general, we maintain a pool of liquid and easily fundable securities, which takes into account HQLA classifications consistent with LCR definitions, and other regulatory",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            }
+          ],
+          "agent_trace": [
+            {
+              "agent": "PlannerAgent",
+              "status": "done"
+            },
+            {
+              "agent": "RetrievalAgent",
+              "status": "done",
+              "retrieved": 6
+            }
+          ],
+          "execution_mode": "documentary",
+          "warning": "Recherche documentaire sans LLM ni vérification d'affirmation ; les extraits peuvent être incomplets. La correspondance textuelle ne garantit pas leur pertinence sémantique.",
+          "llm_error": null,
+          "status": "documentary_retrieval",
+          "answer": "Passages documentaires récupérés, à examiner dans leur contexte :\n\n[SEC:S1] Our Liquidity Risk Management Framework is critical to helping ensure that we maintain sufficient liquidity reserves and durable funding sources to meet our daily obligations and to withstand unanticipated stress events.\n\n[SEC:S2] The following principles guide our Liquidity Risk Management Framework: • Sufficient liquidity resources, which consist of HQLA and cash deposits with banks (“Liquidity Resources”) should be maintained to cover maturing liabilities and other planned and contingent outflows; • Maturity profile of assets and liabilities should be aligned, with limited reliance on short-term funding; • Source, counterparty, currency, region and term of funding should be diversified; and • Liquidity Stress Tests should anticipate, and account for, periods of limited access to funding.\n\n[SEC:S3] Under rules issued by the Federal Reserve, large BHCs, including Morgan Stanley, must conduct internal liquidity stress tests, maintain unencumbered highly liquid assets to meet projected net cash outflows for 30 days over the range of liquidity stress scenarios used in internal stress tests, and comply with various liquidity risk management requirements.",
+          "claims": [],
+          "verification": {
+            "passed": null,
+            "reason": "NO_CLAIMS_TO_VERIFY"
+          }
+        },
+        "checks": {
+          "bank_match": true,
+          "year_match": true,
+          "document_identity_match": true,
+          "accession_match": true,
+          "sha256_match": true,
+          "provenance_match": true,
+          "passage_authentic": true,
+          "bank_period_match": true,
+          "passages": 6,
+          "source_ids_unique": true,
+          "citations": 3,
+          "resolved_references": 3,
+          "citation_resolution": true,
+          "citations_valid": 3,
+          "topic_hits": 3,
+          "topic_match": true,
+          "displayed_quotes_valid": 3,
+          "displayed_quotes_authentic": true,
+          "unmatched_quotes": 0,
+          "claims_aligned": true,
+          "documentary_pass": true
+        }
+      }
+    ],
+    "ms": 49.25,
+    "mode": "deterministic_and_extractive",
+    "protocol": "stage54-v4-final",
+    "case": 39,
+    "group": "mixed",
+    "question": "Compare total assets and liquidity risk of BAC and MS in 2025",
+    "strategy": "assistant_documentary",
+    "sequence": 59,
+    "recorded_at_utc": "2026-12-16T20:59:44.827092+00:00",
+    "load_before": null
+  },
+  "digest": "6894e13cde24b7af0b31f9c9fbacb46d409dca697a622512af50a13047110bd3"
+}

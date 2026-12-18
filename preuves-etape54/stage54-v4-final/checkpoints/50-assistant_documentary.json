@@ -1,0 +1,33 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "clarification_needed",
+    "trace": [],
+    "plan": {
+      "clarification": "Pour comparer, précisez une deuxième banque ou indiquez deux périodes pour la même banque.",
+      "steps": []
+    },
+    "tool_calls": 0,
+    "model_calls": 0,
+    "reference": [],
+    "numeric_observed": [],
+    "numeric_hits": 0,
+    "numeric_provenance_hits": 0,
+    "numeric_total": 0,
+    "bank_period_match": null,
+    "success": true,
+    "topic_each_bank": null,
+    "research": [],
+    "ms": 1.59,
+    "mode": "clarification",
+    "protocol": "stage54-v4-final",
+    "case": 50,
+    "group": "ambiguity",
+    "question": "Compare total assets in 2025",
+    "strategy": "assistant_documentary",
+    "sequence": 70,
+    "recorded_at_utc": "2026-12-16T20:59:44.953100+00:00",
+    "load_before": null
+  },
+  "digest": "1fb0d22e35e3f1943224c9e35794b8559445ac27d0292fa992205571e5418742"
+}

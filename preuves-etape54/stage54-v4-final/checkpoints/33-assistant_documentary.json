@@ -1,0 +1,474 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "completed",
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 2
+      },
+      {
+        "tool": "research_documentary",
+        "status": "completed",
+        "elapsed_ms": 13
+      },
+      {
+        "tool": "research_documentary",
+        "status": "completed",
+        "elapsed_ms": 12
+      }
+    ],
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "C",
+        "BAC"
+      ],
+      "intent": "mixed",
+      "quarters": [],
+      "overview": false,
+      "comparison": true,
+      "resolved_question": "Compare total assets and liquidity risk of C and BAC in 2023",
+      "years": [
+        2023
+      ],
+      "metrics": [
+        "total_assets"
+      ],
+      "topics": [
+        "liquidity risk"
+      ],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Compare total assets and liquidity risk of C and BAC in 2023",
+            "bank": null,
+            "year": null
+          }
+        },
+        {
+          "tool": "research_documentary",
+          "selection_reason": "Mode demandé explicitement par l'utilisateur.",
+          "arguments": {
+            "question": "liquidity risk",
+            "bank": "C",
+            "year": 2023
+          }
+        },
+        {
+          "tool": "research_documentary",
+          "selection_reason": "Mode demandé explicitement par l'utilisateur.",
+          "arguments": {
+            "question": "liquidity risk",
+            "bank": "BAC",
+            "year": 2023
+          }
+        }
+      ]
+    },
+    "tool_calls": 3,
+    "model_calls": 0,
+    "reference": [
+      {
+        "bank": "C",
+        "year": 2023,
+        "metric": "total_assets",
+        "usd": "2411834000000",
+        "fact": "f-260",
+        "context_id": "c-6",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-260",
+            "context_id": "c-6",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-1114",
+            "context_id": "c-6",
+            "decimals": "-6"
+          }
+        ],
+        "document": "C_2023_000083100124000033.html",
+        "sha256": "59660c16f551e8e29209d68054f947f9aa3a048fafa6fd9fc22584140bf0fb4b"
+      },
+      {
+        "bank": "BAC",
+        "year": 2023,
+        "metric": "total_assets",
+        "usd": "3180151000000",
+        "fact": "f-242",
+        "context_id": "c-25",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-242",
+            "context_id": "c-25",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-7538",
+            "context_id": "c-25",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-7979",
+            "context_id": "c-25",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-8183",
+            "context_id": "c-25",
+            "decimals": "-6"
+          }
+        ],
+        "document": "BAC_2023_000007085824000122.html",
+        "sha256": "c6aacbadb449a96f94db4f14daf1faf69c974f4c508b919ad394141f7cf46096"
+      }
+    ],
+    "numeric_observed": [
+      {
+        "id": "E1",
+        "ticker": "C",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2023",
+        "period_start": null,
+        "period_end": "2023-12-31",
+        "value": "2411834000000",
+        "display": "2 411,83 Md$",
+        "display_exact": "2 411 834 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Assets",
+        "document": "C_2023_000083100124000033.html",
+        "doc_type": "10-K",
+        "accession_number": "0000831001-24-000033",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000033/c-20231231.htm",
+        "sha256": "59660c16f551e8e29209d68054f947f9aa3a048fafa6fd9fc22584140bf0fb4b",
+        "fact_id": "f-260",
+        "context_id": "c-6",
+        "decimals": "-6",
+        "form": "10-K"
+      },
+      {
+        "id": "E2",
+        "ticker": "BAC",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2023",
+        "period_start": null,
+        "period_end": "2023-12-31",
+        "value": "3180151000000",
+        "display": "3 180,15 Md$",
+        "display_exact": "3 180 151 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Assets",
+        "document": "BAC_2023_000007085824000122.html",
+        "doc_type": "10-K",
+        "accession_number": "0000070858-24-000122",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085824000122/bac-20231231.htm",
+        "sha256": "c6aacbadb449a96f94db4f14daf1faf69c974f4c508b919ad394141f7cf46096",
+        "fact_id": "f-242",
+        "context_id": "c-25",
+        "decimals": "-6",
+        "form": "10-K"
+      }
+    ],
+    "numeric_hits": 2,
+    "numeric_provenance_hits": 2,
+    "numeric_total": 2,
+    "bank_period_match": true,
+    "success": true,
+    "topic_each_bank": true,
+    "research": [
+      {
+        "bank": "C",
+        "result": {
+          "plan": {
+            "task": "SEC_DOCUMENT_RESEARCH",
+            "bank": "C",
+            "year": 2023,
+            "requires_sources": true,
+            "allow_estimates": false,
+            "rank_complete_passages": true
+          },
+          "sources": [
+            {
+              "source_id": "S1",
+              "bank": "C",
+              "year": 2023,
+              "document": "C_2023_000083100124000033.html",
+              "accession_number": "0000831001-24-000033",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000033/c-20231231.htm",
+              "sha256": "59660c16f551e8e29209d68054f947f9aa3a048fafa6fd9fc22584140bf0fb4b",
+              "doc_type": "10-K",
+              "chunk_id": 14303,
+              "excerpt": "y-specific and/or market liquidity events in varying durations and severity, and (iv) satisfying regulatory requirements, including, but not limited to, those related to resolution planning (see “Resolution Plan” and “Total Loss-Absorbing Capacity (TLAC)” below). Citigroup’s primary liquidity objectives are established by entity, and in aggregate, across two major categories: • Citibank (including Citibank Europe plc, Citibank Singapore Ltd. and Citibank (Hong Kong) Ltd.); and • Citi’s non-bank and other entities, including the parent holding company (Citigroup Inc.), Citi’s primary intermediate holding company (Citicorp LLC), Citi’s broker-dealer subsidiaries (including Citigroup Global Markets Inc., Citigroup Global Markets Limited and Citigroup Global Markets Japan Inc.) and other bank and non-bank subsidiaries that are consolidated into Citigroup (including Citibanamex). At an aggregate Citigroup level, Citi’s goal is to maintain sufficient funding in amount and tenor to fully fund customer assets and to provide an appropriate amount of cash and high-quality liquid assets (as discussed below), even in times of stress, in order to meet its payment obligations as they come due. The liquidity risk management framework provides that, in addition to the aggregate requirements, certain entities be self-sufficient or net providers of liquidity, including in conditions established under their designated stress tests. Citi’s primary funding sources include (i) corporate and consumer deposits via Citi’s bank subsidiaries, including Citibank, N.A. (Citibank), (ii) long-term debt (primarily senior and subordinated debt) mainly issued by Citigroup Inc., as the parent, and",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S2",
+              "bank": "C",
+              "year": 2023,
+              "document": "C_2023_000083100124000033.html",
+              "accession_number": "0000831001-24-000033",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000033/c-20231231.htm",
+              "sha256": "59660c16f551e8e29209d68054f947f9aa3a048fafa6fd9fc22584140bf0fb4b",
+              "doc_type": "10-K",
+              "chunk_id": 14305,
+              "excerpt": "nd Executive Management Committees” above). Significant changes to portfolio asset allocations are approved by the ALCO. Citi also has other ALCOs, which are established at various organizational levels to ensure appropriate oversight for individual entities, countries, franchise businesses and regions, serving as the primary governance committees for managing Citi’s balance sheet and liquidity. As a supplement to ALCO, Citi’s Funding and Liquidity Risk Committee (FLRC) is focused on funding and liquidity risk matters. The FLRC reviews and discusses the funding and liquidity risk profile of, as well as risk management practices for, Citigroup and Citibank and reports its findings and recommendations to each relevant ALCO as appropriate. Liquidity Monitoring and Measurement Stress Testing Liquidity stress testing is performed for each of Citi’s major entities, operating subsidiaries and countries. Stress testing and scenario analyses are intended to quantify the potential impact of an adverse liquidity event on the balance sheet and liquidity position, in order to have sufficient liquidity on hand to manage through such an event. These scenarios include assumptions about significant changes in key funding sources, market triggers (such as credit ratings), potential uses of funding and macroeconomic, geopolitical and other conditions. These conditions include expected and stressed market conditions as well as Company-specific events. Liquidity stress tests are performed to ascertain potential mismatches between liquidity sources and uses over a variety of time horizons and over different stressed conditions. To monitor the liquidity of an entity, these stress tests and",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S3",
+              "bank": "C",
+              "year": 2023,
+              "document": "C_2023_000083100124000033.html",
+              "accession_number": "0000831001-24-000033",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000033/c-20231231.htm",
+              "sha256": "59660c16f551e8e29209d68054f947f9aa3a048fafa6fd9fc22584140bf0fb4b",
+              "doc_type": "10-K",
+              "chunk_id": 14694,
+              "excerpt": "ume greater amounts of single counterparty credit limits than those executed under enforceable master netting agreements. Cash collateral and security collateral in the form of G10 government debt securities are often posted by a party to a master netting agreement to secure the net open exposure of the other party; the receiving party is free to commingle/rehypothecate such collateral in the ordinary course of its business. Nonstandard collateral such as corporate bonds, municipal bonds, U.S. agency securities and/or MBS may also be pledged as collateral for derivative transactions. Security collateral posted to open and maintain a master netting agreement with a counterparty, in the form of cash and/or securities, may from time to time be segregated in an account at a third-party custodian pursuant to a tri-party account control agreement. Information pertaining to Citigroup’s derivatives activities, based on notional amounts, is presented in the table below. Derivative notional amounts are reference amounts from which contractual payments are derived and do not represent a complete measure of Citi’s exposure to derivative transactions. Citi’s derivative exposure arises primarily from market fluctuations (i.e., market risk), counterparty failure (i.e., credit risk) and/or periods of high volatility or financial stress (i.e., liquidity risk), as well as any market valuation adjustments that may be required on the transactions. Moreover, notional amounts do not reflect the netting of offsetting trades. For example, if Citi enters into a receive-fixed interest rate swap with $100 million notional, and offsets this risk with an identical but opposite pay-fixed position",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S4",
+              "bank": "C",
+              "year": 2023,
+              "document": "C_2023_000083100124000033.html",
+              "accession_number": "0000831001-24-000033",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000033/c-20231231.htm",
+              "sha256": "59660c16f551e8e29209d68054f947f9aa3a048fafa6fd9fc22584140bf0fb4b",
+              "doc_type": "10-K",
+              "chunk_id": 14691,
+              "excerpt": "est cost in certain yield curve environments. Derivatives are also used to manage market risks inherent in specific groups of on-balance sheet assets and liabilities, including AFS securities, commodities and borrowings, as well as other interest-sensitive assets and liabilities. In addition, foreign exchange contracts are used to hedge non-U.S.-dollar-denominated debt, foreign currency-denominated AFS securities and net investment exposures. Derivatives may expose Citigroup to market, credit or liquidity risks in excess of the amounts recorded on the Consolidated Balance Sheet. Market risk on a derivative product is the exposure created by potential fluctuations in interest rates, market prices, foreign exchange rates and other factors and is a function of the type of product, the volume of transactions, the tenor and terms of the agreement and the underlying volatility. Credit risk is the exposure to loss in the event of nonperformance by the other party to satisfy a derivative liability where the value of any collateral held by Citi is not adequate to cover such losses. The recognition in earnings of unrealized gains on derivative transactions is subject to management’s assessment of the probability of counterparty default. Liquidity risk is the potential exposure that arises when the size of a derivative position may affect the ability to monetize the position in a reasonable period of time and at a reasonable cost in periods of high volatility and financial stress. Derivative transactions are customarily documented under industry standard master netting agreements, which provide that following an event of default, the non-defaulting party may promptly terminate all",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S5",
+              "bank": "C",
+              "year": 2023,
+              "document": "C_2023_000083100124000033.html",
+              "accession_number": "0000831001-24-000033",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000033/c-20231231.htm",
+              "sha256": "59660c16f551e8e29209d68054f947f9aa3a048fafa6fd9fc22584140bf0fb4b",
+              "doc_type": "10-K",
+              "chunk_id": 14322,
+              "excerpt": "ts described above. In addition, a broad range of mitigating actions are currently included in Citigroup’s and Citibank’s contingency funding plans. For Citigroup, these mitigating factors include, but are not limited to, accessing surplus funding capacity from existing clients, tailoring levels of secured lending and adjusting the size of select trading books and collateralized borrowings at certain Citibank subsidiaries. Mitigating actions available to Citibank include, but are not limited to, selling or financing highly liquid government securities, tailoring levels of secured lending, adjusting the size of select trading assets, reducing loan originations and renewals, raising additional deposits or borrowing from the FHLB or central banks. Citi believes these mitigating actions could substantially reduce the funding and liquidity risk, if any, of the potential downgrades described above. 98 Citibank—Additional Potential Impacts In addition to the above derivative triggers, Citi believes that a potential downgrade of Citibank’s senior debt/long-term rating across any of the three major rating agencies could also have an adverse impact on the commercial paper/short-term rating of Citibank. Citibank has provided liquidity commitments to consolidated asset-backed commercial paper conduits, primarily in the form of asset purchase agreements. As of December 31, 2023, Citibank had liquidity commitments of approximate ly $11.0 billion t o consolidated asset-backed commercial paper conduits, unchanged from December 31, 2022 (see Note 23 ). In addition to the above-referenced liquidity resources of certain Citibank entities, Citibank could reduce the funding and liquidity",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S6",
+              "bank": "C",
+              "year": 2023,
+              "document": "C_2023_000083100124000033.html",
+              "accession_number": "0000831001-24-000033",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000033/c-20231231.htm",
+              "sha256": "59660c16f551e8e29209d68054f947f9aa3a048fafa6fd9fc22584140bf0fb4b",
+              "doc_type": "10-K",
+              "chunk_id": 14323,
+              "excerpt": "changed from December 31, 2022 (see Note 23 ). In addition to the above-referenced liquidity resources of certain Citibank entities, Citibank could reduce the funding and liquidity risk, if any, of the potential downgrades described above through mitigating actions, including repricing or reducing certain commitments to commercial paper conduits. In the event of the potential downgrades described above, Citi believes that certain corporate customers could re-evaluate their deposit relationships with Citibank. This re-evaluation could result in clients adjusting their discretionary deposit levels or changing their depository institution, which could potentially reduce certain deposit levels at Citibank. However, Citi could choose to adjust pricing, offer alternative deposit products to its existing customers or seek to attract deposits from new customers, in addition to the mitigating actions referenced above. 99 MARKET RISK Overview Market risk is the potential for losses arising from changes in the value of Citi’s assets and liabilities resulting from changes in market variables such as interest rates, foreign exchange rates, equity prices, commodity prices and credit spreads, as well as their implied volatilities. Market risk arises from both Citi’s trading and non-trading portfolios. For additional information on market risk and market risk management at Citi, see “Risk Factors” above. Each business is required to establish, with approval from Citi’s market risk management, a market risk limit framework for identified risk factors that clearly defines approved risk profiles and is within the parameters of Citi’s overall risk appetite. These limits are monitored by the",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            }
+          ],
+          "agent_trace": [
+            {
+              "agent": "PlannerAgent",
+              "status": "done"
+            },
+            {
+              "agent": "RetrievalAgent",
+              "status": "done",
+              "retrieved": 6
+            }
+          ],
+          "execution_mode": "documentary",
+          "warning": "Recherche documentaire sans LLM ni vérification d'affirmation ; les extraits peuvent être incomplets. La correspondance textuelle ne garantit pas leur pertinence sémantique.",
+          "llm_error": null,
+          "status": "documentary_retrieval",
+          "answer": "Passages documentaires récupérés, à examiner dans leur contexte :\n\n[SEC:S1] The liquidity risk management framework provides that, in addition to the aggregate requirements, certain entities be self-sufficient or net providers of liquidity, including in conditions established under their designated stress tests.\n\n[SEC:S2] The FLRC reviews and discusses the funding and liquidity risk profile of, as well as risk management practices for, Citigroup and Citibank and reports its findings and recommendations to each relevant ALCO as appropriate.\n\n[SEC:S3] Citi’s derivative exposure arises primarily from market fluctuations (i.e., market risk), counterparty failure (i.e., credit risk) and/or periods of high volatility or financial stress (i.e., liquidity risk), as well as any market valuation adjustments that may be required on the transactions.",
+          "claims": [],
+          "verification": {
+            "passed": null,
+            "reason": "NO_CLAIMS_TO_VERIFY"
+          }
+        },
+        "checks": {
+          "bank_match": true,
+          "year_match": true,
+          "document_identity_match": true,
+          "accession_match": true,
+          "sha256_match": true,
+          "provenance_match": true,
+          "passage_authentic": true,
+          "bank_period_match": true,
+          "passages": 6,
+          "source_ids_unique": true,
+          "citations": 3,
+          "resolved_references": 3,
+          "citation_resolution": true,
+          "citations_valid": 3,
+          "topic_hits": 3,
+          "topic_match": true,
+          "displayed_quotes_valid": 3,
+          "displayed_quotes_authentic": true,
+          "unmatched_quotes": 0,
+          "claims_aligned": true,
+          "documentary_pass": true
+        }
+      },
+      {
+        "bank": "BAC",
+        "result": {
+          "plan": {
+            "task": "SEC_DOCUMENT_RESEARCH",
+            "bank": "BAC",
+            "year": 2023,
+            "requires_sources": true,
+            "allow_estimates": false,
+            "rank_complete_passages": true
+          },
+          "sources": [
+            {
+              "source_id": "S1",
+              "bank": "BAC",
+              "year": 2023,
+              "document": "BAC_2023_000007085824000122.html",
+              "accession_number": "0000070858-24-000122",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085824000122/bac-20231231.htm",
+              "sha256": "c6aacbadb449a96f94db4f14daf1faf69c974f4c508b919ad394141f7cf46096",
+              "doc_type": "10-K",
+              "chunk_id": 6735,
+              "excerpt": "of America 52 customers under a range of economic conditions. To achieve that objective, we analyze and monitor our liquidity risk under expected and stressed conditions, maintain liquidity and access to diverse funding sources, including our stable deposit base, and seek to align liquidity-related incentives and risks. These liquidity risk management practices have allowed us to effectively manage the market stress from increased volatility due to the failure of certain financial institutions in the first half of 2023. Our practices have also allowed us to effectively manage market fluctuations from the rising interest rate environment, inflationary pressures and changes in the macroeconomic environment. We define liquidity as readily available assets, limited to cash and high-quality, liquid, unencumbered securities that we can use to meet our contractual and contingent financial obligations as they arise. We manage our liquidity position through line-of-business and ALM activities, as well as through our legal entity funding strategy, on both a forward and current (including intraday) basis under both expected and stressed conditions. We believe that a centralized approach to funding and liquidity management enhances our ability to monitor liquidity requirements, maximizes access to funding sources, minimizes borrowing costs and facilitates timely responses to liquidity events. The Board approves our liquidity risk policy and the Financial Contingency and Recovery Plan. The ERC establishes our liquidity risk tolerance levels. The MRC is responsible for overseeing liquidity risks and directing management to maintain exposures within the established tolerance levels.",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S2",
+              "bank": "BAC",
+              "year": 2023,
+              "document": "BAC_2023_000007085824000122.html",
+              "accession_number": "0000070858-24-000122",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085824000122/bac-20231231.htm",
+              "sha256": "c6aacbadb449a96f94db4f14daf1faf69c974f4c508b919ad394141f7cf46096",
+              "doc_type": "10-K",
+              "chunk_id": 6736,
+              "excerpt": "s our liquidity risk tolerance levels. The MRC is responsible for overseeing liquidity risks and directing management to maintain exposures within the established tolerance levels. The MRC reviews and monitors our liquidity position and stress testing results, approves certain liquidity risk limits and reviews the impact of strategic decisions on our liquidity. For more information, see Managing Risk on page 44. Under this governance framework, we developed certain funding and liquidity risk management practices which include: maintaining liquidity at Bank of America Corporation (Parent) and selected subsidiaries, including our bank subsidiaries and other regulated entities; determining what amounts of liquidity are appropriate for these entities based on analysis of debt maturities and other potential cash outflows, including those that we may experience during stressed market conditions; diversifying funding sources, considering our asset profile and legal entity structure; and performing contingency planning. NB Holdings Corporation The Parent, which is a separate and distinct legal entity from our bank and nonbank subsidiaries, has an intercompany arrangement with our wholly-owned holding company subsidiary, NB Holdings Corporation (NB Holdings). We have transferred, and agreed to transfer, additional Parent assets not required to satisfy anticipated near-term expenditures to NB Holdings. The Parent is expected to continue to have access to the same flow of dividends, interest and other amounts of cash necessary to service its debt, pay dividends and perform other obligations as it would have had it not entered into these arrangements and transferred any assets.",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S3",
+              "bank": "BAC",
+              "year": 2023,
+              "document": "BAC_2023_000007085824000122.html",
+              "accession_number": "0000070858-24-000122",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085824000122/bac-20231231.htm",
+              "sha256": "c6aacbadb449a96f94db4f14daf1faf69c974f4c508b919ad394141f7cf46096",
+              "doc_type": "10-K",
+              "chunk_id": 6734,
+              "excerpt": "F&S' regulatory net capital was $5.8 billion, which exceeded the minimum requirement of $134 million. Our European broker-dealers are subject to requirements from U.S. and non-U.S. regulators. MLI, a U.K. investment firm, is regulated by the Prudential Regulation Authority and the Financial Conduct Authority and is subject to certain regulatory capital requirements. At December 31, 2023, MLI’s capital resources were $33.9 billion, which exceeded the minimum Pillar 1 requirement of $11.4 billion. BofASE, an authorized credit institution with its head office located in France, is regulated by the Autorité de Contrôle Prudentiel et de Résolution and the Autorité des Marchés Financiers, and supervised under the Single Supervisory Mechanism by the European Central Bank. At December 31, 2023, BofASE's capital resources were $9.6 billion, which exceeded the minimum Pillar 1 requirement of $3.6 billion. In addition, MLI and BofASE became conditionally registered with the SEC as security-based swap dealers in the fourth quarter of 2021, and maintained net liquid assets at December 31, 2023 that exceeded the applicable minimum requirements under the Exchange Act. Liquidity Risk Funding and Liquidity Risk Management Our primary liquidity risk management objective is to meet expected or unexpected cash flow and collateral requirements, including payments under long-term debt agreements, commitments to extend credit and customer deposit withdrawals, while continuing to support our businesses and Bank of America 52 customers under a range of economic conditions. To achieve that objective, we analyze and monitor our liquidity risk under expected and stressed conditions, maintain",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S4",
+              "bank": "BAC",
+              "year": 2023,
+              "document": "BAC_2023_000007085824000122.html",
+              "accession_number": "0000070858-24-000122",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085824000122/bac-20231231.htm",
+              "sha256": "c6aacbadb449a96f94db4f14daf1faf69c974f4c508b919ad394141f7cf46096",
+              "doc_type": "10-K",
+              "chunk_id": 6593,
+              "excerpt": "ay cause us to experience higher credit losses in our portfolios or write down the value of certain assets. We could also experience continued and long-term negative impacts to our commercial credit exposure and an increase in credit losses within those industries that may be permanently impacted by a change in consumer preferences or other industry disruptions. We also enter into transactions with sovereign nations, U.S. states and municipalities. Unfavorable economic or political conditions, disruptions to capital markets, currency fluctuations, changes in oil prices, social instability and changes in government or monetary policies could adversely impact the operating budgets or credit ratings of these government entities and expose us to credit and liquidity risk. Liquidity disruptions in the financial markets may result in our inability to sell, syndicate or realize the value of our positions, increasing concentrations, which could increase RWA and the credit and market risk associated with our positions. We may be adversely affected by weaknesses in the U.S. housing market. During 2023, the U.S. housing market continued to be impacted by higher mortgage rates, including 30-year fixed-rate mortgages that more than doubled from 2021. This has negatively impacted the demand in some cases and underlying collateral for many of our products. Additionally, our mortgage loan production volume is generally influenced by the rate of growth in residential mortgage debt outstanding and the size of the residential mortgage market, both of which have slowed due to higher interest rates and reduced affordability. A deeper downturn in the condition of the U.S. housing market could",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            }
+          ],
+          "agent_trace": [
+            {
+              "agent": "PlannerAgent",
+              "status": "done"
+            },
+            {
+              "agent": "RetrievalAgent",
+              "status": "done",
+              "retrieved": 4
+            }
+          ],
+          "execution_mode": "documentary",
+          "warning": "Recherche documentaire sans LLM ni vérification d'affirmation ; les extraits peuvent être incomplets. La correspondance textuelle ne garantit pas leur pertinence sémantique.",
+          "llm_error": null,
+          "status": "documentary_retrieval",
+          "answer": "Passages documentaires récupérés, à examiner dans leur contexte :\n\n[SEC:S1] These liquidity risk management practices have allowed us to effectively manage the market stress from increased volatility due to the failure of certain financial institutions in the first half of 2023.\n\n[SEC:S2] The MRC reviews and monitors our liquidity position and stress testing results, approves certain liquidity risk limits and reviews the impact of strategic decisions on our liquidity.\n\n[SEC:S3] Liquidity Risk Funding and Liquidity Risk Management Our primary liquidity risk management objective is to meet expected or unexpected cash flow and collateral requirements, including payments under long-term debt agreements, commitments to extend credit and customer deposit withdrawals, while continuing to support our businesses and Bank of America 52 customers under a range of economic conditions.",
+          "claims": [],
+          "verification": {
+            "passed": null,
+            "reason": "NO_CLAIMS_TO_VERIFY"
+          }
+        },
+        "checks": {
+          "bank_match": true,
+          "year_match": true,
+          "document_identity_match": true,
+          "accession_match": true,
+          "sha256_match": true,
+          "provenance_match": true,
+          "passage_authentic": true,
+          "bank_period_match": true,
+          "passages": 4,
+          "source_ids_unique": true,
+          "citations": 3,
+          "resolved_references": 3,
+          "citation_resolution": true,
+          "citations_valid": 3,
+          "topic_hits": 3,
+          "topic_match": true,
+          "displayed_quotes_valid": 3,
+          "displayed_quotes_authentic": true,
+          "unmatched_quotes": 0,
+          "claims_aligned": true,
+          "documentary_pass": true
+        }
+      }
+    ],
+    "ms": 33.35,
+    "mode": "deterministic_and_extractive",
+    "protocol": "stage54-v4-final",
+    "case": 33,
+    "group": "mixed",
+    "question": "Compare total assets and liquidity risk of C and BAC in 2023",
+    "strategy": "assistant_documentary",
+    "sequence": 53,
+    "recorded_at_utc": "2026-12-16T20:59:44.310108+00:00",
+    "load_before": null
+  },
+  "digest": "f98a6f120c4c8ad842600512038b8b3463a0143c6af56296833988efc7aeaa92"
+}

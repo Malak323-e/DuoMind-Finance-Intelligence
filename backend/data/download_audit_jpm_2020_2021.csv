@@ -1,0 +1,3 @@
+﻿ticker,fiscal_year,accession_number,document_url,status,size_bytes,sha256,local_path,error
+JPM,2020,0000019617-21-000236,https://www.sec.gov/Archives/edgar/data/19617/000001961721000236/jpm-20201231.htm,downloaded,16943571,6955a00bb8c178c5d856d6a036443c9b9c1fbb7c6907ac0bfc5490f0226d145b,.cache/sec_filings_catalogue/JPM_2020_000001961721000236.html,
+JPM,2021,0000019617-22-000272,https://www.sec.gov/Archives/edgar/data/19617/000001961722000272/jpm-20211231.htm,downloaded,16005876,d88f77a1693d62da4df4e92e36dd9e9cdcb18fb27f7a0a3a80f44ac89a1308fd,.cache/sec_filings_catalogue/JPM_2021_000001961722000272.html,

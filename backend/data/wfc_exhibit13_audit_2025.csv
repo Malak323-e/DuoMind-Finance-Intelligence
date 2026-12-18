@@ -1,0 +1,2 @@
+ticker,year,status,exhibit_url,local_path,size_bytes,sha256,error
+WFC,2025,cached,https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/wfc-20251231.htm,.cache/sec_filings_catalogue/WFC_2025_exhibit13.html,11595726,0d63831ad3871cbda16ec930404c4fdf7d2756e496ae9cc7010d8ebd3d4ce5b8,

@@ -1,0 +1,160 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "completed",
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 145
+      }
+    ],
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "C",
+        "GS"
+      ],
+      "intent": "quantitative",
+      "quarters": [],
+      "overview": false,
+      "comparison": true,
+      "resolved_question": "Compare total liabilities of C and GS in 2022",
+      "years": [
+        2022
+      ],
+      "metrics": [
+        "total_liabilities"
+      ],
+      "topics": [],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Compare total liabilities of C and GS in 2022",
+            "bank": null,
+            "year": null
+          }
+        }
+      ]
+    },
+    "tool_calls": 1,
+    "model_calls": 0,
+    "reference": [
+      {
+        "bank": "C",
+        "year": 2022,
+        "metric": "total_liabilities",
+        "usd": "2214838000000",
+        "fact": "id3VybDovL2RvY3MudjEvZG9jOjg2N2RhNjVkODdmMDQ2NDViODg0MjkyZGNmOTFmZmEwL3NlYzo4NjdkYTY1ZDg3ZjA0NjQ1Yjg4NDI5MmRjZjkxZmZhMF8xOTkvZnJhZzpkMWRjYTJkOGNiNDc0YjAwOWI4MWNkMTEzM2M5MTQwMC90YWJsZToxYTRiYTMwZWY4MGY0ZThjYjVkYmVjZDliZWY5YzFkMi90YWJsZXJhbmdlOjFhNGJhMzBlZjgwZjRlOGNiNWRiZWNkOWJlZjljMWQyXzE1LTEtMS0xLTE0NTc4Nw_8cce0a61-01d0-43ed-a7bf-bdc406813a51",
+        "context_id": "ibc312fb54f114df58c2ec7975aeb08f6_I20221231",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "id3VybDovL2RvY3MudjEvZG9jOjg2N2RhNjVkODdmMDQ2NDViODg0MjkyZGNmOTFmZmEwL3NlYzo4NjdkYTY1ZDg3ZjA0NjQ1Yjg4NDI5MmRjZjkxZmZhMF8xOTkvZnJhZzpkMWRjYTJkOGNiNDc0YjAwOWI4MWNkMTEzM2M5MTQwMC90YWJsZToxYTRiYTMwZWY4MGY0ZThjYjVkYmVjZDliZWY5YzFkMi90YWJsZXJhbmdlOjFhNGJhMzBlZjgwZjRlOGNiNWRiZWNkOWJlZjljMWQyXzE1LTEtMS0xLTE0NTc4Nw_8cce0a61-01d0-43ed-a7bf-bdc406813a51",
+            "context_id": "ibc312fb54f114df58c2ec7975aeb08f6_I20221231",
+            "decimals": "-6"
+          }
+        ],
+        "document": "C_2022_000083100123000037.html",
+        "sha256": "d8311d5d598f9fe39520b54ded7fc46fa7140fac4065afd3ebf8e5078306a79b"
+      },
+      {
+        "bank": "GS",
+        "year": 2022,
+        "metric": "total_liabilities",
+        "usd": "1324610000000",
+        "fact": "id3VybDovL2RvY3MudjEvZG9jOjg1NGU5M2UwY2Y3NTRkMmE4ZjYzZDEyZjhjMjQ0MmI2L3NlYzo4NTRlOTNlMGNmNzU0ZDJhOGY2M2QxMmY4YzI0NDJiNl8yMi9mcmFnOjk3ZDQxMWQ5ZWNmMjRiYTE4ODUwNzk2YzJiNzc4YTZmL3RhYmxlOmVjNzNjOTk5MDQyYTQ1ZTE4YWFkMWIwNDZiYzk4NTNmL3RhYmxlcmFuZ2U6ZWM3M2M5OTkwNDJhNDVlMThhYWQxYjA0NmJjOTg1M2ZfMjYtMS0xLTEtMTY0NzAy_cb82beed-5060-4c53-81fa-7dfac6c39097",
+        "context_id": "ifca84692ab8f4d2eae08400c0768f7a4_I20221231",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "id3VybDovL2RvY3MudjEvZG9jOjg1NGU5M2UwY2Y3NTRkMmE4ZjYzZDEyZjhjMjQ0MmI2L3NlYzo4NTRlOTNlMGNmNzU0ZDJhOGY2M2QxMmY4YzI0NDJiNl8yMi9mcmFnOjk3ZDQxMWQ5ZWNmMjRiYTE4ODUwNzk2YzJiNzc4YTZmL3RhYmxlOmVjNzNjOTk5MDQyYTQ1ZTE4YWFkMWIwNDZiYzk4NTNmL3RhYmxlcmFuZ2U6ZWM3M2M5OTkwNDJhNDVlMThhYWQxYjA0NmJjOTg1M2ZfMjYtMS0xLTEtMTY0NzAy_cb82beed-5060-4c53-81fa-7dfac6c39097",
+            "context_id": "ifca84692ab8f4d2eae08400c0768f7a4_I20221231",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "id3VybDovL2RvY3MudjEvZG9jOjg1NGU5M2UwY2Y3NTRkMmE4ZjYzZDEyZjhjMjQ0MmI2L3NlYzo4NTRlOTNlMGNmNzU0ZDJhOGY2M2QxMmY4YzI0NDJiNl80My9mcmFnOjY1ODUzNmRmOWU0NzRlNmRhZmVjYzRhYjllYzNlODM4L3RhYmxlOjk4MmI3Y2FmNzBhNzQ1N2NhNzhmOGIzNTM1YjdhNGY1L3RhYmxlcmFuZ2U6OTgyYjdjYWY3MGE3NDU3Y2E3OGY4YjM1MzViN2E0ZjVfMjEtMS0xLTEtMjI0NTYx_5083ed57-a18e-4c59-9d12-b5db0179edbe",
+            "context_id": "ifca84692ab8f4d2eae08400c0768f7a4_I20221231",
+            "decimals": "-6"
+          }
+        ],
+        "document": "GS_2022_000088698223000003.html",
+        "sha256": "3bd9f7450790e6bc8f2252e33be851d9e1fef2c12553f2e62d9a864e093854d5"
+      }
+    ],
+    "numeric_observed": [
+      {
+        "id": "E1",
+        "ticker": "C",
+        "metric": "total_liabilities",
+        "metric_label": "Total des passifs",
+        "period": "FY2022",
+        "period_start": null,
+        "period_end": "2022-12-31",
+        "value": "2214838000000",
+        "display": "2 214,84 Md$",
+        "display_exact": "2 214 838 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Liabilities",
+        "document": "C_2022_000083100123000037.html",
+        "doc_type": "10-K",
+        "accession_number": "0000831001-23-000037",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100123000037/c-20221231.htm",
+        "sha256": "d8311d5d598f9fe39520b54ded7fc46fa7140fac4065afd3ebf8e5078306a79b",
+        "fact_id": "id3VybDovL2RvY3MudjEvZG9jOjg2N2RhNjVkODdmMDQ2NDViODg0MjkyZGNmOTFmZmEwL3NlYzo4NjdkYTY1ZDg3ZjA0NjQ1Yjg4NDI5MmRjZjkxZmZhMF8xOTkvZnJhZzpkMWRjYTJkOGNiNDc0YjAwOWI4MWNkMTEzM2M5MTQwMC90YWJsZToxYTRiYTMwZWY4MGY0ZThjYjVkYmVjZDliZWY5YzFkMi90YWJsZXJhbmdlOjFhNGJhMzBlZjgwZjRlOGNiNWRiZWNkOWJlZjljMWQyXzE1LTEtMS0xLTE0NTc4Nw_8cce0a61-01d0-43ed-a7bf-bdc406813a51",
+        "context_id": "ibc312fb54f114df58c2ec7975aeb08f6_I20221231",
+        "decimals": "-6",
+        "form": "10-K"
+      },
+      {
+        "id": "E2",
+        "ticker": "GS",
+        "metric": "total_liabilities",
+        "metric_label": "Total des passifs",
+        "period": "FY2022",
+        "period_start": null,
+        "period_end": "2022-12-31",
+        "value": "1324610000000",
+        "display": "1 324,61 Md$",
+        "display_exact": "1 324 610 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Liabilities",
+        "document": "GS_2022_000088698223000003.html",
+        "doc_type": "10-K",
+        "accession_number": "0000886982-23-000003",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698223000003/gs-20221231.htm",
+        "sha256": "3bd9f7450790e6bc8f2252e33be851d9e1fef2c12553f2e62d9a864e093854d5",
+        "fact_id": "id3VybDovL2RvY3MudjEvZG9jOjg1NGU5M2UwY2Y3NTRkMmE4ZjYzZDEyZjhjMjQ0MmI2L3NlYzo4NTRlOTNlMGNmNzU0ZDJhOGY2M2QxMmY4YzI0NDJiNl8yMi9mcmFnOjk3ZDQxMWQ5ZWNmMjRiYTE4ODUwNzk2YzJiNzc4YTZmL3RhYmxlOmVjNzNjOTk5MDQyYTQ1ZTE4YWFkMWIwNDZiYzk4NTNmL3RhYmxlcmFuZ2U6ZWM3M2M5OTkwNDJhNDVlMThhYWQxYjA0NmJjOTg1M2ZfMjYtMS0xLTEtMTY0NzAy_cb82beed-5060-4c53-81fa-7dfac6c39097",
+        "context_id": "ifca84692ab8f4d2eae08400c0768f7a4_I20221231",
+        "decimals": "-6",
+        "form": "10-K"
+      }
+    ],
+    "numeric_hits": 2,
+    "numeric_provenance_hits": 2,
+    "numeric_total": 2,
+    "bank_period_match": true,
+    "success": true,
+    "topic_each_bank": null,
+    "research": [],
+    "ms": 148.09,
+    "mode": "deterministic_financial",
+    "protocol": "stage54-v4-final",
+    "case": 16,
+    "group": "comparison",
+    "question": "Compare total liabilities of C and GS in 2022",
+    "strategy": "assistant_documentary",
+    "sequence": 16,
+    "recorded_at_utc": "2026-12-16T20:59:28.373660+00:00",
+    "load_before": null
+  },
+  "digest": "f519208acdaa3f87f1dd0be7d41af2080501efaced2b35d729b86e07f2555bfb"
+}

@@ -1,0 +1,175 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "completed",
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 63
+      }
+    ],
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "GS",
+        "MS"
+      ],
+      "intent": "quantitative",
+      "quarters": [],
+      "overview": false,
+      "comparison": true,
+      "resolved_question": "Compare total assets of GS and MS in 2024",
+      "years": [
+        2024
+      ],
+      "metrics": [
+        "total_assets"
+      ],
+      "topics": [],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Compare total assets of GS and MS in 2024",
+            "bank": null,
+            "year": null
+          }
+        }
+      ]
+    },
+    "tool_calls": 1,
+    "model_calls": 0,
+    "reference": [
+      {
+        "bank": "GS",
+        "year": 2024,
+        "metric": "total_assets",
+        "usd": "1675972000000",
+        "fact": "f-225",
+        "context_id": "c-14",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-225",
+            "context_id": "c-14",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-582",
+            "context_id": "c-14",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-5855",
+            "context_id": "c-14",
+            "decimals": "-6"
+          }
+        ],
+        "document": "GS_2024_000088698225000005.html",
+        "sha256": "ed155d265944b2db0361f84fc4d0a62510e1398a195225e9174691a8b45102aa"
+      },
+      {
+        "bank": "MS",
+        "year": 2024,
+        "metric": "total_assets",
+        "usd": "1215071000000",
+        "fact": "f-249",
+        "context_id": "c-18",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-249",
+            "context_id": "c-18",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-6172",
+            "context_id": "c-18",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-6181",
+            "context_id": "c-18",
+            "decimals": "-6"
+          }
+        ],
+        "document": "MS_2024_000089542125000304.html",
+        "sha256": "54384a92916835342ae93a64b5f39af540376b7051c72034033e1be70c8d1044"
+      }
+    ],
+    "numeric_observed": [
+      {
+        "id": "E1",
+        "ticker": "GS",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2024",
+        "period_start": null,
+        "period_end": "2024-12-31",
+        "value": "1675972000000",
+        "display": "1 675,97 Md$",
+        "display_exact": "1 675 972 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Assets",
+        "document": "GS_2024_000088698225000005.html",
+        "doc_type": "10-K",
+        "accession_number": "0000886982-25-000005",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698225000005/gs-20241231.htm",
+        "sha256": "ed155d265944b2db0361f84fc4d0a62510e1398a195225e9174691a8b45102aa",
+        "fact_id": "f-225",
+        "context_id": "c-14",
+        "decimals": "-6",
+        "form": "10-K"
+      },
+      {
+        "id": "E2",
+        "ticker": "MS",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2024",
+        "period_start": null,
+        "period_end": "2024-12-31",
+        "value": "1215071000000",
+        "display": "1 215,07 Md$",
+        "display_exact": "1 215 071 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Assets",
+        "document": "MS_2024_000089542125000304.html",
+        "doc_type": "10-K",
+        "accession_number": "0000895421-25-000304",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000304/ms-20241231.htm",
+        "sha256": "54384a92916835342ae93a64b5f39af540376b7051c72034033e1be70c8d1044",
+        "fact_id": "f-249",
+        "context_id": "c-18",
+        "decimals": "-6",
+        "form": "10-K"
+      }
+    ],
+    "numeric_hits": 2,
+    "numeric_provenance_hits": 2,
+    "numeric_total": 2,
+    "bank_period_match": true,
+    "success": true,
+    "topic_each_bank": null,
+    "research": [],
+    "ms": 66.9,
+    "mode": "deterministic_financial",
+    "protocol": "stage54-v4-final",
+    "case": 12,
+    "group": "comparison",
+    "question": "Compare total assets of GS and MS in 2024",
+    "strategy": "assistant_documentary",
+    "sequence": 12,
+    "recorded_at_utc": "2026-12-16T20:59:27.228581+00:00",
+    "load_before": null
+  },
+  "digest": "842f3e04a9ea87bc3107bfcfc319d43262b0f84ff0bdb757826533bd6420e740"
+}

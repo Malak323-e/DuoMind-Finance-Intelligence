@@ -1,0 +1,175 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "completed",
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 168
+      }
+    ],
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "MS",
+        "JPM"
+      ],
+      "intent": "quantitative",
+      "quarters": [],
+      "overview": false,
+      "comparison": true,
+      "resolved_question": "Compare total assets of MS and JPM in 2023",
+      "years": [
+        2023
+      ],
+      "metrics": [
+        "total_assets"
+      ],
+      "topics": [],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Compare total assets of MS and JPM in 2023",
+            "bank": null,
+            "year": null
+          }
+        }
+      ]
+    },
+    "tool_calls": 1,
+    "model_calls": 0,
+    "reference": [
+      {
+        "bank": "MS",
+        "year": 2023,
+        "metric": "total_assets",
+        "usd": "1193693000000",
+        "fact": "f-231",
+        "context_id": "c-17",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-231",
+            "context_id": "c-17",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-6005",
+            "context_id": "c-17",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-6014",
+            "context_id": "c-17",
+            "decimals": "-6"
+          }
+        ],
+        "document": "MS_2023_000089542124000300.html",
+        "sha256": "65887989c428a00c43fc9b562680b7eccc33049f8deefcd319d597e97f9a38e1"
+      },
+      {
+        "bank": "JPM",
+        "year": 2023,
+        "metric": "total_assets",
+        "usd": "3875393000000",
+        "fact": "f-254",
+        "context_id": "c-23",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-254",
+            "context_id": "c-23",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-7637",
+            "context_id": "c-23",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-7934",
+            "context_id": "c-23",
+            "decimals": "-6"
+          }
+        ],
+        "document": "JPM_2023_000001961724000225.html",
+        "sha256": "48ade38c73d045e919b56816b94ff595d9a34efc8fdadfc26f5ecee22198ff36"
+      }
+    ],
+    "numeric_observed": [
+      {
+        "id": "E1",
+        "ticker": "MS",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2023",
+        "period_start": null,
+        "period_end": "2023-12-31",
+        "value": "1193693000000",
+        "display": "1 193,69 Md$",
+        "display_exact": "1 193 693 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Assets",
+        "document": "MS_2023_000089542124000300.html",
+        "doc_type": "10-K",
+        "accession_number": "0000895421-24-000300",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542124000300/ms-20231231.htm",
+        "sha256": "65887989c428a00c43fc9b562680b7eccc33049f8deefcd319d597e97f9a38e1",
+        "fact_id": "f-231",
+        "context_id": "c-17",
+        "decimals": "-6",
+        "form": "10-K"
+      },
+      {
+        "id": "E2",
+        "ticker": "JPM",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2023",
+        "period_start": null,
+        "period_end": "2023-12-31",
+        "value": "3875393000000",
+        "display": "3 875,39 Md$",
+        "display_exact": "3 875 393 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Assets",
+        "document": "JPM_2023_000001961724000225.html",
+        "doc_type": "10-K",
+        "accession_number": "0000019617-24-000225",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961724000225/jpm-20231231.htm",
+        "sha256": "48ade38c73d045e919b56816b94ff595d9a34efc8fdadfc26f5ecee22198ff36",
+        "fact_id": "f-254",
+        "context_id": "c-23",
+        "decimals": "-6",
+        "form": "10-K"
+      }
+    ],
+    "numeric_hits": 2,
+    "numeric_provenance_hits": 2,
+    "numeric_total": 2,
+    "bank_period_match": true,
+    "success": true,
+    "topic_each_bank": null,
+    "research": [],
+    "ms": 172.17,
+    "mode": "deterministic_financial",
+    "protocol": "stage54-v4-final",
+    "case": 19,
+    "group": "comparison",
+    "question": "Compare total assets of MS and JPM in 2023",
+    "strategy": "assistant_documentary",
+    "sequence": 19,
+    "recorded_at_utc": "2026-12-16T20:59:28.890641+00:00",
+    "load_before": null
+  },
+  "digest": "56bee99acd20a3cb64af86a3aa2993e9cfbaf52fe759c9549b36e8e2219f27db"
+}

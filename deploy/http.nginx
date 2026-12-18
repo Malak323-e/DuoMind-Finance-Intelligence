@@ -1,0 +1,14 @@
+server {
+    listen 80 default_server;
+    server_name _;
+    return 444;
+}
+server {
+    listen 80;
+    server_name DOMAIN_NAME;
+    location ^~ /.well-known/acme-challenge/ {
+        root /var/www/duomind-acme;
+        try_files $uri =404;
+    }
+    location / { return 308 https://DOMAIN_NAME$request_uri; }
+}

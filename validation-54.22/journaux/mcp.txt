@@ -1,0 +1,6 @@
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+{"tool": "search_sec", "status": "documentary_retrieval", "evidence_count": 6}
+{"tool": "financial_metric", "status": "ok", "evidence_count": 1}
+Discovery, schemas, invalid argument and both scoped reads passed.

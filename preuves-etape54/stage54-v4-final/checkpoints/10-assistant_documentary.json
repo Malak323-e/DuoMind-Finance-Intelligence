@@ -1,0 +1,120 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "completed",
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 4
+      }
+    ],
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "MS"
+      ],
+      "intent": "quantitative",
+      "quarters": [],
+      "overview": false,
+      "comparison": false,
+      "resolved_question": "Total assets MS 2025",
+      "years": [
+        2025
+      ],
+      "metrics": [
+        "total_assets"
+      ],
+      "topics": [],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Total assets MS 2025",
+            "bank": null,
+            "year": null
+          }
+        }
+      ]
+    },
+    "tool_calls": 1,
+    "model_calls": 0,
+    "reference": [
+      {
+        "bank": "MS",
+        "year": 2025,
+        "metric": "total_assets",
+        "usd": "1420270000000",
+        "fact": "f-251",
+        "context_id": "c-18",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-251",
+            "context_id": "c-18",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-6171",
+            "context_id": "c-18",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-6180",
+            "context_id": "c-18",
+            "decimals": "-6"
+          }
+        ],
+        "document": "MS_2025_000089542126000086.html",
+        "sha256": "3ab74aeffe5c31cba28efad7518b2d45605730fa879e5a38fdf32c203585891f"
+      }
+    ],
+    "numeric_observed": [
+      {
+        "id": "E1",
+        "ticker": "MS",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2025",
+        "period_start": null,
+        "period_end": "2025-12-31",
+        "value": "1420270000000",
+        "display": "1 420,27 Md$",
+        "display_exact": "1 420 270 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Assets",
+        "document": "MS_2025_000089542126000086.html",
+        "doc_type": "10-K",
+        "accession_number": "0000895421-26-000086",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm",
+        "sha256": "3ab74aeffe5c31cba28efad7518b2d45605730fa879e5a38fdf32c203585891f",
+        "fact_id": "f-251",
+        "context_id": "c-18",
+        "decimals": "-6",
+        "form": "10-K"
+      }
+    ],
+    "numeric_hits": 1,
+    "numeric_provenance_hits": 1,
+    "numeric_total": 1,
+    "bank_period_match": true,
+    "success": true,
+    "topic_each_bank": null,
+    "research": [],
+    "ms": 8.42,
+    "mode": "deterministic_financial",
+    "protocol": "stage54-v4-final",
+    "case": 10,
+    "group": "financial",
+    "question": "Total assets MS 2025",
+    "strategy": "assistant_documentary",
+    "sequence": 10,
+    "recorded_at_utc": "2026-12-16T20:59:27.148588+00:00",
+    "load_before": null
+  },
+  "digest": "86fb93a708d725c669ddfa4d8d89f0298898b1a47c625cd8aeea7d73ce0a07da"
+}

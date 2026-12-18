@@ -1,0 +1,36 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "answer": "I don't have information on what BAC (Bank of America Corporation) reported about market risk in 2020.",
+    "model": "llama3.2:3b",
+    "status": "unverified",
+    "tool_calls": 0,
+    "model_calls": 1,
+    "verified_citations": null,
+    "corrected": null,
+    "ms": 564.04,
+    "mode": "free_generation_unverified",
+    "success": null,
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "protocol": "stage54-v4-final",
+    "case": 29,
+    "group": "documentary",
+    "question": "What does BAC report about market risk in 2020?",
+    "strategy": "llm_only",
+    "sequence": 79,
+    "recorded_at_utc": "2026-12-16T21:00:08.419704+00:00",
+    "load_before": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 4096,
+      "size_vram": 2561000078
+    },
+    "load_after": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 4096,
+      "size_vram": 2561000078
+    }
+  },
+  "digest": "1f9ad07cf15a3177d004a5bc6513d47ef7db2d063455b7361cf8be18524d9a11"
+}

@@ -1,0 +1,25 @@
+﻿bank,year,metric,value_pct,status,table_id,row_id,approach,source_file,sha256,comparison_pct,comparison_source,comparison_sha256,notes
+WFC,2020,nim,2.27,MATCHED_TWO_FILINGS,11,56,unspecified,.cache/sec_filings_catalogue/WFC_2020_exhibit13.html,9e3893928ec55ba93250aa8fdc5b84c796566e86d0ed4f4772a57c3464ef462d,2.28,.cache/sec_filings_catalogue/WFC_2021_exhibit13.html,436df228a8e4bf569bbc07239a8bd5081993ed6c39d19a6d62dba06971cebb59,primary=UNIQUE; comparison=UNIQUE
+WFC,2020,cet1,,REVIEW_AMBIGUOUS,,,,,,,,,primary=REVIEW_AMBIGUOUS; comparison=REVIEW_AMBIGUOUS
+WFC,2021,nim,2.05,MATCHED_TWO_FILINGS,12,60,unspecified,.cache/sec_filings_catalogue/WFC_2021_exhibit13.html,436df228a8e4bf569bbc07239a8bd5081993ed6c39d19a6d62dba06971cebb59,2.05,.cache/sec_filings_catalogue/WFC_2022_exhibit13.html,5c96a92c1bb27b143dfe9b0e078c21914bca4acbfcdd43edadeaeef56bbf56e7,primary=UNIQUE; comparison=UNIQUE
+WFC,2021,cet1,,REVIEW_AMBIGUOUS,,,,,,,,,primary=REVIEW_AMBIGUOUS; comparison=REVIEW_AMBIGUOUS
+WFC,2022,nim,2.63,MATCHED_TWO_FILINGS,12,58,unspecified,.cache/sec_filings_catalogue/WFC_2022_exhibit13.html,5c96a92c1bb27b143dfe9b0e078c21914bca4acbfcdd43edadeaeef56bbf56e7,2.63,.cache/sec_filings_catalogue/WFC_2023_exhibit13.html,12e51bcef85ea925be3601730b3384c85ecf16a875f4dadb03df83e237cb2b39,primary=UNIQUE; comparison=UNIQUE
+WFC,2022,cet1,,REVIEW_AMBIGUOUS,,,,,,,,,primary=REVIEW_AMBIGUOUS; comparison=REVIEW_AMBIGUOUS
+WFC,2023,nim,3.06,MATCHED_TWO_FILINGS,12,58,unspecified,.cache/sec_filings_catalogue/WFC_2023_exhibit13.html,12e51bcef85ea925be3601730b3384c85ecf16a875f4dadb03df83e237cb2b39,3.06,.cache/sec_filings_catalogue/WFC_2024_exhibit13.html,675413d667e0c43fb759a0993f4c470796ed3153fa4c4f979f74e54e142db121,primary=UNIQUE; comparison=UNIQUE
+WFC,2023,cet1,,REVIEW_AMBIGUOUS,,,,,,,,,primary=REVIEW_AMBIGUOUS; comparison=REVIEW_AMBIGUOUS
+WFC,2024,nim,2.73,MATCHED_TWO_FILINGS,11,60,unspecified,.cache/sec_filings_catalogue/WFC_2024_exhibit13.html,675413d667e0c43fb759a0993f4c470796ed3153fa4c4f979f74e54e142db121,2.73,.cache/sec_filings_catalogue/WFC_2025_exhibit13.html,0d63831ad3871cbda16ec930404c4fdf7d2756e496ae9cc7010d8ebd3d4ce5b8,primary=UNIQUE; comparison=UNIQUE
+WFC,2024,cet1,,REVIEW_AMBIGUOUS,,,,,,,,,primary=REVIEW_AMBIGUOUS; comparison=REVIEW_AMBIGUOUS
+WFC,2025,nim,2.64,REPORTED_SINGLE_FILING,11,52,unspecified,.cache/sec_filings_catalogue/WFC_2025_exhibit13.html,0d63831ad3871cbda16ec930404c4fdf7d2756e496ae9cc7010d8ebd3d4ce5b8,,,,primary=UNIQUE; comparison=NONE
+WFC,2025,cet1,,REVIEW_AMBIGUOUS,,,,,,,,,primary=REVIEW_AMBIGUOUS; comparison=NONE
+C,2020,nim,2.16,REVIEW_MISMATCH,92,7,unspecified,.cache/sec_filings_catalogue/C_2020_000083100121000042.html,635abb3d93685c2ae6769fec05453fca4f7c0eec6994ff136917eb9ab0f40273,2.22,.cache/sec_filings_catalogue/C_2021_000083100122000036.html,8a6a5d07930b1cb421729f5d8b9912ea002d0a3324900ae8f9ce1a1d7ad59a50,primary=UNIQUE; comparison=UNIQUE
+C,2020,cet1,,REVIEW_AMBIGUOUS,,,,,,,,,primary=REVIEW_AMBIGUOUS; comparison=REVIEW_AMBIGUOUS
+C,2021,nim,1.99,MATCHED_TWO_FILINGS,95,7,unspecified,.cache/sec_filings_catalogue/C_2021_000083100122000036.html,8a6a5d07930b1cb421729f5d8b9912ea002d0a3324900ae8f9ce1a1d7ad59a50,1.99,.cache/sec_filings_catalogue/C_2022_000083100123000037.html,d8311d5d598f9fe39520b54ded7fc46fa7140fac4065afd3ebf8e5078306a79b,primary=UNIQUE; comparison=UNIQUE
+C,2021,cet1,,REVIEW_AMBIGUOUS,,,,,,,,,primary=REVIEW_AMBIGUOUS; comparison=REVIEW_AMBIGUOUS
+C,2022,nim,2.25,MATCHED_TWO_FILINGS,89,7,unspecified,.cache/sec_filings_catalogue/C_2022_000083100123000037.html,d8311d5d598f9fe39520b54ded7fc46fa7140fac4065afd3ebf8e5078306a79b,2.25,.cache/sec_filings_catalogue/C_2023_000083100124000033.html,59660c16f551e8e29209d68054f947f9aa3a048fafa6fd9fc22584140bf0fb4b,primary=UNIQUE; comparison=UNIQUE
+C,2022,cet1,,REVIEW_AMBIGUOUS,,,,,,,,,primary=REVIEW_AMBIGUOUS; comparison=REVIEW_AMBIGUOUS
+C,2023,nim,2.46,MATCHED_TWO_FILINGS,90,7,unspecified,.cache/sec_filings_catalogue/C_2023_000083100124000033.html,59660c16f551e8e29209d68054f947f9aa3a048fafa6fd9fc22584140bf0fb4b,2.46,.cache/sec_filings_catalogue/C_2024_000083100125000067.html,636e71aeda499385a346726508bbbb33b352cfd194c802d417828e95950241ec,primary=UNIQUE; comparison=UNIQUE
+C,2023,cet1,,REVIEW_AMBIGUOUS,,,,,,,,,primary=REVIEW_AMBIGUOUS; comparison=REVIEW_AMBIGUOUS
+C,2024,nim,2.4,MATCHED_TWO_FILINGS,92,7,unspecified,.cache/sec_filings_catalogue/C_2024_000083100125000067.html,636e71aeda499385a346726508bbbb33b352cfd194c802d417828e95950241ec,2.4,.cache/sec_filings_catalogue/C_2025_000083100126000011.html,0480cff399b02d85ebb18d582a46ba85b438441af5b6ec6d398016ece1644c82,primary=UNIQUE; comparison=UNIQUE
+C,2024,cet1,,REVIEW_AMBIGUOUS,,,,,,,,,primary=REVIEW_AMBIGUOUS; comparison=REVIEW_AMBIGUOUS
+C,2025,nim,2.47,REPORTED_SINGLE_FILING,83,7,unspecified,.cache/sec_filings_catalogue/C_2025_000083100126000011.html,0480cff399b02d85ebb18d582a46ba85b438441af5b6ec6d398016ece1644c82,,,,primary=UNIQUE; comparison=NONE
+C,2025,cet1,,REVIEW_AMBIGUOUS,,,,,,,,,primary=REVIEW_AMBIGUOUS; comparison=NONE

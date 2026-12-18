@@ -1,0 +1,33 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "clarification_needed",
+    "trace": [],
+    "plan": {
+      "clarification": "L'exercice demandé est hors du périmètre annuel 2020–2025.",
+      "steps": []
+    },
+    "tool_calls": 0,
+    "model_calls": 0,
+    "reference": [],
+    "numeric_observed": [],
+    "numeric_hits": 0,
+    "numeric_provenance_hits": 0,
+    "numeric_total": 0,
+    "bank_period_match": null,
+    "success": true,
+    "topic_each_bank": null,
+    "research": [],
+    "ms": 1.51,
+    "mode": "clarification",
+    "protocol": "stage54-v4-final",
+    "case": 43,
+    "group": "ambiguity",
+    "question": "Total assets JPM 2030",
+    "strategy": "assistant_documentary",
+    "sequence": 63,
+    "recorded_at_utc": "2026-12-16T20:59:44.921085+00:00",
+    "load_before": null
+  },
+  "digest": "ff983861097ae701f9736c60fdd359b7ec4959a3cd3055040bc0ab31f3c4d6ca"
+}

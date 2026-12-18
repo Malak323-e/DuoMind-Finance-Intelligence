@@ -1,0 +1,6 @@
+﻿ticker,year,status,exhibit_url,local_path,size_bytes,sha256,error
+WFC,2020,downloaded,https://www.sec.gov/Archives/edgar/data/72971/000007297121000197/wfc-20201231_d2.htm,.cache/sec_filings_catalogue/WFC_2020_exhibit13.html,16859754,9e3893928ec55ba93250aa8fdc5b84c796566e86d0ed4f4772a57c3464ef462d,
+WFC,2021,downloaded,https://www.sec.gov/Archives/edgar/data/72971/000007297122000096/wfc-20211231_d2.htm,.cache/sec_filings_catalogue/WFC_2021_exhibit13.html,16776505,436df228a8e4bf569bbc07239a8bd5081993ed6c39d19a6d62dba06971cebb59,
+WFC,2022,downloaded,https://www.sec.gov/Archives/edgar/data/72971/000007297123000071/wfc-20221231_d2.htm,.cache/sec_filings_catalogue/WFC_2022_exhibit13.html,14989242,5c96a92c1bb27b143dfe9b0e078c21914bca4acbfcdd43edadeaeef56bbf56e7,
+WFC,2023,downloaded,https://www.sec.gov/Archives/edgar/data/72971/000007297124000064/wfc-20231231_d2.htm,.cache/sec_filings_catalogue/WFC_2023_exhibit13.html,11684732,12e51bcef85ea925be3601730b3384c85ecf16a875f4dadb03df83e237cb2b39,
+WFC,2024,cached,https://www.sec.gov/Archives/edgar/data/72971/000007297125000066/wfc-20241231_d2.htm,.cache/sec_filings_catalogue/WFC_2024_exhibit13.html,10903448,675413d667e0c43fb759a0993f4c470796ed3153fa4c4f979f74e54e142db121,

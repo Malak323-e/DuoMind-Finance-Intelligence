@@ -1,0 +1,73 @@
+﻿ticker,year,source_file,term,found,example_context
+GS,2020,.cache/sec_filings_catalogue/GS_2020_000119312521049380.html,net_interest_margin,False,
+GS,2020,.cache/sec_filings_catalogue/GS_2020_000119312521049380.html,net_interest_yield,False,
+GS,2020,.cache/sec_filings_catalogue/GS_2020_000119312521049380.html,net_yield_on_earning_assets,True,"1.95% Interest rate spread 0.42% 0.34% 0.31% U.S. 0.51% 0.10% 0.17% Non-U.S. 0.43% 1.07% 0.80% Net yield on interest-earning assets 0.48% 0.50% 0.43% In the tables above: • Assets, liabilities and interest are classified as U.S. and non-U.S. based on the location of"
+GS,2020,.cache/sec_filings_catalogue/GS_2020_000119312521049380.html,net_interest_rate_spread,False,
+GS,2020,.cache/sec_filings_catalogue/GS_2020_000119312521049380.html,net_interest_spread,False,
+GS,2020,.cache/sec_filings_catalogue/GS_2020_000119312521049380.html,net_interest_income,True,he life of the fund exceeds certain threshold returns. • Private banking and lending. Includes net interest income allocated to deposit-taking and net interest income earned on lending activities for wealth management clients. 4 Goldman Sachs 2020 F
+GS,2021,.cache/sec_filings_catalogue/GS_2021_000119312522052682.html,net_interest_margin,False,
+GS,2021,.cache/sec_filings_catalogue/GS_2021_000119312522052682.html,net_interest_yield,False,
+GS,2021,.cache/sec_filings_catalogue/GS_2021_000119312522052682.html,net_yield_on_earning_assets,True,"2.15% Interest rate spread 0.50% 0.42% 0.34% U.S. 0.62% 0.51% 0.10% Non-U.S. 0.37% 0.43% 1.07% Net yield on interest-earning assets 0.53% 0.48% 0.50% In the tables above: • Assets, liabilities and interest are classified as U.S. and non-U.S. based on the location of"
+GS,2021,.cache/sec_filings_catalogue/GS_2021_000119312522052682.html,net_interest_rate_spread,False,
+GS,2021,.cache/sec_filings_catalogue/GS_2021_000119312522052682.html,net_interest_spread,False,
+GS,2021,.cache/sec_filings_catalogue/GS_2021_000119312522052682.html,net_interest_income,True,"rtain of our corporate and financial institution clients. Transaction banking revenues include net interest income attributed to transaction banking deposits. Global Markets Global Markets serves our clients who buy and sell financial products, rais"
+GS,2022,.cache/sec_filings_catalogue/GS_2022_000088698223000003.html,net_interest_margin,True,"t expense could increase faster than our interest income, reducing our net interest income and net interest margin; certain of our investments could continue to incur losses or generally low levels of returns; AUS could decline, reducing management"
+GS,2022,.cache/sec_filings_catalogue/GS_2022_000088698223000003.html,net_interest_yield,False,
+GS,2022,.cache/sec_filings_catalogue/GS_2022_000088698223000003.html,net_yield_on_earning_assets,True,"erest rate spread 0.46 % 0.50 % 0.42 % U.S. 0.70 % 0.62 % 0.51 % Non-U.S. 0.28 % 0.37 % 0.43 % Net yield on interest-earning assets 0.55 % 0.53 % 0.48 % In the tables above: • Assets, liabilities and interest are classified as U.S. and non-U.S. based on the location"
+GS,2022,.cache/sec_filings_catalogue/GS_2022_000088698223000003.html,net_interest_rate_spread,False,
+GS,2022,.cache/sec_filings_catalogue/GS_2022_000088698223000003.html,net_interest_spread,False,
+GS,2022,.cache/sec_filings_catalogue/GS_2022_000088698223000003.html,net_interest_income,True,services through Marcus Invest to U.S. customers. Private banking and lending revenues include net interest income allocated to deposits and net interest income earned on loans to individual clients. • Equity investments. Includes investing activiti
+GS,2023,.cache/sec_filings_catalogue/GS_2023_000088698224000006.html,net_interest_margin,True,"t expense could increase faster than our interest income, reducing our net interest income and net interest margin; certain of our investments could continue to incur losses or generally low levels of returns; AUS could decline, or the composition o"
+GS,2023,.cache/sec_filings_catalogue/GS_2023_000088698224000006.html,net_interest_yield,False,
+GS,2023,.cache/sec_filings_catalogue/GS_2023_000088698224000006.html,net_yield_on_earning_assets,True,"erest rate spread 0.13 % 0.46 % 0.50 % U.S. 0.23 % 0.70 % 0.62 % Non-U.S. 0.81 % 0.28 % 0.37 % Net yield on interest-earning assets 0.44 % 0.55 % 0.53 % In the tables above: • Assets, liabilities and interest are classified as U.S. and non-U.S. based on the location"
+GS,2023,.cache/sec_filings_catalogue/GS_2023_000088698224000006.html,net_interest_rate_spread,False,
+GS,2023,.cache/sec_filings_catalogue/GS_2023_000088698224000006.html,net_interest_spread,False,
+GS,2023,.cache/sec_filings_catalogue/GS_2023_000088698224000006.html,net_interest_income,True,services through Marcus Invest to U.S. customers. Private banking and lending revenues include net interest income allocated to deposits and net interest income earned on loans to individual clients. • Equity investments. Includes investing activiti
+GS,2024,.cache/sec_filings_catalogue/GS_2024_000088698225000005.html,net_interest_margin,True,"t expense could increase faster than our interest income, reducing our net interest income and net interest margin; certain of our investments could incur losses or generally low levels of returns; AUS could decline, or the composition of our AUS co"
+GS,2024,.cache/sec_filings_catalogue/GS_2024_000088698225000005.html,net_interest_yield,False,
+GS,2024,.cache/sec_filings_catalogue/GS_2024_000088698225000005.html,net_yield_on_earning_assets,True,"erest rate spread 0.13 % 0.13 % 0.46 % U.S. 0.52 % 0.23 % 0.70 % Non-U.S. 0.50 % 0.81 % 0.28 % Net yield on interest-earning assets 0.51 % 0.44 % 0.55 % In the tables above: • Assets, liabilities and interest are classified as U.S. and non-U.S. based on the location"
+GS,2024,.cache/sec_filings_catalogue/GS_2024_000088698225000005.html,net_interest_rate_spread,False,
+GS,2024,.cache/sec_filings_catalogue/GS_2024_000088698225000005.html,net_interest_spread,False,
+GS,2024,.cache/sec_filings_catalogue/GS_2024_000088698225000005.html,net_interest_income,True,"lth management clients, including through Marcus. Private banking and lending revenues include net interest income allocated to deposits and net interest income earned on loans to individual clients. • Equity investments. Includes investing activiti"
+GS,2025,.cache/sec_filings_catalogue/GS_2025_000088698226000091.html,net_interest_margin,True,"t expense could increase faster than our interest income, reducing our net interest income and net interest margin; certain of our investments could incur losses or generally low levels of returns; AUS could decline, or the composition of our AUS co"
+GS,2025,.cache/sec_filings_catalogue/GS_2025_000088698226000091.html,net_interest_yield,False,
+GS,2025,.cache/sec_filings_catalogue/GS_2025_000088698226000091.html,net_yield_on_earning_assets,True,"erest rate spread 0.47 % 0.13 % 0.13 % U.S. 0.98 % 0.52 % 0.23 % Non-U.S. 0.46 % 0.50 % 0.81 % Net yield on interest-earning assets 0.82 % 0.51 % 0.44 % In the tables above: • Assets, liabilities and interest are classified as U.S. and non-U.S. based on the location"
+GS,2025,.cache/sec_filings_catalogue/GS_2025_000088698226000091.html,net_interest_rate_spread,False,
+GS,2025,.cache/sec_filings_catalogue/GS_2025_000088698226000091.html,net_interest_spread,False,
+GS,2025,.cache/sec_filings_catalogue/GS_2025_000088698226000091.html,net_interest_income,True,"gement services, for corporate and institutional clients. Transaction banking revenues include net interest income attributed to transaction banking deposits. Other also includes investing activities related to our Global Banking & Markets activitie"
+MS,2020,.cache/sec_filings_catalogue/MS_2020_000089542121000286.html,net_interest_margin,True,"commitments, and the persistence of low interest rates has continued to negatively affect our net interest margin in the Wealth Management business segment. Overall for the Firm, increased client trading and capital markets activity has benefited I"
+MS,2020,.cache/sec_filings_catalogue/MS_2020_000089542121000286.html,net_interest_yield,False,
+MS,2020,.cache/sec_filings_catalogue/MS_2020_000089542121000286.html,net_yield_on_earning_assets,False,
+MS,2020,.cache/sec_filings_catalogue/MS_2020_000089542121000286.html,net_interest_rate_spread,True,"5,196 1,066 1.6 Total $ 693,271 $ 3,849 0.6 % $ 621,102 $ 12,404 2.0 % Net interest income and net interest rate spread $ 6,313 0.8 % $ 4,694 0.6 % Effect of Volume and Rate Changes on Net Interest Income 2020 versus 2019 Increase (Decrease) Due to Chang"
+MS,2020,.cache/sec_filings_catalogue/MS_2020_000089542121000286.html,net_interest_spread,False,
+MS,2020,.cache/sec_filings_catalogue/MS_2020_000089542121000286.html,net_interest_income,True,"s and/or the level of client assets, and, in very low interest rate environments, the level of net interest income, which would negatively impact the results of our Wealth Management business segment. Substantial market fluctuations could also cause"
+MS,2021,.cache/sec_filings_catalogue/MS_2021_000089542122000400.html,net_interest_margin,False,
+MS,2021,.cache/sec_filings_catalogue/MS_2021_000089542122000400.html,net_interest_yield,False,
+MS,2021,.cache/sec_filings_catalogue/MS_2021_000089542122000400.html,net_yield_on_earning_assets,False,
+MS,2021,.cache/sec_filings_catalogue/MS_2021_000089542122000400.html,net_interest_rate_spread,True,",958 (161) (0.2) Total $ 826,328 $ 1,366 0.2 % $ 693,271 $ 3,849 0.6 % Net interest income and net interest rate spread $ 8,045 0.9 % $ 6,313 0.8 % Effect of Volume and Rate Changes on Net Interest Income 2021 versus 2020 Increase (Decrease) Due to Chang"
+MS,2021,.cache/sec_filings_catalogue/MS_2021_000089542122000400.html,net_interest_spread,False,
+MS,2021,.cache/sec_filings_catalogue/MS_2021_000089542122000400.html,net_interest_income,True,"s and/or the level of client assets, and, in very low interest rate environments, the level of net interest income, which would negatively impact the results of our Wealth Management business segment. Substantial market fluctuations could also cause"
+MS,2022,.cache/sec_filings_catalogue/MS_2022_000089542123000284.html,net_interest_margin,False,
+MS,2022,.cache/sec_filings_catalogue/MS_2022_000089542123000284.html,net_interest_yield,False,
+MS,2022,.cache/sec_filings_catalogue/MS_2022_000089542123000284.html,net_yield_on_earning_assets,False,
+MS,2022,.cache/sec_filings_catalogue/MS_2022_000089542123000284.html,net_interest_rate_spread,True,"185 (437) (0.6) Total $ 861,793 $ 12,268 1.4 % $ 826,328 $ 1,366 0.2 % Net interest income and net interest rate spread $ 9,327 1.0 % $ 8,045 0.9 % Effect of Volume and Rate Changes on Net Interest Income 2022 versus 2021 Increase (Decrease) Due to Chang"
+MS,2022,.cache/sec_filings_catalogue/MS_2022_000089542123000284.html,net_interest_spread,False,
+MS,2022,.cache/sec_filings_catalogue/MS_2022_000089542123000284.html,net_interest_income,True,"of hedges of $876 million in 2022 compared to $195 million in 2021, partially offset by higher net interest income and fees of $701 million in 2022 compared with $509 million in 2021. Also contributing to the decline were losses in 2022 compared wit"
+MS,2023,.cache/sec_filings_catalogue/MS_2023_000089542124000300.html,net_interest_margin,False,
+MS,2023,.cache/sec_filings_catalogue/MS_2023_000089542124000300.html,net_interest_yield,False,
+MS,2023,.cache/sec_filings_catalogue/MS_2023_000089542124000300.html,net_yield_on_earning_assets,False,
+MS,2023,.cache/sec_filings_catalogue/MS_2023_000089542124000300.html,net_interest_rate_spread,True,"91 1,135 1.5 % Total $ 860,556 $ 42,051 4.9 % $ 861,793 $ 12,268 1.4 % Net interest income and net interest rate spread $ 8,230 0.8 % $ 9,327 1.0 % Effect of Volume and Rate Changes on Net Interest Income 2023 versus 2022 Increase (Decrease) Due to Chang"
+MS,2023,.cache/sec_filings_catalogue/MS_2023_000089542124000300.html,net_interest_spread,False,
+MS,2023,.cache/sec_filings_catalogue/MS_2023_000089542124000300.html,net_interest_income,True,"lower mark-to-market losses on corporate loans held for sale, inclusive of hedges, and higher net interest income and fees on corporate loans, mark-to-market gains compared with losses in the prior year on DCP investments and impacts from liquidity"
+MS,2024,.cache/sec_filings_catalogue/MS_2024_000089542125000304.html,net_interest_margin,False,
+MS,2024,.cache/sec_filings_catalogue/MS_2024_000089542125000304.html,net_interest_yield,False,
+MS,2024,.cache/sec_filings_catalogue/MS_2024_000089542125000304.html,net_yield_on_earning_assets,False,
+MS,2024,.cache/sec_filings_catalogue/MS_2024_000089542125000304.html,net_interest_rate_spread,True,"16 3,491 5.5 % Total $ 892,979 $ 45,524 5.1 % $ 860,556 $ 37,619 4.4 % Net interest income and net interest rate spread $ 8,611 0.9 % $ 8,230 0.8 % Effect of Volume and Rate Changes on Net Interest Income 2024 versus 2023 Increase (Decrease) Due to Chang"
+MS,2024,.cache/sec_filings_catalogue/MS_2024_000089542125000304.html,net_interest_spread,False,
+MS,2024,.cache/sec_filings_catalogue/MS_2024_000089542125000304.html,net_interest_income,True,"ts Significant changes to interest rates could adversely affect our results of operations. Our net interest income is sensitive to changes in interest rates, generally resulting in higher net interest income in higher interest rate scenarios and low"
+MS,2025,.cache/sec_filings_catalogue/MS_2025_000089542126000086.html,net_interest_margin,False,
+MS,2025,.cache/sec_filings_catalogue/MS_2025_000089542126000086.html,net_interest_yield,False,
+MS,2025,.cache/sec_filings_catalogue/MS_2025_000089542126000086.html,net_yield_on_earning_assets,False,
+MS,2025,.cache/sec_filings_catalogue/MS_2025_000089542126000086.html,net_interest_rate_spread,True,"37 3,613 5.9 % Total $ 978,521 $ 49,017 5.0 % $ 892,979 $ 45,524 5.1 % Net interest income and net interest rate spread $ 10,046 0.9 % $ 8,611 0.9 % Effect of Volume and Rate Changes on Net Interest Income 2025 versus 2024 Increase (Decrease) Due to Chan"
+MS,2025,.cache/sec_filings_catalogue/MS_2025_000089542126000086.html,net_interest_spread,False,
+MS,2025,.cache/sec_filings_catalogue/MS_2025_000089542126000086.html,net_interest_income,True,"r. Significant changes to interest rates could adversely affect our results of operations. Our net interest income is sensitive to changes in interest rates, generally resulting in higher net interest income in higher interest rate scenarios and low"

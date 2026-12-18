@@ -1,0 +1,504 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "completed",
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 2
+      },
+      {
+        "tool": "research_documentary",
+        "status": "completed",
+        "elapsed_ms": 18
+      },
+      {
+        "tool": "research_documentary",
+        "status": "completed",
+        "elapsed_ms": 20
+      }
+    ],
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "GS",
+        "JPM"
+      ],
+      "intent": "mixed",
+      "quarters": [],
+      "overview": false,
+      "comparison": true,
+      "resolved_question": "Compare total assets and market risk of GS and JPM in 2023",
+      "years": [
+        2023
+      ],
+      "metrics": [
+        "total_assets"
+      ],
+      "topics": [
+        "market risk"
+      ],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Compare total assets and market risk of GS and JPM in 2023",
+            "bank": null,
+            "year": null
+          }
+        },
+        {
+          "tool": "research_documentary",
+          "selection_reason": "Mode demandé explicitement par l'utilisateur.",
+          "arguments": {
+            "question": "market risk",
+            "bank": "GS",
+            "year": 2023
+          }
+        },
+        {
+          "tool": "research_documentary",
+          "selection_reason": "Mode demandé explicitement par l'utilisateur.",
+          "arguments": {
+            "question": "market risk",
+            "bank": "JPM",
+            "year": 2023
+          }
+        }
+      ]
+    },
+    "tool_calls": 3,
+    "model_calls": 0,
+    "reference": [
+      {
+        "bank": "GS",
+        "year": 2023,
+        "metric": "total_assets",
+        "usd": "1641594000000",
+        "fact": "f-204",
+        "context_id": "c-15",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-204",
+            "context_id": "c-15",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-545",
+            "context_id": "c-15",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-5909",
+            "context_id": "c-15",
+            "decimals": "-6"
+          }
+        ],
+        "document": "GS_2023_000088698224000006.html",
+        "sha256": "8b510580fbc3fd3f3e9415fc22f6a6d9f3af64715b746d921396cfda3fac9b1f"
+      },
+      {
+        "bank": "JPM",
+        "year": 2023,
+        "metric": "total_assets",
+        "usd": "3875393000000",
+        "fact": "f-254",
+        "context_id": "c-23",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-254",
+            "context_id": "c-23",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-7637",
+            "context_id": "c-23",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-7934",
+            "context_id": "c-23",
+            "decimals": "-6"
+          }
+        ],
+        "document": "JPM_2023_000001961724000225.html",
+        "sha256": "48ade38c73d045e919b56816b94ff595d9a34efc8fdadfc26f5ecee22198ff36"
+      }
+    ],
+    "numeric_observed": [
+      {
+        "id": "E1",
+        "ticker": "GS",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2023",
+        "period_start": null,
+        "period_end": "2023-12-31",
+        "value": "1641594000000",
+        "display": "1 641,59 Md$",
+        "display_exact": "1 641 594 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Assets",
+        "document": "GS_2023_000088698224000006.html",
+        "doc_type": "10-K",
+        "accession_number": "0000886982-24-000006",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698224000006/gs-20231231.htm",
+        "sha256": "8b510580fbc3fd3f3e9415fc22f6a6d9f3af64715b746d921396cfda3fac9b1f",
+        "fact_id": "f-204",
+        "context_id": "c-15",
+        "decimals": "-6",
+        "form": "10-K"
+      },
+      {
+        "id": "E2",
+        "ticker": "JPM",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2023",
+        "period_start": null,
+        "period_end": "2023-12-31",
+        "value": "3875393000000",
+        "display": "3 875,39 Md$",
+        "display_exact": "3 875 393 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Assets",
+        "document": "JPM_2023_000001961724000225.html",
+        "doc_type": "10-K",
+        "accession_number": "0000019617-24-000225",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961724000225/jpm-20231231.htm",
+        "sha256": "48ade38c73d045e919b56816b94ff595d9a34efc8fdadfc26f5ecee22198ff36",
+        "fact_id": "f-254",
+        "context_id": "c-23",
+        "decimals": "-6",
+        "form": "10-K"
+      }
+    ],
+    "numeric_hits": 2,
+    "numeric_provenance_hits": 2,
+    "numeric_total": 2,
+    "bank_period_match": true,
+    "success": true,
+    "topic_each_bank": true,
+    "research": [
+      {
+        "bank": "GS",
+        "result": {
+          "plan": {
+            "task": "SEC_DOCUMENT_RESEARCH",
+            "bank": "GS",
+            "year": 2023,
+            "requires_sources": true,
+            "allow_estimates": false,
+            "rank_complete_passages": true
+          },
+          "sources": [
+            {
+              "source_id": "S1",
+              "bank": "GS",
+              "year": 2023,
+              "document": "GS_2023_000088698224000006.html",
+              "accession_number": "0000886982-24-000006",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698224000006/gs-20231231.htm",
+              "sha256": "8b510580fbc3fd3f3e9415fc22f6a6d9f3af64715b746d921396cfda3fac9b1f",
+              "doc_type": "10-K",
+              "chunk_id": 18912,
+              "excerpt": "cer, has primary responsibility for assessing, monitoring and managing our market risk through firmwide oversight across our global businesses. Managers in revenue-producing units, Treasury and Market Risk discuss market information, positions and estimated loss scenarios on an ongoing basis. Managers in revenue-producing units and Treasury are accountable for managing risk within prescribed limits. These managers have in-depth knowledge of their positions, markets and the instruments available to hedge their exposures. Market Risk Management Process Our process for managing market risk includes the critical components of our risk management framework described in the “Overview and Structure of Risk Management,” as well as the following: • Monitoring compliance with established market risk limits and reporting our exposures; • Diversifying exposures; • Controlling position sizes; and • Evaluating mitigants, such as economic hedges in related securities or derivatives. Our market risk management systems enable us to perform an independent calculation of Value-at-Risk (VaR), Earnings-at-Risk (EaR) and other stress measures, capture risk measures at individual position levels, attribute risk measures to individual risk factors of each position, report many different views of the risk measures (e.g., by desk, business, product type or entity) and produce ad hoc analyses in a timely manner. Risk Measures We produce risk measures and monitor them against established market risk limits. These measures reflect an extensive range of scenarios and the results are aggregated at product, business and firmwide levels. We use a variety of risk measures to estimate the size of",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S2",
+              "bank": "GS",
+              "year": 2023,
+              "document": "GS_2023_000088698224000006.html",
+              "accession_number": "0000886982-24-000006",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698224000006/gs-20231231.htm",
+              "sha256": "8b510580fbc3fd3f3e9415fc22f6a6d9f3af64715b746d921396cfda3fac9b1f",
+              "doc_type": "10-K",
+              "chunk_id": 18911,
+              "excerpt": "ns” in our Annual Report on Form 10-K for the year ended December 31, 2022 . Goldman Sachs 2023 Form 10-K 103 THE GOLDMAN SACHS GROUP, INC. AND SUBSIDIARIES Management’s Discussion and Analysis Market Risk Management Overview Market risk is the risk of an adverse impact to our earnings due to changes in market conditions. Our assets and liabilities that give rise to market risk primarily include positions held for market making for our clients and for our investing and financing activities, and these positions change based on client demands and our investment opportunities. We employ a variety of risk measures, each described in the respective sections below, to monitor market risk. Categories of market risk include the following: • Interest rate risk: results from exposures to changes in the level, slope and curvature of yield curves, the volatilities of interest rates, prepayment speeds and credit spreads; • Equity price risk: results from exposures to changes in prices and volatilities of individual equities, baskets of equities and equity indices; • Currency rate risk: results from exposures to changes in spot prices, forward prices and volatilities of currency rates; and • Commodity price risk: results from exposures to changes in spot prices, forward prices and volatilities of commodities, such as crude oil, petroleum products, natural gas, electricity, and precious and base metals. Market Risk, which is independent of our revenue-producing units and reports to our chief risk officer, has primary responsibility for assessing, monitoring and managing our market risk through firmwide oversight across our global businesses. Managers in revenue-producing units,",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S3",
+              "bank": "GS",
+              "year": 2023,
+              "document": "GS_2023_000088698224000006.html",
+              "accession_number": "0000886982-24-000006",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698224000006/gs-20231231.htm",
+              "sha256": "8b510580fbc3fd3f3e9415fc22f6a6d9f3af64715b746d921396cfda3fac9b1f",
+              "doc_type": "10-K",
+              "chunk_id": 18970,
+              "excerpt": "he application of experienced and informed judgment. As a general matter, Conflicts Resolution reviews financing and advisory assignments in Global Banking & Markets and certain of our investing, lending and other activities. In addition, we have various transaction oversight committees, such as the Firmwide Capital, Commitments and Suitability Committees and other committees that also review new underwritings, loans, investments and structured products. These groups and committees work with internal and external counsel and Compliance to evaluate and address any actual or potential conflicts. The head of Conflicts Resolution reports to our chief legal officer, who reports to our chief executive officer. We regularly assess our policies and procedures that address conflicts of interest in an effort to conduct our business in accordance with the highest ethical standards and in compliance with all applicable laws, rules and regulations. For further information about our risk management processes, see “Overview and Structure of Risk Management” and “Risk Factors” in Part I, Item 1A of this Form 10-K. Goldman Sachs 2023 Form 10-K 123 THE GOLDMAN SACHS GROUP, INC. AND SUBSIDIARIES Item 7A. Quantitative and Qualitative Disclosures About Market Risk Quantitative and qualitative disclosures about market risk are set forth in “Management’s Discussion and Analysis of Financial Condition and Results of Operations — Risk Management” in Part II, Item 7 of this Form 10-K. Item 8. Financial Statements and Supplementary Data Management’s Report on Internal Control over Financial Reporting Management of The Goldman Sachs Group, Inc., together with its consolidated subsidiaries (the",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S4",
+              "bank": "GS",
+              "year": 2023,
+              "document": "GS_2023_000088698224000006.html",
+              "accession_number": "0000886982-24-000006",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698224000006/gs-20231231.htm",
+              "sha256": "8b510580fbc3fd3f3e9415fc22f6a6d9f3af64715b746d921396cfda3fac9b1f",
+              "doc_type": "10-K",
+              "chunk_id": 18919,
+              "excerpt": "th historical events and forward-looking hypothetical scenarios. Unlike VaR measures, which have an implied probability because they are calculated at a specified confidence level, there may not be an implied probability that our stress testing scenarios will occur. Instead, stress testing is used to model both moderate and more extreme moves in underlying market factors. When estimating potential loss, we generally assume that our positions cannot be reduced or hedged (although experience demonstrates that we are generally able to do so). Limits We use market risk limits at various levels to manage the size of our market exposures. These limits are set based on VaR, EaR and on a range of stress tests relevant to our exposures. See “Overview and Structure of Risk Management” for information about the limit approval process. Limits are monitored by Treasury and Risk. Risk is responsible for identifying and escalating to senior management and/or the appropriate risk committee, on a timely basis, instances where limits have been exceeded (e.g., due to positional changes or changes in market conditions, such as increased volatilities or changes in correlations). Such instances are remediated by a reduction in the positions we hold and/or a temporary or permanent increase to the limit, if warranted. Metrics We analyze VaR at the firmwide level and a variety of more detailed levels, including by risk category, business and region. Diversification effect in the tables below represents the difference between total VaR and the sum of the VaRs for the four risk categories. This effect arises because the four market risk categories are not perfectly correlated. During the first",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S5",
+              "bank": "GS",
+              "year": 2023,
+              "document": "GS_2023_000088698224000006.html",
+              "accession_number": "0000886982-24-000006",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698224000006/gs-20231231.htm",
+              "sha256": "8b510580fbc3fd3f3e9415fc22f6a6d9f3af64715b746d921396cfda3fac9b1f",
+              "doc_type": "10-K",
+              "chunk_id": 18880,
+              "excerpt": "mmittee, through delegated authority from the Firmwide Enterprise Risk Committee, is responsible for approving our risk limits, thresholds and alerts policy, subject to the overall limits approved by the Risk Committee of the Board, and monitoring these limits. The Firmwide Risk Appetite Committee is responsible for approving limits at firmwide, business and product levels. Certain limits may be set at levels that will require periodic adjustment, rather than at levels that reflect our maximum risk appetite. This fosters an ongoing dialogue about risk among our first and second lines of defense, committees and senior management, as well as rapid escalation of risk-related matters. Additionally, through delegated authority from the Firmwide Risk Appetite Committee, Market Risk sets limits at certain product and desk levels, and Credit Risk sets limits for individual counterparties and their subsidiaries, industries and countries. Limits are reviewed regularly and amended on a permanent or temporary basis to reflect changes to our strategic business plan, as well as changing market conditions, business conditions or risk tolerance. • Risk Metrics, Reporting and Monitoring. Effective risk reporting and risk decision-making depends on our ability to get the right information to the right people at the right time. As such, we focus on the rigor and effectiveness of our risk systems, with the objective of ensuring that our risk management technology systems provide us with complete, accurate and timely information. Our risk metrics, reporting and monitoring processes are designed to take into account information about both existing and emerging risks, thereby enabling our risk",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S6",
+              "bank": "GS",
+              "year": 2023,
+              "document": "GS_2023_000088698224000006.html",
+              "accession_number": "0000886982-24-000006",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698224000006/gs-20231231.htm",
+              "sha256": "8b510580fbc3fd3f3e9415fc22f6a6d9f3af64715b746d921396cfda3fac9b1f",
+              "doc_type": "10-K",
+              "chunk_id": 18927,
+              "excerpt": "bilities VaR Deposits VaR Credit Spread Sensitivity Unsecured borrowings VaR Credit Spread Sensitivity In addition to the above, we measure the interest rate risk for all positions within our consolidated balance sheets using the EaR metric. Credit Risk Management Overview Credit risk represents the potential for loss due to the default or deterioration in credit quality of a counterparty (e.g., an OTC derivatives counterparty or a borrower) or an issuer of securities or other instruments we hold. Our exposure to credit risk comes mostly from client transactions in OTC derivatives and loans and lending commitments. Credit risk also comes from cash placed with banks, securities financing transactions (i.e., resale and repurchase agreements and securities borrowing and lending activities) and customer and other receivables. Credit Risk, which is independent of our revenue-producing units and reports to our chief risk officer, has primary responsibility for assessing, monitoring and managing our credit risk through firmwide oversight across our global businesses. In addition, we hold other positions that give rise to credit risk (e.g., bonds and secondary bank loans). These credit risks are captured as a component of market risk measures, which are monitored and managed by Market Risk. We also enter into derivatives to manage market risk exposures. Such derivatives also give rise to credit risk, which is monitored and managed by Credit Risk. Credit Risk Management Process Our process for managing credit risk includes the critical components of our risk management framework described in the “Overview and Structure of Risk Management,” as well as the following: • Monitoring",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            }
+          ],
+          "agent_trace": [
+            {
+              "agent": "PlannerAgent",
+              "status": "done"
+            },
+            {
+              "agent": "RetrievalAgent",
+              "status": "done",
+              "retrieved": 6
+            }
+          ],
+          "execution_mode": "documentary",
+          "warning": "Recherche documentaire sans LLM ni vérification d'affirmation ; les extraits peuvent être incomplets. La correspondance textuelle ne garantit pas leur pertinence sémantique.",
+          "llm_error": null,
+          "status": "documentary_retrieval",
+          "answer": "Passages documentaires récupérés, à examiner dans leur contexte :\n\n[SEC:S1] Market Risk Management Process Our process for managing market risk includes the critical components of our risk management framework described in the “Overview and Structure of Risk Management,” as well as the following: • Monitoring compliance with established market risk limits and reporting our exposures; • Diversifying exposures; • Controlling position sizes; and • Evaluating mitigants, such as economic hedges in related securities or derivatives.\n\n[SEC:S2] We employ a variety of risk measures, each described in the respective sections below, to monitor market risk.\n\n[SEC:S3] Quantitative and Qualitative Disclosures About Market Risk Quantitative and qualitative disclosures about market risk are set forth in “Management’s Discussion and Analysis of Financial Condition and Results of Operations — Risk Management” in Part II, Item 7 of this Form 10-K. Item 8.",
+          "claims": [],
+          "verification": {
+            "passed": null,
+            "reason": "NO_CLAIMS_TO_VERIFY"
+          }
+        },
+        "checks": {
+          "bank_match": true,
+          "year_match": true,
+          "document_identity_match": true,
+          "accession_match": true,
+          "sha256_match": true,
+          "provenance_match": true,
+          "passage_authentic": true,
+          "bank_period_match": true,
+          "passages": 6,
+          "source_ids_unique": true,
+          "citations": 3,
+          "resolved_references": 3,
+          "citation_resolution": true,
+          "citations_valid": 3,
+          "topic_hits": 3,
+          "topic_match": true,
+          "displayed_quotes_valid": 3,
+          "displayed_quotes_authentic": true,
+          "unmatched_quotes": 0,
+          "claims_aligned": true,
+          "documentary_pass": true
+        }
+      },
+      {
+        "bank": "JPM",
+        "result": {
+          "plan": {
+            "task": "SEC_DOCUMENT_RESEARCH",
+            "bank": "JPM",
+            "year": 2023,
+            "requires_sources": true,
+            "allow_estimates": false,
+            "rank_complete_passages": true
+          },
+          "sources": [
+            {
+              "source_id": "S1",
+              "bank": "JPM",
+              "year": 2023,
+              "document": "JPM_2023_000001961724000225.html",
+              "accession_number": "0000019617-24-000225",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961724000225/jpm-20231231.htm",
+              "sha256": "48ade38c73d045e919b56816b94ff595d9a34efc8fdadfc26f5ecee22198ff36",
+              "doc_type": "10-K",
+              "chunk_id": 3487,
+              "excerpt": "aggregate, in fifty percentage point intervals. Backtesting exceptions are displayed within the intervals that are greater than one hundred percent. The results in the chart below differ from the results of backtesting disclosed in the Market Risk section of the Firm’ s B asel III Pillar 3 Regulatory Capital Disclosures reports, which are based on Regulatory VaR applied to the Firm’s covered positions. Distribution of Daily Backtesting Gains and Losses JPMorgan Chase & Co./2023 Form 10-K 139 Management’s discussion and analysis Other risk measures Stress testing Along with VaR, stress testing is an important tool used to assess risk. While VaR reflects the risk of loss due to adverse changes in markets using recent historical market behavior, stress testing reflects the risk of loss from hypothetical changes in the value of market risk sensitive positions applied simultaneously. Stress testing measures the Firm’s vulnerability to losses under a range of stressed but possible economic and market scenarios. The results are used to understand the exposures responsible for those potential losses and are measured against limits. The Firm’s stress framework covers market risk sensitive positions in the LOBs and Corporate. The framework is used to calculate multiple magnitudes of potential stress for both market rallies and market sell-offs, assuming significant changes in market factors such as credit spreads, equity prices, interest rates, currency rates and commodity prices, and combines them in multiple ways to capture an array of hypothetical economic and market scenarios. The Firm generates a number of scenarios that focus on tail events in specific asset classes and",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S2",
+              "bank": "JPM",
+              "year": 2023,
+              "document": "JPM_2023_000001961724000225.html",
+              "accession_number": "0000019617-24-000225",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961724000225/jpm-20231231.htm",
+              "sha256": "48ade38c73d045e919b56816b94ff595d9a34efc8fdadfc26f5ecee22198ff36",
+              "doc_type": "10-K",
+              "chunk_id": 3474,
+              "excerpt": "ting activities that includes approval by executives who are independent from the investing businesses, as appropriate. The Firm’s independent control functions are responsible for reviewing the appropriateness of the carrying value of investments in accordance with relevant policies. As part of the risk governance structure, approved levels for investments are established and monitored for each relevant business or segment in order to manage the overall size of the portfolios. The Firm also conducts stress testing on these portfolios using specific scenarios that estimate losses based on significant market moves and/or other risk events. 134 JPMorgan Chase & Co./2023 Form 10-K MARKET RISK MANAGEMENT Market risk is the risk associated with the effect of changes in market factors such as interest and foreign exchange rates, equity and commodity prices, credit spreads or implied volatilities, on the value of assets and liabilities held for both the short and long term. Market Risk Management Market Risk Management monitors market risks throughout the Firm and defines market risk policies and procedures. Market Risk Management seeks to manage risk, facilitate efficient risk/return decisions, reduce volatility in operating performance and provide transparency into the Firm’s market risk profile for senior management, the Board of Directors and regulators. Market Risk Management is responsible for the following functions: • Maintaining a market risk policy framework • Independently measuring, monitoring and controlling LOB, Corporate, and Firmwide market risk • Defining, approving and monitoring limits • Performing stress testing and qualitative risk assessments Risk",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S3",
+              "bank": "JPM",
+              "year": 2023,
+              "document": "JPM_2023_000001961724000225.html",
+              "accession_number": "0000019617-24-000225",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961724000225/jpm-20231231.htm",
+              "sha256": "48ade38c73d045e919b56816b94ff595d9a34efc8fdadfc26f5ecee22198ff36",
+              "doc_type": "10-K",
+              "chunk_id": 3475,
+              "excerpt": "g, monitoring and controlling LOB, Corporate, and Firmwide market risk • Defining, approving and monitoring limits • Performing stress testing and qualitative risk assessments Risk measurement Measures used to capture market risk There is no single measure to capture market risk and therefore Market Risk Management uses various metrics, both statistical and nonstatistical, to assess risk including: • Value-at-risk • Stress testing • Profit and loss drawdowns • Earnings-at-risk • Economic Value Sensitivity • Other sensitivity-based measures Risk monitoring and control Market risk exposure is managed primarily through a series of limits set in the context of the market environment and business strategy. In setting limits, Market Risk Management takes into consideration factors such as market volatility, product liquidity, accommodation of client business, and management judgment. Market Risk Management maintains different levels of limits. Firm level limits include VaR and stress limits. Similarly, LOB and Corporate limits include VaR and stress limits and may be supplemented by certain nonstatistical risk measures such as profit and loss drawdowns. Limits may also be set within the LOBs and Corporate, as well as at the legal entity level. Market Risk Management sets limits and regularly reviews and updates them as appropriate. Senior management is responsible for reviewing and approving certain of these risk limits on an ongoing basis. Limits that have not been reviewed within specified time periods by Market Risk Management are reported to senior management. The LOBs and Corporate are responsible for adhering to established limits against which exposures are monitored",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S4",
+              "bank": "JPM",
+              "year": 2023,
+              "document": "JPM_2023_000001961724000225.html",
+              "accession_number": "0000019617-24-000225",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961724000225/jpm-20231231.htm",
+              "sha256": "48ade38c73d045e919b56816b94ff595d9a34efc8fdadfc26f5ecee22198ff36",
+              "doc_type": "10-K",
+              "chunk_id": 3476,
+              "excerpt": "periods by Market Risk Management are reported to senior management. The LOBs and Corporate are responsible for adhering to established limits against which exposures are monitored and reported. Limit breaches are required to be reported in a timely manner to limit approvers, which include Market Risk Management and senior management. In the event of a breach, Market Risk Management consults with senior members of appropriate groups within the Firm to determine the suitable course of action required to return the applicable positions to compliance, which may include a reduction in risk in order to remedy the breach or granting a temporary increase in limits to accommodate an expected increase in client activity and/or market volatility. Firm, Corporate or LOB-level limit breaches are escalated as appropriate. Models used to measure market risk are inherently imprecise and are limited in their ability to measure certain risks or to predict losses. This imprecision may be heightened when sudden or severe shifts in market conditions occur. For additional discussion on model uncertainty refer to Estimations and Model Risk Management on page 154. Market Risk Management periodically reviews the Firm’s existing market risk measures to identify opportunities for enhancement, and to the extent appropriate, will calibrate those measures accordingly over time. JPMorgan Chase & Co./2023 Form 10-K 135 Management’s discussion and analysis The following table summarizes the predominant business activities and related market risks, as well as positions which give rise to market risk and certain measures used to capture those risks, for each LOB and Corporate. In addition to the",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S5",
+              "bank": "JPM",
+              "year": 2023,
+              "document": "JPM_2023_000001961724000225.html",
+              "accession_number": "0000019617-24-000225",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961724000225/jpm-20231231.htm",
+              "sha256": "48ade38c73d045e919b56816b94ff595d9a34efc8fdadfc26f5ecee22198ff36",
+              "doc_type": "10-K",
+              "chunk_id": 3481,
+              "excerpt": "al risk factors and/or product types. To capture material market risks as part of the Firm’s risk management framework, comprehensive VaR model calculations are performed daily for businesses whose activities give rise to market risk. These VaR models are granular and incorporate numerous risk factors and inputs to simulate daily changes in market values over the historical period; inputs are selected based on the risk profile of each portfolio, as sensitivities and historical time series used to generate daily market values may be different across product types or risk management systems. The VaR model results across all portfolios are aggregated at the Firm level. As VaR is based on historical data, it is an imperfect measure of market risk exposure and potential future losses. In addition, based on their reliance on available historical data, limited time horizons, and other factors, VaR measures are inherently limited in their ability to measure certain risks and to predict losses, particularly those associated with market illiquidity and sudden or severe shifts in market conditions. For certain products, specific risk parameters are not captured in VaR due to the lack of liquidity and availability of appropriate historical data. The Firm uses proxies to estimate the VaR for these and other products when daily time series are not available. It is likely that using an actual price-based time series for these products, if available, would affect the VaR results presented. The Firm therefore considers other nonstatistical measures such as stress testing, in addition to VaR, to capture and manage its market risk positions. As VaR model calculations require daily data and",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S6",
+              "bank": "JPM",
+              "year": 2023,
+              "document": "JPM_2023_000001961724000225.html",
+              "accession_number": "0000019617-24-000225",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961724000225/jpm-20231231.htm",
+              "sha256": "48ade38c73d045e919b56816b94ff595d9a34efc8fdadfc26f5ecee22198ff36",
+              "doc_type": "10-K",
+              "chunk_id": 3190,
+              "excerpt": "ependent industries. This type of interrelationship could exacerbate JPMorgan Chase’s credit, liquidity and market risk exposure and potentially cause it to incur losses, including fair value losses in its market-making businesses and investment portfolios. In addition, JPMorgan Chase may be required to increase the allowance for credit losses or establish other reserves with respect to certain clients, industries or country exposures in order to align with directives or expectations of its banking regulators. Similarly, challenging economic conditions that affect a particular industry or geographic area could lead to concerns about the credit quality of counterparties, borrowers or other obligors not only in that particular industry or geography but in related or dependent industries, wherever located. These conditions could also heighten concerns about the ability of customers of JPMorgan Chase’s consumer businesses who live in those areas or work in those affected industries or related or dependent industries to meet their obligations to JPMorgan Chase. JPMorgan Chase regularly monitors various segments of its credit and market risk exposures to assess the potential risks of concentration or contagion, but its ability to diversify or hedge its exposure against those risks may be limited. JPMorgan Chase’s consumer businesses can also be harmed by an excessive expansion of consumer credit by bank or non-bank competitors. Heightened competition for certain types of consumer loans could prompt industry-wide reactions such as significant reductions in the pricing or margins of those loans or the making of loans to less-creditworthy borrowers. If large numbers of consumers",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            }
+          ],
+          "agent_trace": [
+            {
+              "agent": "PlannerAgent",
+              "status": "done"
+            },
+            {
+              "agent": "RetrievalAgent",
+              "status": "done",
+              "retrieved": 6
+            }
+          ],
+          "execution_mode": "documentary",
+          "warning": "Recherche documentaire sans LLM ni vérification d'affirmation ; les extraits peuvent être incomplets. La correspondance textuelle ne garantit pas leur pertinence sémantique.",
+          "llm_error": null,
+          "status": "documentary_retrieval",
+          "answer": "Passages documentaires récupérés, à examiner dans leur contexte :\n\n[SEC:S1] While VaR reflects the risk of loss due to adverse changes in markets using recent historical market behavior, stress testing reflects the risk of loss from hypothetical changes in the value of market risk sensitive positions applied simultaneously.\n\n[SEC:S2] Market Risk Management Market Risk Management monitors market risks throughout the Firm and defines market risk policies and procedures.\n\n[SEC:S3] In setting limits, Market Risk Management takes into consideration factors such as market volatility, product liquidity, accommodation of client business, and management judgment.",
+          "claims": [],
+          "verification": {
+            "passed": null,
+            "reason": "NO_CLAIMS_TO_VERIFY"
+          }
+        },
+        "checks": {
+          "bank_match": true,
+          "year_match": true,
+          "document_identity_match": true,
+          "accession_match": true,
+          "sha256_match": true,
+          "provenance_match": true,
+          "passage_authentic": true,
+          "bank_period_match": true,
+          "passages": 6,
+          "source_ids_unique": true,
+          "citations": 3,
+          "resolved_references": 3,
+          "citation_resolution": true,
+          "citations_valid": 3,
+          "topic_hits": 3,
+          "topic_match": true,
+          "displayed_quotes_valid": 3,
+          "displayed_quotes_authentic": true,
+          "unmatched_quotes": 0,
+          "claims_aligned": true,
+          "documentary_pass": true
+        }
+      }
+    ],
+    "ms": 48.71,
+    "mode": "deterministic_and_extractive",
+    "protocol": "stage54-v4-final",
+    "case": 38,
+    "group": "mixed",
+    "question": "Compare total assets and market risk of GS and JPM in 2023",
+    "strategy": "assistant_documentary",
+    "sequence": 58,
+    "recorded_at_utc": "2026-12-16T20:59:44.773092+00:00",
+    "load_before": null
+  },
+  "digest": "f7b3179e8de5445642cf7e261baca4cbc34101f1e10ee1040b87b5b1d60adb57"
+}

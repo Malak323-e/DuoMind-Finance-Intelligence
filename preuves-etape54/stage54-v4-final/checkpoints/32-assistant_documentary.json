@@ -1,0 +1,504 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "completed",
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 2
+      },
+      {
+        "tool": "research_documentary",
+        "status": "completed",
+        "elapsed_ms": 18
+      },
+      {
+        "tool": "research_documentary",
+        "status": "completed",
+        "elapsed_ms": 18
+      }
+    ],
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "GS",
+        "MS"
+      ],
+      "intent": "mixed",
+      "quarters": [],
+      "overview": false,
+      "comparison": true,
+      "resolved_question": "Compare total assets and market risk of GS and MS in 2024",
+      "years": [
+        2024
+      ],
+      "metrics": [
+        "total_assets"
+      ],
+      "topics": [
+        "market risk"
+      ],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Compare total assets and market risk of GS and MS in 2024",
+            "bank": null,
+            "year": null
+          }
+        },
+        {
+          "tool": "research_documentary",
+          "selection_reason": "Mode demandé explicitement par l'utilisateur.",
+          "arguments": {
+            "question": "market risk",
+            "bank": "GS",
+            "year": 2024
+          }
+        },
+        {
+          "tool": "research_documentary",
+          "selection_reason": "Mode demandé explicitement par l'utilisateur.",
+          "arguments": {
+            "question": "market risk",
+            "bank": "MS",
+            "year": 2024
+          }
+        }
+      ]
+    },
+    "tool_calls": 3,
+    "model_calls": 0,
+    "reference": [
+      {
+        "bank": "GS",
+        "year": 2024,
+        "metric": "total_assets",
+        "usd": "1675972000000",
+        "fact": "f-225",
+        "context_id": "c-14",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-225",
+            "context_id": "c-14",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-582",
+            "context_id": "c-14",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-5855",
+            "context_id": "c-14",
+            "decimals": "-6"
+          }
+        ],
+        "document": "GS_2024_000088698225000005.html",
+        "sha256": "ed155d265944b2db0361f84fc4d0a62510e1398a195225e9174691a8b45102aa"
+      },
+      {
+        "bank": "MS",
+        "year": 2024,
+        "metric": "total_assets",
+        "usd": "1215071000000",
+        "fact": "f-249",
+        "context_id": "c-18",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-249",
+            "context_id": "c-18",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-6172",
+            "context_id": "c-18",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-6181",
+            "context_id": "c-18",
+            "decimals": "-6"
+          }
+        ],
+        "document": "MS_2024_000089542125000304.html",
+        "sha256": "54384a92916835342ae93a64b5f39af540376b7051c72034033e1be70c8d1044"
+      }
+    ],
+    "numeric_observed": [
+      {
+        "id": "E1",
+        "ticker": "GS",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2024",
+        "period_start": null,
+        "period_end": "2024-12-31",
+        "value": "1675972000000",
+        "display": "1 675,97 Md$",
+        "display_exact": "1 675 972 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Assets",
+        "document": "GS_2024_000088698225000005.html",
+        "doc_type": "10-K",
+        "accession_number": "0000886982-25-000005",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698225000005/gs-20241231.htm",
+        "sha256": "ed155d265944b2db0361f84fc4d0a62510e1398a195225e9174691a8b45102aa",
+        "fact_id": "f-225",
+        "context_id": "c-14",
+        "decimals": "-6",
+        "form": "10-K"
+      },
+      {
+        "id": "E2",
+        "ticker": "MS",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2024",
+        "period_start": null,
+        "period_end": "2024-12-31",
+        "value": "1215071000000",
+        "display": "1 215,07 Md$",
+        "display_exact": "1 215 071 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Assets",
+        "document": "MS_2024_000089542125000304.html",
+        "doc_type": "10-K",
+        "accession_number": "0000895421-25-000304",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000304/ms-20241231.htm",
+        "sha256": "54384a92916835342ae93a64b5f39af540376b7051c72034033e1be70c8d1044",
+        "fact_id": "f-249",
+        "context_id": "c-18",
+        "decimals": "-6",
+        "form": "10-K"
+      }
+    ],
+    "numeric_hits": 2,
+    "numeric_provenance_hits": 2,
+    "numeric_total": 2,
+    "bank_period_match": true,
+    "success": true,
+    "topic_each_bank": true,
+    "research": [
+      {
+        "bank": "GS",
+        "result": {
+          "plan": {
+            "task": "SEC_DOCUMENT_RESEARCH",
+            "bank": "GS",
+            "year": 2024,
+            "requires_sources": true,
+            "allow_estimates": false,
+            "rank_complete_passages": true
+          },
+          "sources": [
+            {
+              "source_id": "S1",
+              "bank": "GS",
+              "year": 2024,
+              "document": "GS_2024_000088698225000005.html",
+              "accession_number": "0000886982-25-000005",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698225000005/gs-20241231.htm",
+              "sha256": "ed155d265944b2db0361f84fc4d0a62510e1398a195225e9174691a8b45102aa",
+              "doc_type": "10-K",
+              "chunk_id": 19650,
+              "excerpt": "changes in spot prices, forward prices and volatilities of commodities, such as crude oil, petroleum products, natural gas, electricity, and precious and base metals. Market Risk, which is part of our second line of defense and reports to our chief risk officer, has primary responsibility for assessing, monitoring and managing our market risk by providing independent firmwide oversight and challenge across our global businesses. Managers in revenue-producing units, Corporate Treasury and Market Risk discuss market information, positions and estimated loss scenarios on an ongoing basis. Managers in revenue-producing units and Corporate Treasury are accountable for managing risk within prescribed limits. These managers have in-depth knowledge of their positions, markets and the instruments available to hedge their exposures. Market Risk Management Process Our process for managing market risk includes the critical components of our risk management framework described in the “Overview and Structure of Risk Management,” as well as the following: • Monitoring compliance with established market risk limits and reporting our exposures; • Diversifying exposures; • Controlling position sizes; and • Evaluating mitigants, such as economic hedges in related securities or derivatives. Our market risk management systems enable us to perform an independent calculation of Value-at-Risk (VaR), Earnings-at-Risk (EaR) and other stress measures, capture risk measures at individual position levels, attribute risk measures to individual risk factors of each position, report many different views of the risk measures (e.g., by desk, business, product type or entity) and produce ad hoc analyses",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S2",
+              "bank": "GS",
+              "year": 2024,
+              "document": "GS_2024_000088698225000005.html",
+              "accession_number": "0000886982-25-000005",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698225000005/gs-20241231.htm",
+              "sha256": "ed155d265944b2db0361f84fc4d0a62510e1398a195225e9174691a8b45102aa",
+              "doc_type": "10-K",
+              "chunk_id": 19651,
+              "excerpt": "measures to individual risk factors of each position, report many different views of the risk measures (e.g., by desk, business, product type or entity) and produce ad hoc analyses in a timely manner. Risk Measures We produce risk measures and monitor them against established market risk limits. These measures reflect an extensive range of scenarios and the results are aggregated at product, business and firmwide levels. We use a variety of risk measures to estimate the size of potential losses for small, moderate and more extreme market moves over both short- and long-term time horizons. Our primary risk measures are VaR, EaR and other stress tests. Our risk reports detail key risks, drivers and changes for each desk and business, and are distributed daily to senior management of both our revenue-producing units and Risk. Value-at-Risk. VaR is the potential loss in value due to adverse market movements over a defined time horizon with a specified confidence level. For assets and liabilities included in VaR, see “Financial Statement Linkages to Market Risk Measures.” We typically employ a one-day time horizon with a 95% confidence level. We use a single VaR model, which captures risks, including those related to interest rates, equity prices, currency rates and commodity prices. As such, VaR facilitates comparison across portfolios of different risk characteristics. VaR also captures the diversification of aggregated risk at the firmwide level. 106 Goldman Sachs 2024 Form 10-K THE GOLDMAN SACHS GROUP, INC. AND SUBSIDIARIES Management’s Discussion and Analysis We are aware of the inherent limitations to VaR and therefore use a variety of risk measures in our market risk",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S3",
+              "bank": "GS",
+              "year": 2024,
+              "document": "GS_2024_000088698225000005.html",
+              "accession_number": "0000886982-25-000005",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698225000005/gs-20241231.htm",
+              "sha256": "ed155d265944b2db0361f84fc4d0a62510e1398a195225e9174691a8b45102aa",
+              "doc_type": "10-K",
+              "chunk_id": 19652,
+              "excerpt": "HS GROUP, INC. AND SUBSIDIARIES Management’s Discussion and Analysis We are aware of the inherent limitations to VaR and therefore use a variety of risk measures in our market risk management process. Inherent limitations to VaR include: • VaR does not estimate potential losses over longer time horizons where moves may be extreme; • VaR does not take account of the relative liquidity of different risk positions; and • Previous moves in market risk factors may not produce accurate predictions of all future market moves. To comprehensively capture our exposures and relevant risks in our VaR calculation, we use historical simulations with full valuation of market factors at the position level by simultaneously shocking the relevant market factors for that position. These market factors include spot prices, credit spreads, funding spreads, yield curves, volatility and correlation, and are updated periodically based on changes in the composition of positions, as well as variations in market conditions. We sample from five years of historical data to generate the scenarios for our VaR calculation. The historical data is weighted so that the relative importance of the data reduces over time. This gives greater importance to more recent observations and reflects current asset volatilities, which improves the accuracy of our estimates of potential loss. As a result, even if our positions included in VaR were unchanged, our VaR would increase with increasing market volatility and vice versa. Given its reliance on historical data, VaR is most effective in estimating risk exposures in markets in which there are no sudden fundamental changes or shifts in market conditions. Our VaR",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S4",
+              "bank": "GS",
+              "year": 2024,
+              "document": "GS_2024_000088698225000005.html",
+              "accession_number": "0000886982-25-000005",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698225000005/gs-20241231.htm",
+              "sha256": "ed155d265944b2db0361f84fc4d0a62510e1398a195225e9174691a8b45102aa",
+              "doc_type": "10-K",
+              "chunk_id": 19649,
+              "excerpt": "ivalents as a result of changes in foreign exchange rates was due to the U.S. dollar weakening during 2023. For an analysis of cash flows for the year ended December 2022, see Part II, Item 7 “Management’s Discussion and Analysis of Financial Condition and Results of Operations” in our Annual Report on Form 10-K for the year ended December 31, 2023. Goldman Sachs 2024 Form 10-K 105 THE GOLDMAN SACHS GROUP, INC. AND SUBSIDIARIES Management’s Discussion and Analysis Market Risk Management Overview Market risk is the risk of an adverse impact to our earnings due to changes in market conditions. Our assets and liabilities that give rise to market risk primarily include positions held for market making for our clients and for our investing and financing activities, and these positions change based on client demands and our investment opportunities. We employ a variety of risk measures, each described in the respective sections below, to monitor market risk. Categories of market risk include the following: • Interest rate risk: results from exposures to changes in the level, slope and curvature of yield curves, the volatilities of interest rates, prepayment speeds and credit spreads; • Equity price risk: results from exposures to changes in prices and volatilities of individual equities, baskets of equities and equity indices; • Currency rate risk: results from exposures to changes in spot prices, forward prices and volatilities of currency rates; and • Commodity price risk: results from exposures to changes in spot prices, forward prices and volatilities of commodities, such as crude oil, petroleum products, natural gas, electricity, and precious and base metals. Market Risk,",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S5",
+              "bank": "GS",
+              "year": 2024,
+              "document": "GS_2024_000088698225000005.html",
+              "accession_number": "0000886982-25-000005",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698225000005/gs-20241231.htm",
+              "sha256": "ed155d265944b2db0361f84fc4d0a62510e1398a195225e9174691a8b45102aa",
+              "doc_type": "10-K",
+              "chunk_id": 19619,
+              "excerpt": "revenues. We do so because we believe this discipline is one of the most effective tools for assessing and managing risk and that it provides transparent and realistic insight into our inventory exposures. • Risk Appetite, Limits, Thresholds and Alerts. We apply risk limits, thresholds and alerts to control and monitor risk across transactions, products, businesses and markets. The Board, directly or indirectly through its Risk Committee, approves limits, thresholds and alerts included in our risk appetite statement at firmwide, business and product levels. In addition, the Firmwide Risk Appetite Committee, through delegated authority from the Firmwide Enterprise Risk Committee, is responsible for approving our risk limits, thresholds and alerts policy, subject to the overall limits directly or indirectly approved by the Board, and monitoring these limits. The Firmwide Risk Appetite Committee is responsible for approving and monitoring limits at firmwide, business and product levels. Certain limits may be set at levels that will require periodic adjustment, rather than at levels that reflect our maximum risk appetite. This fosters an ongoing dialogue about risk among our first and second lines of defense, committees and senior management, as well as rapid escalation of risk-related matters. The Firmwide Risk Appetite Committee also authorizes Risk to set limits and thresholds to support monitoring and oversight at a more granular level. For example, Market Risk sets limits at certain product and desk levels, and Credit Risk sets limits for individual counterparties and their subsidiaries, industries and countries. Limits are reviewed regularly and amended on a permanent",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S6",
+              "bank": "GS",
+              "year": 2024,
+              "document": "GS_2024_000088698225000005.html",
+              "accession_number": "0000886982-25-000005",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698225000005/gs-20241231.htm",
+              "sha256": "ed155d265944b2db0361f84fc4d0a62510e1398a195225e9174691a8b45102aa",
+              "doc_type": "10-K",
+              "chunk_id": 19657,
+              "excerpt": "ultaneously. For example, for sovereign stress testing we calculate potential direct exposure associated with our sovereign positions, as well as the corresponding debt, equity and currency exposures associated with our non-sovereign positions that may be impacted by the sovereign distress. When conducting scenario analysis, we often consider a number of possible outcomes for each scenario, ranging from moderate to severely adverse market impacts. In addition, these stress tests are constructed using both historical events and forward-looking hypothetical scenarios. Unlike VaR measures, which have an implied probability because they are calculated at a specified confidence level, there may not be an implied probability that our stress testing scenarios will occur. Instead, stress testing is used to model both moderate and more extreme moves in underlying market factors. When estimating potential loss, we generally assume that our positions cannot be reduced or hedged (although experience demonstrates that we are generally able to do so). Limits We use market risk limits at various levels to manage the size of our market exposures. These limits are set based on VaR, EaR and on a range of stress tests relevant to our exposures. See “Overview and Structure of Risk Management” for information about the limit approval process. Limits are monitored by Corporate Treasury and Risk. Risk is responsible for identifying and escalating to senior management and/or the appropriate risk committee, on a timely basis, instances where limits have been exceeded (e.g., due to positional changes or changes in market conditions, such as increased volatilities or changes in correlations). Such",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            }
+          ],
+          "agent_trace": [
+            {
+              "agent": "PlannerAgent",
+              "status": "done"
+            },
+            {
+              "agent": "RetrievalAgent",
+              "status": "done",
+              "retrieved": 6
+            }
+          ],
+          "execution_mode": "documentary",
+          "warning": "Recherche documentaire sans LLM ni vérification d'affirmation ; les extraits peuvent être incomplets. La correspondance textuelle ne garantit pas leur pertinence sémantique.",
+          "llm_error": null,
+          "status": "documentary_retrieval",
+          "answer": "Passages documentaires récupérés, à examiner dans leur contexte :\n\n[SEC:S1] Market Risk Management Process Our process for managing market risk includes the critical components of our risk management framework described in the “Overview and Structure of Risk Management,” as well as the following: • Monitoring compliance with established market risk limits and reporting our exposures; • Diversifying exposures; • Controlling position sizes; and • Evaluating mitigants, such as economic hedges in related securities or derivatives.\n\n[SEC:S2] Risk Measures We produce risk measures and monitor them against established market risk limits.\n\n[SEC:S3] Inherent limitations to VaR include: • VaR does not estimate potential losses over longer time horizons where moves may be extreme; • VaR does not take account of the relative liquidity of different risk positions; and • Previous moves in market risk factors may not produce accurate predictions of all future market moves.",
+          "claims": [],
+          "verification": {
+            "passed": null,
+            "reason": "NO_CLAIMS_TO_VERIFY"
+          }
+        },
+        "checks": {
+          "bank_match": true,
+          "year_match": true,
+          "document_identity_match": true,
+          "accession_match": true,
+          "sha256_match": true,
+          "provenance_match": true,
+          "passage_authentic": true,
+          "bank_period_match": true,
+          "passages": 6,
+          "source_ids_unique": true,
+          "citations": 3,
+          "resolved_references": 3,
+          "citation_resolution": true,
+          "citations_valid": 3,
+          "topic_hits": 3,
+          "topic_match": true,
+          "displayed_quotes_valid": 3,
+          "displayed_quotes_authentic": true,
+          "unmatched_quotes": 0,
+          "claims_aligned": true,
+          "documentary_pass": true
+        }
+      },
+      {
+        "bank": "MS",
+        "result": {
+          "plan": {
+            "task": "SEC_DOCUMENT_RESEARCH",
+            "bank": "MS",
+            "year": 2024,
+            "requires_sources": true,
+            "allow_estimates": false,
+            "rank_complete_passages": true
+          },
+          "sources": [
+            {
+              "source_id": "S1",
+              "bank": "MS",
+              "year": 2024,
+              "document": "MS_2024_000089542125000304.html",
+              "accession_number": "0000895421-25-000304",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000304/ms-20241231.htm",
+              "sha256": "54384a92916835342ae93a64b5f39af540376b7051c72034033e1be70c8d1044",
+              "doc_type": "10-K",
+              "chunk_id": 22997,
+              "excerpt": "agement and Investment Management business segments. The Wealth Management business segment primarily incurs non-trading market risk (including interest rate risk) from lending and deposit-taking activities. The Investment Management business segment primarily incurs non-trading market risk from capital investments in its funds. Market risk also includes non-trading interest rate risk. Non-trading interest rate risk in the banking book (amounts classified for regulatory capital purposes under the banking book regime) refers to the exposure that a change in interest rates will result in prospective earnings and fair value changes for assets and liabilities in the banking book. Sound market risk management is an integral part of our culture. The various business units and trading desks are responsible for ensuring that market risk exposures are well-managed and prudent. The Firm’s control functions help ensure that these risks are measured and closely monitored and are made transparent to senior management. The Market Risk Department is responsible for ensuring the transparency of material market risks, monitoring compliance with established limits and escalating risk concentrations to appropriate senior management. To execute these responsibilities, the Market Risk Department monitors our risk against limits on aggregate risk exposures, performs a variety of risk analyses, routinely reports risk summaries, and maintains our VaR and scenario analysis systems. Market risk is also monitored through various measures: by use of statistics (including VaR and related analytical measures), by measures of position size and sensitivity, and through routine stress testing, which",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S2",
+              "bank": "MS",
+              "year": 2024,
+              "document": "MS_2024_000089542125000304.html",
+              "accession_number": "0000895421-25-000304",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000304/ms-20241231.htm",
+              "sha256": "54384a92916835342ae93a64b5f39af540376b7051c72034033e1be70c8d1044",
+              "doc_type": "10-K",
+              "chunk_id": 23000,
+              "excerpt": "on of risk exposures and hedging. Hedging activities consist of the purchase or sale of positions in related securities and financial instruments, including a variety of derivative products (e.g., futures, forwards, swaps and options). Hedging activities may not always provide effective mitigation against trading losses due to differences in the terms, specific characteristics or other basis risks that may exist between the hedge instrument and the risk exposure that is being hedged. We manage the market risk associated with our trading activities on a Firmwide basis, on a worldwide trading division level and on an individual product basis. We manage and monitor our market risk exposures in such a way as to maintain a portfolio that we believe is well diversified in the aggregate with respect to market risk factors and that reflects our aggregate risk tolerance as established by our senior management. Aggregate market risk limits have been approved for the Firm across all divisions worldwide. Additional market risk limits are assigned to trading desks and, as appropriate, products and regions. Trading division risk managers, desk risk managers, traders and the Market Risk Department monitor market risk measures against limits in accordance with policies set by our senior management. Value-at-Risk The statistical technique known as VaR is one of the tools we use to measure, monitor and review the market risk exposures of our trading portfolios. The Market Risk Department calculates and distributes daily VaR-based risk measures to various levels of management. We estimate VaR using a model based on a one-year equal-weighted historical simulation for general market risk",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S3",
+              "bank": "MS",
+              "year": 2024,
+              "document": "MS_2024_000089542125000304.html",
+              "accession_number": "0000895421-25-000304",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000304/ms-20241231.htm",
+              "sha256": "54384a92916835342ae93a64b5f39af540376b7051c72034033e1be70c8d1044",
+              "doc_type": "10-K",
+              "chunk_id": 22998,
+              "excerpt": "ough various measures: by use of statistics (including VaR and related analytical measures), by measures of position size and sensitivity, and through routine stress testing, which measures the impact on the value of existing portfolios of specified December 2024 Form 10-K 58 Table of Contents Risk Disclosures changes in market factors and scenarios designed by the Market Risk Department in collaboration with the business units. The material risks identified by these processes are summarized in reports produced by the Market Risk Department that are circulated to and discussed with senior management, the FRC, the BRC and the Board. Trading Risks Primary Market Risk Exposures and Market Risk Management We have exposures to a wide range of risks related to interest rates and credit spreads, equity prices, foreign exchange rates and commodity prices as well as the associated implied volatilities, correlations and spreads of the global markets in which we conduct our trading activities. We are exposed to interest rate and credit spread risk as a result of our market-making activities and other trading in interest rate-sensitive financial instruments (i.e., risk arising from changes in the level or implied volatility of interest rates, the timing of mortgage prepayments, the shape of the yield curve and/or credit spreads). The activities from which those exposures arise and the markets in which we are active include, but are not limited to: derivatives, corporate and government debt across both developed and emerging markets and asset-backed debt, including mortgage-related securities. We are exposed to equity price, correlation and implied volatility risk as a result of",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S4",
+              "bank": "MS",
+              "year": 2024,
+              "document": "MS_2024_000089542125000304.html",
+              "accession_number": "0000895421-25-000304",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000304/ms-20241231.htm",
+              "sha256": "54384a92916835342ae93a64b5f39af540376b7051c72034033e1be70c8d1044",
+              "doc_type": "10-K",
+              "chunk_id": 23012,
+              "excerpt": "ensure timely and transparent communication of material credit risks, compliance with established limits and escalation of risk concentrations to appropriate senior management. The CRM also works closely with the Market Risk Department and applicable business units to monitor risk exposures and to perform stress tests to identify, analyze and control credit risk concentrations arising from lending and trading activities. The stress tests shock market factors (e.g . , interest rates, commodity prices, credit spreads), risk parameters (e.g. , probability of default and loss given default), recovery rates and expected losses in order to assess the impact of stresses on exposures, profit and loss, and our capital position. Stress tests are conducted in accordance with our established policies and procedures. Credit Evaluation The evaluation of corporate and institutional counterparties and borrowers includes assigning credit ratings, which reflect an assessment of an obligor’s probability of default and loss given default. Credit evaluations typically involve the assessment of financial statements; leverage; liquidity; capital strength; asset composition and quality; market capitalization; access to capital markets; adequacy of collateral, if applicable; and, in the case of certain loans, cash flow projections and debt service requirements. The CRM also evaluates strategy, market position, industry dynamics, exposure to changes in international trade policies and supply chain constraints, management and other factors such as country risks and legal and contingent risks that could affect the obligor’s risk profile. Additionally, the CRM evaluates the relative position of our",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S5",
+              "bank": "MS",
+              "year": 2024,
+              "document": "MS_2024_000089542125000304.html",
+              "accession_number": "0000895421-25-000304",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000304/ms-20241231.htm",
+              "sha256": "54384a92916835342ae93a64b5f39af540376b7051c72034033e1be70c8d1044",
+              "doc_type": "10-K",
+              "chunk_id": 22844,
+              "excerpt": "f in the Office of the Chairman and CEO (January 2015 to May 2016). Co-Head of New Product Origination for Derivative Structured Products (December 2012 to December 2014). December 2024 Form 10-K 12 Table of Contents Risk Factors For a discussion of the risks and uncertainties that may affect our future results and strategic objectives, see “Forward-Looking Statements” preceding “Business” and “Return on Tangible Common Equity Goal” in “Management’s Discussion and Analysis of Financial Condition and Results of Operations.” Market Risk Market risk refers to the risk that a change in the level of one or more market prices, rates, spreads, indices, volatilities, correlations or other market factors, such as market liquidity, will result in losses for a position or portfolio. We have direct exposure to market risk. In addition, market risk may also impact our clients and markets in a manner that may indirectly impact us. For more information on how we monitor and manage market risk, see “Quantitative and Qualitative Disclosures about Risk—Market Risk.” Our results of operations may be materially affected by market fluctuations and by global financial market and economic conditions and other factors. Our results of operations have been in the past and may, in the future, be materially affected by global financial market and economic conditions, including, in particular, by periods of low or slowing economic growth in the United States and other major markets, both directly and indirectly through their impact on client activity levels. These include the level and volatility of equity, fixed income and commodity prices; the level, term structure and volatility of interest",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S6",
+              "bank": "MS",
+              "year": 2024,
+              "document": "MS_2024_000089542125000304.html",
+              "accession_number": "0000895421-25-000304",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000304/ms-20241231.htm",
+              "sha256": "54384a92916835342ae93a64b5f39af540376b7051c72034033e1be70c8d1044",
+              "doc_type": "10-K",
+              "chunk_id": 23001,
+              "excerpt": "ibutes daily VaR-based risk measures to various levels of management. We estimate VaR using a model based on a one-year equal-weighted historical simulation for general market risk factors and name-specific risk in corporate equities and related derivatives, and Monte Carlo simulation for name-specific risk in bonds, loans and related derivatives. The model constructs a distribution of hypothetical daily changes in the value of trading portfolios based on historical observation of daily changes in key market indices or other market risk factors, and information on the sensitivity of the portfolio values to these market risk factor changes. VaR for risk management purposes (“Management VaR”) is computed at a 95% level of confidence over a one-day time horizon, which is a useful indicator of possible trading losses resulting from adverse daily market moves. The 95%/one-day VaR corresponds to the unrealized loss in portfolio value that, based on historically observed market risk factor movements, would have been exceeded with a frequency of 5%, or five times in every 100 trading days, if the portfolio were held constant for one day. Our VaR model generally takes into account linear and non-linear exposures to equity and commodity price risk, interest rate risk, credit spread risk and foreign exchange rates. The model also takes into account linear exposures to implied volatility risks for all asset classes and non-linear exposures to implied volatility risks for equity, commodity and foreign 59 December 2024 Form 10-K Table of Contents Risk Disclosures exchange referenced products. The VaR model also captures certain implied correlation risks associated with portfolio",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            }
+          ],
+          "agent_trace": [
+            {
+              "agent": "PlannerAgent",
+              "status": "done"
+            },
+            {
+              "agent": "RetrievalAgent",
+              "status": "done",
+              "retrieved": 6
+            }
+          ],
+          "execution_mode": "documentary",
+          "warning": "Recherche documentaire sans LLM ni vérification d'affirmation ; les extraits peuvent être incomplets. La correspondance textuelle ne garantit pas leur pertinence sémantique.",
+          "llm_error": null,
+          "status": "documentary_retrieval",
+          "answer": "Passages documentaires récupérés, à examiner dans leur contexte :\n\n[SEC:S1] The Market Risk Department is responsible for ensuring the transparency of material market risks, monitoring compliance with established limits and escalating risk concentrations to appropriate senior management.\n\n[SEC:S2] Trading division risk managers, desk risk managers, traders and the Market Risk Department monitor market risk measures against limits in accordance with policies set by our senior management.\n\n[SEC:S3] Trading Risks Primary Market Risk Exposures and Market Risk Management We have exposures to a wide range of risks related to interest rates and credit spreads, equity prices, foreign exchange rates and commodity prices as well as the associated implied volatilities, correlations and spreads of the global markets in which we conduct our trading activities.",
+          "claims": [],
+          "verification": {
+            "passed": null,
+            "reason": "NO_CLAIMS_TO_VERIFY"
+          }
+        },
+        "checks": {
+          "bank_match": true,
+          "year_match": true,
+          "document_identity_match": true,
+          "accession_match": true,
+          "sha256_match": true,
+          "provenance_match": true,
+          "passage_authentic": true,
+          "bank_period_match": true,
+          "passages": 6,
+          "source_ids_unique": true,
+          "citations": 3,
+          "resolved_references": 3,
+          "citation_resolution": true,
+          "citations_valid": 3,
+          "topic_hits": 3,
+          "topic_match": true,
+          "displayed_quotes_valid": 3,
+          "displayed_quotes_authentic": true,
+          "unmatched_quotes": 0,
+          "claims_aligned": true,
+          "documentary_pass": true
+        }
+      }
+    ],
+    "ms": 45.79,
+    "mode": "deterministic_and_extractive",
+    "protocol": "stage54-v4-final",
+    "case": 32,
+    "group": "mixed",
+    "question": "Compare total assets and market risk of GS and MS in 2024",
+    "strategy": "assistant_documentary",
+    "sequence": 52,
+    "recorded_at_utc": "2026-12-16T20:59:44.263117+00:00",
+    "load_before": null
+  },
+  "digest": "6574a3cbdd349da0526a4742ba469a79712e44a87ffab02fc922e46ad2f576eb"
+}

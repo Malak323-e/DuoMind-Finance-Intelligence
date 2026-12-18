@@ -1,0 +1,326 @@
+[
+  {
+    "bank": "GS",
+    "year": 2020,
+    "indicator": "net_yield_on_interest_earning_assets",
+    "status": "COLUMN_MATCH_FOUND",
+    "value_pct": 0.48,
+    "table_index": 1013,
+    "logical_column": 3,
+    "candidate_table_count": 1,
+    "candidate_count": 1,
+    "source_file": ".cache/sec_filings_catalogue/GS_2020_000119312521049380.html",
+    "candidates": [
+      {
+        "bank": "GS",
+        "year": 2020,
+        "indicator": "net_yield_on_interest_earning_assets",
+        "value_pct": 0.48,
+        "table_index": 1013,
+        "row_index": 48,
+        "logical_column": 3,
+        "row_label": "Net yield on interest-earning assets",
+        "row_text": "Net yield on interest-earning assets 0.48% 0.50% 0.43%",
+        "year_header": 2020,
+        "rate_column_checked": false
+      }
+    ]
+  },
+  {
+    "bank": "GS",
+    "year": 2021,
+    "indicator": "net_yield_on_interest_earning_assets",
+    "status": "COLUMN_MATCH_FOUND",
+    "value_pct": 0.53,
+    "table_index": 1067,
+    "logical_column": 3,
+    "candidate_table_count": 1,
+    "candidate_count": 1,
+    "source_file": ".cache/sec_filings_catalogue/GS_2021_000119312522052682.html",
+    "candidates": [
+      {
+        "bank": "GS",
+        "year": 2021,
+        "indicator": "net_yield_on_interest_earning_assets",
+        "value_pct": 0.53,
+        "table_index": 1067,
+        "row_index": 48,
+        "logical_column": 3,
+        "row_label": "Net yield on interest-earning assets",
+        "row_text": "Net yield on interest-earning assets 0.53% 0.48% 0.50%",
+        "year_header": 2021,
+        "rate_column_checked": false
+      }
+    ]
+  },
+  {
+    "bank": "GS",
+    "year": 2022,
+    "indicator": "net_yield_on_interest_earning_assets",
+    "status": "COLUMN_MATCH_FOUND",
+    "value_pct": 0.55,
+    "table_index": 456,
+    "logical_column": 3,
+    "candidate_table_count": 1,
+    "candidate_count": 1,
+    "source_file": ".cache/sec_filings_catalogue/GS_2022_000088698223000003.html",
+    "candidates": [
+      {
+        "bank": "GS",
+        "year": 2022,
+        "indicator": "net_yield_on_interest_earning_assets",
+        "value_pct": 0.55,
+        "table_index": 456,
+        "row_index": 47,
+        "logical_column": 3,
+        "row_label": "Net yield on interest-earning assets",
+        "row_text": "Net yield on interest-earning assets 0.55 % 0.53 % 0.48 %",
+        "year_header": 2022,
+        "rate_column_checked": false
+      }
+    ]
+  },
+  {
+    "bank": "GS",
+    "year": 2023,
+    "indicator": "net_yield_on_interest_earning_assets",
+    "status": "COLUMN_MATCH_FOUND",
+    "value_pct": 0.44,
+    "table_index": 467,
+    "logical_column": 3,
+    "candidate_table_count": 1,
+    "candidate_count": 1,
+    "source_file": ".cache/sec_filings_catalogue/GS_2023_000088698224000006.html",
+    "candidates": [
+      {
+        "bank": "GS",
+        "year": 2023,
+        "indicator": "net_yield_on_interest_earning_assets",
+        "value_pct": 0.44,
+        "table_index": 467,
+        "row_index": 47,
+        "logical_column": 3,
+        "row_label": "Net yield on interest-earning assets",
+        "row_text": "Net yield on interest-earning assets 0.44 % 0.55 % 0.53 %",
+        "year_header": 2023,
+        "rate_column_checked": false
+      }
+    ]
+  },
+  {
+    "bank": "GS",
+    "year": 2024,
+    "indicator": "net_yield_on_interest_earning_assets",
+    "status": "COLUMN_MATCH_FOUND",
+    "value_pct": 0.51,
+    "table_index": 469,
+    "logical_column": 3,
+    "candidate_table_count": 1,
+    "candidate_count": 1,
+    "source_file": ".cache/sec_filings_catalogue/GS_2024_000088698225000005.html",
+    "candidates": [
+      {
+        "bank": "GS",
+        "year": 2024,
+        "indicator": "net_yield_on_interest_earning_assets",
+        "value_pct": 0.51,
+        "table_index": 469,
+        "row_index": 47,
+        "logical_column": 3,
+        "row_label": "Net yield on interest-earning assets",
+        "row_text": "Net yield on interest-earning assets 0.51 % 0.44 % 0.55 %",
+        "year_header": 2024,
+        "rate_column_checked": false
+      }
+    ]
+  },
+  {
+    "bank": "GS",
+    "year": 2025,
+    "indicator": "net_yield_on_interest_earning_assets",
+    "status": "COLUMN_MATCH_FOUND",
+    "value_pct": 0.82,
+    "table_index": 468,
+    "logical_column": 3,
+    "candidate_table_count": 1,
+    "candidate_count": 1,
+    "source_file": ".cache/sec_filings_catalogue/GS_2025_000088698226000091.html",
+    "candidates": [
+      {
+        "bank": "GS",
+        "year": 2025,
+        "indicator": "net_yield_on_interest_earning_assets",
+        "value_pct": 0.82,
+        "table_index": 468,
+        "row_index": 47,
+        "logical_column": 3,
+        "row_label": "Net yield on interest-earning assets",
+        "row_text": "Net yield on interest-earning assets 0.82 % 0.51 % 0.44 %",
+        "year_header": 2025,
+        "rate_column_checked": false
+      }
+    ]
+  },
+  {
+    "bank": "MS",
+    "year": 2020,
+    "indicator": "net_interest_rate_spread",
+    "status": "COLUMN_MATCH_FOUND",
+    "value_pct": 0.8,
+    "table_index": 615,
+    "logical_column": 9,
+    "candidate_table_count": 2,
+    "candidate_count": 1,
+    "source_file": ".cache/sec_filings_catalogue/MS_2020_000089542121000286.html",
+    "candidates": [
+      {
+        "bank": "MS",
+        "year": 2020,
+        "indicator": "net_interest_rate_spread",
+        "value_pct": 0.8,
+        "table_index": 615,
+        "row_index": 26,
+        "logical_column": 9,
+        "row_label": "Net interest income and net interest rate spread",
+        "row_text": "Net interest income and net interest rate spread $ 6,313 0.8 % $ 4,694 0.6 %",
+        "year_header": 2020,
+        "rate_column_checked": true
+      }
+    ]
+  },
+  {
+    "bank": "MS",
+    "year": 2021,
+    "indicator": "net_interest_rate_spread",
+    "status": "COLUMN_MATCH_FOUND",
+    "value_pct": 0.9,
+    "table_index": 581,
+    "logical_column": 9,
+    "candidate_table_count": 2,
+    "candidate_count": 1,
+    "source_file": ".cache/sec_filings_catalogue/MS_2021_000089542122000400.html",
+    "candidates": [
+      {
+        "bank": "MS",
+        "year": 2021,
+        "indicator": "net_interest_rate_spread",
+        "value_pct": 0.9,
+        "table_index": 581,
+        "row_index": 32,
+        "logical_column": 9,
+        "row_label": "Net interest income and net interest rate spread",
+        "row_text": "Net interest income and net interest rate spread $ 8,045 0.9 % $ 6,313 0.8 %",
+        "year_header": 2021,
+        "rate_column_checked": true
+      }
+    ]
+  },
+  {
+    "bank": "MS",
+    "year": 2022,
+    "indicator": "net_interest_rate_spread",
+    "status": "COLUMN_MATCH_FOUND",
+    "value_pct": 1.0,
+    "table_index": 583,
+    "logical_column": 9,
+    "candidate_table_count": 2,
+    "candidate_count": 1,
+    "source_file": ".cache/sec_filings_catalogue/MS_2022_000089542123000284.html",
+    "candidates": [
+      {
+        "bank": "MS",
+        "year": 2022,
+        "indicator": "net_interest_rate_spread",
+        "value_pct": 1.0,
+        "table_index": 583,
+        "row_index": 32,
+        "logical_column": 9,
+        "row_label": "Net interest income and net interest rate spread",
+        "row_text": "Net interest income and net interest rate spread $ 9,327 1.0 % $ 8,045 0.9 %",
+        "year_header": 2022,
+        "rate_column_checked": true
+      }
+    ]
+  },
+  {
+    "bank": "MS",
+    "year": 2023,
+    "indicator": "net_interest_rate_spread",
+    "status": "COLUMN_MATCH_FOUND",
+    "value_pct": 0.8,
+    "table_index": 597,
+    "logical_column": 9,
+    "candidate_table_count": 2,
+    "candidate_count": 1,
+    "source_file": ".cache/sec_filings_catalogue/MS_2023_000089542124000300.html",
+    "candidates": [
+      {
+        "bank": "MS",
+        "year": 2023,
+        "indicator": "net_interest_rate_spread",
+        "value_pct": 0.8,
+        "table_index": 597,
+        "row_index": 35,
+        "logical_column": 9,
+        "row_label": "Net interest income and net interest rate spread",
+        "row_text": "Net interest income and net interest rate spread $ 8,230 0.8 % $ 9,327 1.0 %",
+        "year_header": 2023,
+        "rate_column_checked": true
+      }
+    ]
+  },
+  {
+    "bank": "MS",
+    "year": 2024,
+    "indicator": "net_interest_rate_spread",
+    "status": "COLUMN_MATCH_FOUND",
+    "value_pct": 0.9,
+    "table_index": 593,
+    "logical_column": 9,
+    "candidate_table_count": 2,
+    "candidate_count": 1,
+    "source_file": ".cache/sec_filings_catalogue/MS_2024_000089542125000304.html",
+    "candidates": [
+      {
+        "bank": "MS",
+        "year": 2024,
+        "indicator": "net_interest_rate_spread",
+        "value_pct": 0.9,
+        "table_index": 593,
+        "row_index": 35,
+        "logical_column": 9,
+        "row_label": "Net interest income and net interest rate spread",
+        "row_text": "Net interest income and net interest rate spread $ 8,611 0.9 % $ 8,230 0.8 %",
+        "year_header": 2024,
+        "rate_column_checked": true
+      }
+    ]
+  },
+  {
+    "bank": "MS",
+    "year": 2025,
+    "indicator": "net_interest_rate_spread",
+    "status": "COLUMN_MATCH_FOUND",
+    "value_pct": 0.9,
+    "table_index": 587,
+    "logical_column": 9,
+    "candidate_table_count": 2,
+    "candidate_count": 1,
+    "source_file": ".cache/sec_filings_catalogue/MS_2025_000089542126000086.html",
+    "candidates": [
+      {
+        "bank": "MS",
+        "year": 2025,
+        "indicator": "net_interest_rate_spread",
+        "value_pct": 0.9,
+        "table_index": 587,
+        "row_index": 35,
+        "logical_column": 9,
+        "row_label": "Net interest income and net interest rate spread",
+        "row_text": "Net interest income and net interest rate spread $ 10,046 0.9 % $ 8,611 0.9 %",
+        "year_header": 2025,
+        "rate_column_checked": true
+      }
+    ]
+  }
+]

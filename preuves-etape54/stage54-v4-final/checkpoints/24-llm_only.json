@@ -1,0 +1,36 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "answer": "I don't have any information about a report called \"C\" regarding credit risk in 2025. It's possible that you may be referring to a specific report or publication, but I couldn't find any information about it.\n\nIf you could provide more context or clarify what you're referring to, I'd be happy to try and help you find the information you're looking for.",
+    "model": "llama3.2:3b",
+    "status": "unverified",
+    "tool_calls": 0,
+    "model_calls": 1,
+    "verified_citations": null,
+    "corrected": null,
+    "ms": 1249.42,
+    "mode": "free_generation_unverified",
+    "success": null,
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "protocol": "stage54-v4-final",
+    "case": 24,
+    "group": "documentary",
+    "question": "What does C report about credit risk in 2025?",
+    "strategy": "llm_only",
+    "sequence": 74,
+    "recorded_at_utc": "2026-12-16T21:00:01.932211+00:00",
+    "load_before": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 4096,
+      "size_vram": 2561000078
+    },
+    "load_after": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 4096,
+      "size_vram": 2561000078
+    }
+  },
+  "digest": "1c1f242ef7890fcd5cf99328f9a34c8f8cd507588cf01c9f244464d9db597950"
+}

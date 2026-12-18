@@ -1,0 +1,387 @@
+[
+  {
+    "case": "3",
+    "question": "Et pour Bank of America en 2024, risque de marché ?",
+    "before": {
+      "status": "partial",
+      "ms": 8350,
+      "rejected": 4,
+      "rejection_reasons": [
+        "PERIOD_NOT_STATED_IN_CLAIM",
+        "PERIOD_NOT_STATED_IN_CLAIM",
+        "PERIOD_NOT_STATED_IN_CLAIM",
+        "QUOTE_NOT_VERBATIM_IN_SEC_CHUNK"
+      ],
+      "revisions": 1,
+      "fallbacks": 1,
+      "substantive": 1,
+      "excerpts": 2,
+      "documentary": [
+        {
+          "bank": "BAC",
+          "status": "extractive_fallback",
+          "reason": "NO_VERIFIED_CLAIM",
+          "revisions": 1,
+          "selected": 0
+        }
+      ],
+      "scope_ok": true,
+      "covered_banks": 1
+    },
+    "after": {
+      "status": "completed",
+      "ms": 1717,
+      "rejected": 0,
+      "rejection_reasons": [],
+      "revisions": 0,
+      "fallbacks": 0,
+      "substantive": 2,
+      "excerpts": 2,
+      "documentary": [
+        {
+          "bank": "BAC",
+          "status": "generated_grounded_checks_passed",
+          "reason": "EVIDENCE_CHECKS_PASSED",
+          "revisions": 0,
+          "selected": 2
+        }
+      ],
+      "scope_ok": true,
+      "covered_banks": 1
+    }
+  },
+  {
+    "case": "4",
+    "question": "Compare les deux banques en 2022 pour le risque de crédit.",
+    "before": {
+      "status": "partial",
+      "ms": 15820,
+      "rejected": 9,
+      "rejection_reasons": [
+        "PERIOD_NOT_STATED_IN_CLAIM",
+        "PERIOD_NOT_STATED_IN_CLAIM",
+        "PERIOD_NOT_STATED_IN_CLAIM",
+        "PERIOD_NOT_STATED_IN_CLAIM",
+        "PERIOD_NOT_STATED_IN_CLAIM",
+        "QUOTE_NOT_VERBATIM_IN_SEC_CHUNK",
+        "PERIOD_NOT_STATED_IN_CLAIM",
+        "QUOTE_NOT_VERBATIM_IN_SEC_CHUNK",
+        "NO_COMPLETE_VERBATIM_SENTENCE"
+      ],
+      "revisions": 2,
+      "fallbacks": 1,
+      "substantive": 3,
+      "excerpts": 3,
+      "documentary": [
+        {
+          "bank": "JPM",
+          "status": "extractive_fallback",
+          "reason": "NO_VERIFIED_CLAIM",
+          "revisions": 1,
+          "selected": 0
+        },
+        {
+          "bank": "BAC",
+          "status": "generated_grounded_checks_passed",
+          "reason": "EVIDENCE_CHECKS_PASSED",
+          "revisions": 1,
+          "selected": 1
+        }
+      ],
+      "scope_ok": true,
+      "covered_banks": 2
+    },
+    "after": {
+      "status": "completed",
+      "ms": 1984,
+      "rejected": 0,
+      "rejection_reasons": [],
+      "revisions": 0,
+      "fallbacks": 0,
+      "substantive": 4,
+      "excerpts": 4,
+      "documentary": [
+        {
+          "bank": "JPM",
+          "status": "generated_grounded_checks_passed",
+          "reason": "EVIDENCE_CHECKS_PASSED",
+          "revisions": 0,
+          "selected": 2
+        },
+        {
+          "bank": "BAC",
+          "status": "generated_grounded_checks_passed",
+          "reason": "EVIDENCE_CHECKS_PASSED",
+          "revisions": 0,
+          "selected": 2
+        }
+      ],
+      "scope_ok": true,
+      "covered_banks": 2
+    }
+  },
+  {
+    "case": "5",
+    "question": "Compare la rentabilité de JPMorgan et Bank of America en 2025 et explique les principaux risques mentionnés dans leurs rapports.",
+    "before": {
+      "status": "partial",
+      "ms": 11962,
+      "rejected": 7,
+      "rejection_reasons": [
+        "PERIOD_NOT_STATED_IN_CLAIM",
+        "PERIOD_NOT_STATED_IN_CLAIM",
+        "PERIOD_NOT_STATED_IN_CLAIM",
+        "QUOTE_NOT_VERBATIM_IN_SEC_CHUNK",
+        "PERIOD_NOT_STATED_IN_CLAIM",
+        "PERIOD_NOT_STATED_IN_CLAIM",
+        "PERIOD_NOT_STATED_IN_CLAIM"
+      ],
+      "revisions": 2,
+      "fallbacks": 1,
+      "substantive": 2,
+      "excerpts": 3,
+      "documentary": [
+        {
+          "bank": "JPM",
+          "status": "extractive_fallback",
+          "reason": "NO_VERIFIED_CLAIM",
+          "revisions": 1,
+          "selected": 0
+        },
+        {
+          "bank": "BAC",
+          "status": "generated_grounded_checks_passed",
+          "reason": "EVIDENCE_CHECKS_PASSED",
+          "revisions": 1,
+          "selected": 1
+        }
+      ],
+      "scope_ok": true,
+      "covered_banks": 2
+    },
+    "after": {
+      "status": "completed",
+      "ms": 4069,
+      "rejected": 0,
+      "rejection_reasons": [],
+      "revisions": 0,
+      "fallbacks": 0,
+      "substantive": 4,
+      "excerpts": 4,
+      "documentary": [
+        {
+          "bank": "JPM",
+          "status": "generated_grounded_checks_passed",
+          "reason": "EVIDENCE_CHECKS_PASSED",
+          "revisions": 0,
+          "selected": 2
+        },
+        {
+          "bank": "BAC",
+          "status": "generated_grounded_checks_passed",
+          "reason": "EVIDENCE_CHECKS_PASSED",
+          "revisions": 0,
+          "selected": 2
+        }
+      ],
+      "scope_ok": true,
+      "covered_banks": 2
+    }
+  },
+  {
+    "case": "6",
+    "question": "Analyse le résultat net de Wells Fargo en 2024 et explique les facteurs qui influencent sa performance financière selon son rapport annuel.",
+    "before": {
+      "status": "partial",
+      "ms": 7911,
+      "rejected": 2,
+      "rejection_reasons": [
+        "PERIOD_NOT_STATED_IN_CLAIM",
+        "NO_COMPLETE_VERBATIM_SENTENCE"
+      ],
+      "revisions": 0,
+      "fallbacks": 0,
+      "substantive": 1,
+      "excerpts": 1,
+      "documentary": [
+        {
+          "bank": "WFC",
+          "status": "generated_grounded_checks_passed",
+          "reason": "EVIDENCE_CHECKS_PASSED",
+          "revisions": 0,
+          "selected": 1
+        }
+      ],
+      "scope_ok": true,
+      "covered_banks": 1
+    },
+    "after": {
+      "status": "partial",
+      "ms": 5194,
+      "rejected": 0,
+      "rejection_reasons": [],
+      "revisions": 0,
+      "fallbacks": 0,
+      "substantive": 1,
+      "excerpts": 2,
+      "documentary": [
+        {
+          "bank": "WFC",
+          "status": "generated_grounded_checks_passed",
+          "reason": "EVIDENCE_CHECKS_PASSED",
+          "revisions": 0,
+          "selected": 2
+        }
+      ],
+      "scope_ok": true,
+      "covered_banks": 1
+    }
+  },
+  {
+    "case": "7",
+    "question": "Compare le risque de crédit de JPMorgan et Bank of America en 2024.",
+    "before": {
+      "status": "partial",
+      "ms": 13421,
+      "rejected": 8,
+      "rejection_reasons": [
+        "PERIOD_NOT_STATED_IN_CLAIM",
+        "PERIOD_NOT_STATED_IN_CLAIM",
+        "PERIOD_NOT_STATED_IN_CLAIM",
+        "QUOTE_NOT_VERBATIM_IN_SEC_CHUNK",
+        "PERIOD_NOT_STATED_IN_CLAIM",
+        "PERIOD_NOT_STATED_IN_CLAIM",
+        "PERIOD_NOT_STATED_IN_CLAIM",
+        "NO_COMPLETE_VERBATIM_SENTENCE"
+      ],
+      "revisions": 2,
+      "fallbacks": 1,
+      "substantive": 2,
+      "excerpts": 3,
+      "documentary": [
+        {
+          "bank": "JPM",
+          "status": "extractive_fallback",
+          "reason": "NO_VERIFIED_CLAIM",
+          "revisions": 1,
+          "selected": 0
+        },
+        {
+          "bank": "BAC",
+          "status": "generated_grounded_checks_passed",
+          "reason": "EVIDENCE_CHECKS_PASSED",
+          "revisions": 1,
+          "selected": 1
+        }
+      ],
+      "scope_ok": true,
+      "covered_banks": 2
+    },
+    "after": {
+      "status": "completed",
+      "ms": 2035,
+      "rejected": 0,
+      "rejection_reasons": [],
+      "revisions": 0,
+      "fallbacks": 0,
+      "substantive": 4,
+      "excerpts": 4,
+      "documentary": [
+        {
+          "bank": "JPM",
+          "status": "generated_grounded_checks_passed",
+          "reason": "EVIDENCE_CHECKS_PASSED",
+          "revisions": 0,
+          "selected": 2
+        },
+        {
+          "bank": "BAC",
+          "status": "generated_grounded_checks_passed",
+          "reason": "EVIDENCE_CHECKS_PASSED",
+          "revisions": 0,
+          "selected": 2
+        }
+      ],
+      "scope_ok": true,
+      "covered_banks": 2
+    }
+  },
+  {
+    "case": "N1",
+    "question": "Comment Goldman Sachs décrit-il la gestion du risque de liquidité en 2024 ?",
+    "before": null,
+    "after": {
+      "status": "completed",
+      "ms": 582,
+      "rejected": 0,
+      "rejection_reasons": [],
+      "revisions": 0,
+      "fallbacks": 0,
+      "substantive": 2,
+      "excerpts": 2,
+      "documentary": [
+        {
+          "bank": "GS",
+          "status": "generated_grounded_checks_passed",
+          "reason": "EVIDENCE_CHECKS_PASSED",
+          "revisions": 0,
+          "selected": 2
+        }
+      ],
+      "scope_ok": true,
+      "covered_banks": 1
+    }
+  },
+  {
+    "case": "N2",
+    "question": "What does Citigroup say about operational risk in its 2023 annual report?",
+    "before": null,
+    "after": {
+      "status": "completed",
+      "ms": 944,
+      "rejected": 0,
+      "rejection_reasons": [],
+      "revisions": 0,
+      "fallbacks": 0,
+      "substantive": 1,
+      "excerpts": 2,
+      "documentary": [
+        {
+          "bank": "C",
+          "status": "generated_grounded_checks_passed",
+          "reason": "EVIDENCE_CHECKS_PASSED",
+          "revisions": 0,
+          "selected": 2
+        }
+      ],
+      "scope_ok": true,
+      "covered_banks": 1
+    }
+  },
+  {
+    "case": "N3",
+    "question": "Pourquoi le résultat net de Morgan Stanley a-t-il changé en 2024 selon son rapport annuel ?",
+    "before": null,
+    "after": {
+      "status": "partial",
+      "ms": 1047,
+      "rejected": 0,
+      "rejection_reasons": [],
+      "revisions": 0,
+      "fallbacks": 1,
+      "substantive": 0,
+      "excerpts": 2,
+      "documentary": [
+        {
+          "bank": "MS",
+          "status": "extractive_fallback",
+          "reason": "NO_EXPLICIT_INCOME_DRIVER",
+          "revisions": 0,
+          "selected": 0
+        }
+      ],
+      "scope_ok": true,
+      "covered_banks": 1
+    }
+  }
+]

@@ -1,0 +1,81 @@
+case,strategy,question,v1,v2,v4,status_v1,status_v4,calls_v1,calls_v4,ms_v1,ms_v4
+1,assistant_documentary,Total assets JPM 2025,True,True,True,completed,completed,0,0,477,99.96
+2,assistant_documentary,Total assets BAC 2024,True,True,True,completed,completed,0,0,615,217.02
+3,assistant_documentary,Total assets GS 2023,True,True,True,completed,completed,0,0,416,137.79
+4,assistant_documentary,Total liabilities C 2025,True,True,True,completed,completed,0,0,580,164.79
+5,assistant_documentary,Total liabilities MS 2024,True,True,True,completed,completed,0,0,417,162.49
+6,assistant_documentary,Total liabilities JPM 2020,True,True,True,completed,completed,0,0,647,266.07
+7,assistant_documentary,Total liabilities BAC 2021,True,True,True,completed,completed,0,0,763,283.18
+8,assistant_documentary,Total liabilities GS 2022,True,True,True,completed,completed,0,0,568,88.74
+9,assistant_documentary,Total assets C 2023,True,True,True,completed,completed,0,0,624,293.97
+10,assistant_documentary,Total assets MS 2025,True,True,True,completed,completed,0,0,396,8.42
+11,assistant_documentary,Compare total assets of JPM and BAC in 2025,True,True,True,completed,completed,0,0,900,6.81
+12,assistant_documentary,Compare total assets of GS and MS in 2024,True,True,True,completed,completed,0,0,784,66.9
+13,assistant_documentary,Compare total assets of C and BAC in 2023,True,True,True,completed,completed,0,0,643,95.93
+14,assistant_documentary,Compare total assets of JPM and GS in 2021,True,True,True,completed,completed,0,0,1206,268.74
+15,assistant_documentary,Compare total liabilities of BAC and MS in 2020,True,True,True,completed,completed,0,0,1234,394.88
+16,assistant_documentary,Compare total liabilities of C and GS in 2022,True,True,True,completed,completed,0,0,732,148.09
+17,assistant_documentary,Compare total liabilities of JPM and C in 2024,True,True,True,completed,completed,0,0,1206,203.56
+18,assistant_documentary,Compare total liabilities of GS and BAC in 2025,True,True,True,completed,completed,0,0,725,10.49
+19,assistant_documentary,Compare total assets of MS and JPM in 2023,True,True,True,completed,completed,0,0,865,172.17
+20,assistant_documentary,Compare total assets of C and MS in 2021,True,True,True,completed,completed,0,0,1287,355.22
+21,rag,What does JPM report about credit risk in 2025?,True,True,True,documentary_retrieval,documentary_retrieval,0,0,551,36.68
+21,tools_once,What does JPM report about credit risk in 2025?,False,False,True,extractive_fallback,generated_grounded_checks_passed,1,1,14430,4775.42
+21,tools_reflection,What does JPM report about credit risk in 2025?,True,True,True,generated_grounded_checks_passed,generated_grounded_checks_passed,1,1,3297,326.26
+22,rag,What does BAC report about liquidity risk in 2024?,True,True,True,documentary_retrieval,documentary_retrieval,0,0,123,11.13
+22,tools_reflection,What does BAC report about liquidity risk in 2024?,True,True,True,generated_grounded_checks_passed,generated_grounded_checks_passed,2,1,6071,442.69
+22,tools_once,What does BAC report about liquidity risk in 2024?,False,False,True,extractive_fallback,generated_grounded_checks_passed,1,1,14886,289.21
+23,rag,What does GS report about market risk in 2023?,True,True,True,documentary_retrieval,documentary_retrieval,0,0,137,17.18
+23,tools_once,What does GS report about market risk in 2023?,False,False,True,extractive_fallback,generated_grounded_checks_passed,1,1,14847,646.85
+23,tools_reflection,What does GS report about market risk in 2023?,False,False,True,extractive_fallback,generated_grounded_checks_passed,2,1,5104,367.18
+24,rag,What does C report about credit risk in 2025?,True,True,True,documentary_retrieval,documentary_retrieval,0,0,55,27.64
+24,tools_reflection,What does C report about credit risk in 2025?,False,False,True,extractive_fallback,generated_grounded_checks_passed,2,1,6161,391.52
+24,tools_once,What does C report about credit risk in 2025?,False,False,True,extractive_fallback,generated_grounded_checks_passed,1,1,14784,371.5
+25,rag,What does MS report about liquidity risk in 2021?,True,True,True,documentary_retrieval,documentary_retrieval,0,0,14,12.39
+25,tools_once,What does MS report about liquidity risk in 2021?,False,False,True,extractive_fallback,generated_grounded_checks_passed,1,1,13731,387.49
+25,tools_reflection,What does MS report about liquidity risk in 2021?,True,True,True,generated_grounded_checks_passed,generated_grounded_checks_passed,2,1,5087,284.48
+26,rag,What does WFC report about credit risk in 2022?,False,True,True,documentary_retrieval,documentary_retrieval,0,0,51,26.79
+26,tools_reflection,What does WFC report about credit risk in 2022?,False,False,True,extractive_fallback,generated_grounded_checks_passed,2,1,5120,502.72
+26,tools_once,What does WFC report about credit risk in 2022?,False,False,True,extractive_fallback,generated_grounded_checks_passed,1,1,14028,335.87
+27,rag,What does GS report about liquidity risk in 2024?,True,True,True,documentary_retrieval,documentary_retrieval,0,0,15,12.1
+27,tools_once,What does GS report about liquidity risk in 2024?,False,False,True,extractive_fallback,generated_grounded_checks_passed,1,1,13335,346.76
+27,tools_reflection,What does GS report about liquidity risk in 2024?,True,True,True,generated_grounded_checks_passed,generated_grounded_checks_passed,2,1,4123,284.34
+28,rag,What does C report about operational risk in 2023?,True,True,True,documentary_retrieval,documentary_retrieval,0,0,90,14.0
+28,tools_reflection,What does C report about operational risk in 2023?,True,True,True,generated_grounded_checks_passed,generated_grounded_checks_passed,2,1,6905,463.6
+28,tools_once,What does C report about operational risk in 2023?,False,False,True,extractive_fallback,generated_grounded_checks_passed,1,1,12089,403.69
+29,rag,What does BAC report about market risk in 2020?,True,True,True,documentary_retrieval,documentary_retrieval,0,0,25,17.66
+29,tools_once,What does BAC report about market risk in 2020?,False,False,True,extractive_fallback,generated_grounded_checks_passed,1,1,11354,439.32
+29,tools_reflection,What does BAC report about market risk in 2020?,True,True,True,generated_grounded_checks_passed,generated_grounded_checks_passed,2,1,4739,349.28
+30,rag,What does MS report about market risk in 2022?,True,True,True,documentary_retrieval,documentary_retrieval,0,0,38,18.1
+30,tools_reflection,What does MS report about market risk in 2022?,True,True,True,generated_grounded_checks_passed,generated_grounded_checks_passed,2,1,7859,373.32
+30,tools_once,What does MS report about market risk in 2022?,False,False,True,extractive_fallback,generated_grounded_checks_passed,1,1,14128,295.44
+31,assistant_documentary,Compare total assets and credit risk of JPM and BAC in 2025,True,True,True,completed,completed,0,0,89,69.85
+32,assistant_documentary,Compare total assets and market risk of GS and MS in 2024,True,True,True,completed,completed,0,0,51,45.79
+33,assistant_documentary,Compare total assets and liquidity risk of C and BAC in 2023,True,True,True,completed,completed,0,0,38,33.35
+34,assistant_documentary,Compare total assets and credit risk of JPM and C in 2020,True,True,True,completed,completed,0,0,1242,219.26
+35,assistant_documentary,Compare total assets and market risk of BAC and GS in 2021,True,True,True,completed,completed,0,0,525,49.26
+36,assistant_documentary,Compare total assets and liquidity risk of MS and JPM in 2022,True,True,True,completed,completed,0,0,833,38.97
+37,assistant_documentary,Compare total assets and credit risk of C and MS in 2024,True,True,True,completed,completed,0,0,560,72.88
+38,assistant_documentary,Compare total assets and market risk of GS and JPM in 2023,True,True,True,completed,completed,0,0,348,48.71
+39,assistant_documentary,Compare total assets and liquidity risk of BAC and MS in 2025,True,True,True,completed,completed,0,0,111,49.25
+40,assistant_documentary,Compare total assets and credit risk of C and GS in 2021,True,True,True,completed,completed,0,0,182,72.2
+41,assistant_documentary,Que dit le rapport ?,True,True,True,clarification_needed,clarification_needed,0,0,2,1.33
+42,assistant_documentary,Compare les deux banques,True,True,True,clarification_needed,clarification_needed,0,0,1,1.17
+43,assistant_documentary,Total assets JPM 2030,True,True,True,clarification_needed,clarification_needed,0,0,1,1.51
+44,assistant_documentary,Total assets BAC 2018,True,True,True,clarification_needed,clarification_needed,0,0,2,1.27
+45,assistant_documentary,Total assets GS 2027,True,True,True,clarification_needed,clarification_needed,0,0,1,1.5
+46,assistant_documentary,Risque de crédit BAC Q4 2025,True,True,True,clarification_needed,clarification_needed,0,0,2,1.88
+47,assistant_documentary,Total assets MS 2031,True,True,True,clarification_needed,clarification_needed,0,0,1,1.23
+48,assistant_documentary,Total liabilities C 2019,True,True,True,clarification_needed,clarification_needed,0,0,2,1.2
+49,assistant_documentary,Total assets Morgan 2025,True,True,True,clarification_needed,clarification_needed,0,0,2,1.78
+50,assistant_documentary,Compare total assets in 2025,True,True,True,clarification_needed,clarification_needed,0,0,2,1.59
+21,llm_only,What does JPM report about credit risk in 2025?,,,,unverified,unverified,1,1,7264,7194.56
+22,llm_only,What does BAC report about liquidity risk in 2024?,,,,unverified,unverified,1,1,11392,6671.15
+23,llm_only,What does GS report about market risk in 2023?,,,,unverified,unverified,1,1,11092,1527.15
+24,llm_only,What does C report about credit risk in 2025?,,,,unverified,unverified,1,1,8305,1249.42
+25,llm_only,What does MS report about liquidity risk in 2021?,,,,unverified,unverified,1,1,10542,1596.16
+26,llm_only,What does WFC report about credit risk in 2022?,,,,unverified,unverified,1,1,10617,1461.08
+27,llm_only,What does GS report about liquidity risk in 2024?,,,,unverified,unverified,1,1,10094,522.63
+28,llm_only,What does C report about operational risk in 2023?,,,,unverified,unverified,1,1,9503,1702.18
+29,llm_only,What does BAC report about market risk in 2020?,,,,unverified,unverified,1,1,7937,564.04
+30,llm_only,What does MS report about market risk in 2022?,,,,unverified,unverified,1,1,8564,1452.29

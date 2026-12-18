@@ -1,0 +1,160 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "completed",
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 7
+      }
+    ],
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "GS",
+        "BAC"
+      ],
+      "intent": "quantitative",
+      "quarters": [],
+      "overview": false,
+      "comparison": true,
+      "resolved_question": "Compare total liabilities of GS and BAC in 2025",
+      "years": [
+        2025
+      ],
+      "metrics": [
+        "total_liabilities"
+      ],
+      "topics": [],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Compare total liabilities of GS and BAC in 2025",
+            "bank": null,
+            "year": null
+          }
+        }
+      ]
+    },
+    "tool_calls": 1,
+    "model_calls": 0,
+    "reference": [
+      {
+        "bank": "GS",
+        "year": 2025,
+        "metric": "total_liabilities",
+        "usd": "1684348000000",
+        "fact": "f-256",
+        "context_id": "c-14",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-256",
+            "context_id": "c-14",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-594",
+            "context_id": "c-14",
+            "decimals": "-6"
+          }
+        ],
+        "document": "GS_2025_000088698226000091.html",
+        "sha256": "c523691025921731deb54c0e8d069a2eef47cc6a4dd6285fea68a2c557050cbe"
+      },
+      {
+        "bank": "BAC",
+        "year": 2025,
+        "metric": "total_liabilities",
+        "usd": "3108495000000",
+        "fact": "f-294",
+        "context_id": "c-25",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-294",
+            "context_id": "c-25",
+            "decimals": "-6"
+          }
+        ],
+        "document": "BAC_2025_000007085826000157.html",
+        "sha256": "ec4e02fcf8b3b9226d93d553eda77a129bf211be6b4f67f69738343768349bb1"
+      }
+    ],
+    "numeric_observed": [
+      {
+        "id": "E1",
+        "ticker": "GS",
+        "metric": "total_liabilities",
+        "metric_label": "Total des passifs",
+        "period": "FY2025",
+        "period_start": null,
+        "period_end": "2025-12-31",
+        "value": "1684348000000",
+        "display": "1 684,35 Md$",
+        "display_exact": "1 684 348 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Liabilities",
+        "document": "GS_2025_000088698226000091.html",
+        "doc_type": "10-K",
+        "accession_number": "0000886982-26-000091",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000091/gs-20251231.htm",
+        "sha256": "c523691025921731deb54c0e8d069a2eef47cc6a4dd6285fea68a2c557050cbe",
+        "fact_id": "f-256",
+        "context_id": "c-14",
+        "decimals": "-6",
+        "form": "10-K"
+      },
+      {
+        "id": "E2",
+        "ticker": "BAC",
+        "metric": "total_liabilities",
+        "metric_label": "Total des passifs",
+        "period": "FY2025",
+        "period_start": null,
+        "period_end": "2025-12-31",
+        "value": "3108495000000",
+        "display": "3 108,50 Md$",
+        "display_exact": "3 108 495 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Liabilities",
+        "document": "BAC_2025_000007085826000157.html",
+        "doc_type": "10-K",
+        "accession_number": "0000070858-26-000157",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm",
+        "sha256": "ec4e02fcf8b3b9226d93d553eda77a129bf211be6b4f67f69738343768349bb1",
+        "fact_id": "f-294",
+        "context_id": "c-25",
+        "decimals": "-6",
+        "form": "10-K"
+      }
+    ],
+    "numeric_hits": 2,
+    "numeric_provenance_hits": 2,
+    "numeric_total": 2,
+    "bank_period_match": true,
+    "success": true,
+    "topic_each_bank": null,
+    "research": [],
+    "ms": 10.49,
+    "mode": "deterministic_financial",
+    "protocol": "stage54-v4-final",
+    "case": 18,
+    "group": "comparison",
+    "question": "Compare total liabilities of GS and BAC in 2025",
+    "strategy": "assistant_documentary",
+    "sequence": 18,
+    "recorded_at_utc": "2026-12-16T20:59:28.714648+00:00",
+    "load_before": null
+  },
+  "digest": "5c461ac6a00dffa08ed75f2a94dc529bdee60dec5807a96083a1f717d77832fe"
+}

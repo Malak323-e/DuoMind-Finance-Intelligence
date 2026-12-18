@@ -1,0 +1,56 @@
+# Include once inside nginx http {}, alongside http.conf. IPv4 only.
+limit_req_zone $binary_remote_addr zone=duomind_api:10m rate=90r/m;
+map $request_method $dm_costly {
+    default "";
+    POST $binary_remote_addr;
+}
+limit_req_zone $dm_costly zone=duomind_heavy:10m rate=15r/m;
+limit_conn_zone $binary_remote_addr zone=dm_client:10m;
+server {
+    listen 443 ssl default_server;
+    ssl_reject_handshake on;
+}
+server {
+    listen 443 ssl;
+    server_name DOMAIN_NAME;
+    ssl_certificate /etc/letsencrypt/live/DOMAIN_NAME/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/DOMAIN_NAME/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    server_tokens off;
+    access_log off;
+    client_max_body_size 32k;
+    client_body_timeout 10s;
+    client_header_timeout 10s;
+    limit_req_status 429;
+    limit_conn_status 429;
+    limit_conn dm_client 16;
+    add_header X-Content-Type-Options nosniff always;
+    add_header X-Frame-Options DENY always;
+    add_header Referrer-Policy no-referrer always;
+    add_header Permissions-Policy "camera=(), microphone=(), geolocation=()" always;
+    proxy_set_header Host DOMAIN_NAME;
+    proxy_set_header X-Forwarded-Host DOMAIN_NAME;
+    proxy_set_header X-Forwarded-Proto https;
+    proxy_set_header X-Forwarded-For $remote_addr;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header Forwarded "";
+    proxy_set_header X-Middleware-Subrequest "";
+    proxy_http_version 1.1;
+    proxy_set_header Connection "";
+    proxy_connect_timeout 4s;
+    location ~* ^/(?:docs|redoc|openapi\.json|mcp|admin|api/(?:mcp|tags|admin|chat|generate|ps|pull)|\.) {
+        return 404;
+    }
+    location /api/ {
+        limit_except GET POST OPTIONS { deny all; }
+        limit_req zone=duomind_api burst=24 nodelay;
+        limit_req zone=duomind_heavy burst=6 nodelay;
+        proxy_cache off;
+        proxy_read_timeout 100s;
+        proxy_pass http://127.0.0.1:8000;
+    }
+    location / {
+        limit_except GET { deny all; }
+        proxy_pass http://127.0.0.1:3000;
+    }
+}

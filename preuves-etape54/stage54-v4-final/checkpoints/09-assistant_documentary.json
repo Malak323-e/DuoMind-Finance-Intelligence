@@ -1,0 +1,115 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "completed",
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 291
+      }
+    ],
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "C"
+      ],
+      "intent": "quantitative",
+      "quarters": [],
+      "overview": false,
+      "comparison": false,
+      "resolved_question": "Total assets C 2023",
+      "years": [
+        2023
+      ],
+      "metrics": [
+        "total_assets"
+      ],
+      "topics": [],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Total assets C 2023",
+            "bank": null,
+            "year": null
+          }
+        }
+      ]
+    },
+    "tool_calls": 1,
+    "model_calls": 0,
+    "reference": [
+      {
+        "bank": "C",
+        "year": 2023,
+        "metric": "total_assets",
+        "usd": "2411834000000",
+        "fact": "f-260",
+        "context_id": "c-6",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-260",
+            "context_id": "c-6",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "f-1114",
+            "context_id": "c-6",
+            "decimals": "-6"
+          }
+        ],
+        "document": "C_2023_000083100124000033.html",
+        "sha256": "59660c16f551e8e29209d68054f947f9aa3a048fafa6fd9fc22584140bf0fb4b"
+      }
+    ],
+    "numeric_observed": [
+      {
+        "id": "E1",
+        "ticker": "C",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2023",
+        "period_start": null,
+        "period_end": "2023-12-31",
+        "value": "2411834000000",
+        "display": "2 411,83 Md$",
+        "display_exact": "2 411 834 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Assets",
+        "document": "C_2023_000083100124000033.html",
+        "doc_type": "10-K",
+        "accession_number": "0000831001-24-000033",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000033/c-20231231.htm",
+        "sha256": "59660c16f551e8e29209d68054f947f9aa3a048fafa6fd9fc22584140bf0fb4b",
+        "fact_id": "f-260",
+        "context_id": "c-6",
+        "decimals": "-6",
+        "form": "10-K"
+      }
+    ],
+    "numeric_hits": 1,
+    "numeric_provenance_hits": 1,
+    "numeric_total": 1,
+    "bank_period_match": true,
+    "success": true,
+    "topic_each_bank": null,
+    "research": [],
+    "ms": 293.97,
+    "mode": "deterministic_financial",
+    "protocol": "stage54-v4-final",
+    "case": 9,
+    "group": "financial",
+    "question": "Total assets C 2023",
+    "strategy": "assistant_documentary",
+    "sequence": 9,
+    "recorded_at_utc": "2026-12-16T20:59:27.052582+00:00",
+    "load_before": null
+  },
+  "digest": "4984e51aa9b6dfb60f6df9f235b77c1ff67d300206be03b904db98b015310104"
+}

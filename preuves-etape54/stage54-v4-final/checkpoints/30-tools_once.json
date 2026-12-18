@@ -1,0 +1,263 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "plan": {
+      "task": "SEC_DOCUMENT_RESEARCH",
+      "bank": "MS",
+      "year": 2022,
+      "requires_sources": true,
+      "allow_estimates": false,
+      "rank_complete_passages": true
+    },
+    "sources": [
+      {
+        "source_id": "S1",
+        "bank": "MS",
+        "year": 2022,
+        "document": "MS_2022_000089542123000284.html",
+        "accession_number": "0000895421-23-000284",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542123000284/ms-20221231.htm",
+        "sha256": "1995689733a25d4f862cecd13e6602a9b95060683b88fb5bf3de445f083f4def",
+        "doc_type": "10-K",
+        "chunk_id": 21994,
+        "excerpt": "efers to the exposure that a change in interest rates will result in prospective earnings changes for assets and liabilities in the banking book. Sound market risk management is an integral part of our culture. The various business units and trading desks are responsible for ensuring that market risk exposures are well-managed and prudent. The control groups help ensure that these risks are measured and closely monitored and are made transparent to senior management. The Market Risk Department is responsible for ensuring the transparency of material market risks, monitoring compliance with established limits and escalating risk concentrations to appropriate senior management. To execute these responsibilities, the Market Risk Department monitors our risk against limits on aggregate risk exposures, performs a variety of risk analyses, routinely reports risk summaries, and maintains our VaR and scenario analysis systems. Market risk is also monitored through various measures: by use of statistics (including VaR and related analytical measures); by measures of position size and sensitivity; and through routine stress testing, which measures the impact on the value of existing portfolios of specified changes in market factors and scenarios designed by the Market Risk Department in collaboration with the business units. The material risks identified by these processes are summarized in reports produced by the Market Risk Department that are circulated to and discussed with senior management, the FRC, the BRC and the Board. Trading Risks Primary Market Risk Exposures and Market Risk Management We have exposures to a wide range of risks related to interest rates and credit",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S2",
+        "bank": "MS",
+        "year": 2022,
+        "document": "MS_2022_000089542123000284.html",
+        "accession_number": "0000895421-23-000284",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542123000284/ms-20221231.htm",
+        "sha256": "1995689733a25d4f862cecd13e6602a9b95060683b88fb5bf3de445f083f4def",
+        "doc_type": "10-K",
+        "chunk_id": 21997,
+        "excerpt": "rading activities on a Firmwide basis, on a worldwide trading division level and on an individual product basis. We manage and monitor our market risk exposures in such a way as to maintain a portfolio that we believe is well-diversified in the aggregate with respect to market risk factors and that reflects our aggregate risk tolerance as established by our senior management. Aggregate market risk limits have been approved for the Firm across all divisions worldwide. Additional market risk limits are assigned to trading desks and, as appropriate, products and regions. Trading division risk managers, desk risk managers, traders and the Market Risk Department monitor market risk measures against limits in accordance with policies set by our senior management. Value-at-Risk The statistical technique known as VaR is one of the tools we use to measure, monitor and review the market risk exposures of our trading portfolios. The Market Risk Department calculates and distributes daily VaR-based risk measures to various levels of management. We estimate VaR using a model based on a one-year equal weighted historical simulation for general market risk factors and name-specific risk in corporate equities and related derivatives, and Monte Carlo simulation for name-specific risk in bonds, loans and related derivatives. The model constructs a distribution of hypothetical daily changes in the value of trading portfolios based on historical observation of daily changes in key market indices or other market risk factors, and information on the sensitivity of the portfolio values to these market risk factor changes. VaR for risk management purposes (“Management VaR”) is computed at a 95%",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S3",
+        "bank": "MS",
+        "year": 2022,
+        "document": "MS_2022_000089542123000284.html",
+        "accession_number": "0000895421-23-000284",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542123000284/ms-20221231.htm",
+        "sha256": "1995689733a25d4f862cecd13e6602a9b95060683b88fb5bf3de445f083f4def",
+        "doc_type": "10-K",
+        "chunk_id": 21995,
+        "excerpt": "e FRC, the BRC and the Board. Trading Risks Primary Market Risk Exposures and Market Risk Management We have exposures to a wide range of risks related to interest rates and credit spreads, equity prices, foreign exchange rates and commodity prices as well as the associated implied volatilities, correlations and spreads of the global markets in which we conduct our trading activities. We are exposed to interest rate and credit spread risk as a result of our market-making activities and other trading in interest rate-sensitive financial instruments (i.e., risk arising from changes in the level or implied volatility of interest rates, the timing of mortgage prepayments, the shape of the yield curve and/or credit spreads). The activities from which those exposures arise and the markets in which we are active include, but are not limited to, the following: derivatives, corporate and government debt across both developed and December 2022 Form 10-K 56 Table of Contents Risk Disclosures emerging markets and asset-backed debt, including mortgage-related securities. We are exposed to equity price, correlation, and implied volatility risk as a result of making markets in equity securities and derivatives and maintaining other positions, including positions in non-public entities. Positions in non-public entities may include, but are not limited to, exposures to private equity, venture capital, private partnerships, real estate funds and other funds. Such positions are less liquid, have longer investment horizons and are more difficult to hedge than listed equities. We are exposed to foreign exchange rate, correlation, and implied volatility risk as a result of making markets in",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S4",
+        "bank": "MS",
+        "year": 2022,
+        "document": "MS_2022_000089542123000284.html",
+        "accession_number": "0000895421-23-000284",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542123000284/ms-20221231.htm",
+        "sha256": "1995689733a25d4f862cecd13e6602a9b95060683b88fb5bf3de445f083f4def",
+        "doc_type": "10-K",
+        "chunk_id": 22008,
+        "excerpt": "s, and helps ensure that credit exposure is actively monitored and managed. The evaluation of counterparties and borrowers includes an assessment of the probability that an obligor will default on its financial obligations and any losses that may occur when an obligor defaults. In addition, credit risk exposure is actively managed by credit professionals and committees within the CRM and through various risk committees, whose membership includes individuals from the CRM. A comprehensive and global Credit Limits Framework is utilized to manage credit risk levels across the Firm. The Credit Limits Framework is calibrated within our risk tolerance and includes single-name limits and portfolio concentration limits by country, industry and product type. The CRM helps ensure timely and transparent communication of material credit risks, compliance with established limits and escalation of risk concentrations to appropriate senior management. The CRM also works closely with the Market Risk Department and applicable business units to monitor risk exposures and to perform stress tests to identify, analyze and control credit risk concentrations arising from lending and December 2022 Form 10-K 60 Table of Contents Risk Disclosures trading activities. The stress tests shock market factors ( e.g. , interest rates, commodity prices, credit spreads), risk parameters ( e.g., probability of default and loss given default), recovery rates and expected losses in order to assess the impact of stresses on exposures, profit and loss, and our capital position. Stress tests are conducted in accordance with our established policies and procedures. Credit Evaluation The evaluation of corporate",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S5",
+        "bank": "MS",
+        "year": 2022,
+        "document": "MS_2022_000089542123000284.html",
+        "accession_number": "0000895421-23-000284",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542123000284/ms-20221231.htm",
+        "sha256": "1995689733a25d4f862cecd13e6602a9b95060683b88fb5bf3de445f083f4def",
+        "doc_type": "10-K",
+        "chunk_id": 21837,
+        "excerpt": "ficer (since June 2021). Head of Investor Relations (June 2016 to May 2021). Chief of Staff in the Office of the Chairman and CEO (January 2015 to May 2016). Co-Head of New Product Origination for Derivative Structured Products (December 2012 to December 2014). December 2022 Form 10-K 8 Table of Contents Risk Factors For a discussion of the risks and uncertainties that may affect our future results and strategic objectives, see “Forward-Looking Statements” preceding “Business” and “Return on Tangible Common Equity Goal” in “Management’s Discussion and Analysis of Financial Condition and Results of Operations.” Market Risk Market risk refers to the risk that a change in the level of one or more market prices, rates, spreads, indices, volatilities, correlations or other market factors, such as market liquidity, will result in losses for a position or portfolio owned by us. For more information on how we monitor and manage market risk, see “Quantitative and Qualitative Disclosures about Risk—Market Risk.” Our results of operations may be materially affected by market fluctuations and by global financial market and economic conditions and other factors. Our results of operations have been in the past and may, in the future, be materially affected by global financial market and economic conditions, both directly and indirectly through their impact on client activity levels. These include the level and volatility of equity, fixed income and commodity prices, the level and term structure of interest rates, inflation and currency values, the level of other market indices, fiscal or monetary policies established by central banks and financial regulators, and uncertainty",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S6",
+        "bank": "MS",
+        "year": 2022,
+        "document": "MS_2022_000089542123000284.html",
+        "accession_number": "0000895421-23-000284",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542123000284/ms-20221231.htm",
+        "sha256": "1995689733a25d4f862cecd13e6602a9b95060683b88fb5bf3de445f083f4def",
+        "doc_type": "10-K",
+        "chunk_id": 21998,
+        "excerpt": "sk factors, and information on the sensitivity of the portfolio values to these market risk factor changes. VaR for risk management purposes (“Management VaR”) is computed at a 95% level of confidence over a one-day time horizon, which is a useful indicator of possible trading losses resulting from adverse daily market moves. The 95%/one-day VaR corresponds to the unrealized loss in portfolio value that, based on historically observed market risk factor movements, would have been exceeded with a frequency of 5%, or five times in every 100 trading days, if the portfolio were held constant for one day. Our VaR model generally takes into account linear and non-linear exposures to equity and commodity price risk, interest rate risk, credit spread risk and foreign exchange rates. The model also takes into account linear exposures to implied volatility risks for all asset classes and non-linear exposures to implied volatility risks for equity, commodity and foreign exchange referenced products. The VaR model also captures certain implied correlation risks associated with portfolio credit derivatives, as well as certain basis risks (e.g., corporate debt and related credit derivatives). We use VaR as one of a range of risk management tools. Among their benefits, VaR models permit estimation of a portfolio’s aggregate market risk exposure, incorporating a range of varied market risks and portfolio assets. One key element of the VaR model is that it reflects risk reduction due to portfolio diversification or hedging activities. However, VaR has various limitations, which include, but are not limited to: use of historical changes in market risk factors, which may not be accurate",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      }
+    ],
+    "agent_trace": [
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      },
+      {
+        "agent": "CitationSelector",
+        "status": "candidates_ready",
+        "candidate_count": 8
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 1
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "passed",
+        "attempt": 1,
+        "reason": "EVIDENCE_CHECKS_PASSED",
+        "rejected_claims": []
+      },
+      {
+        "agent": "CitationDisplayGuard",
+        "status": "passed",
+        "attempt": 1,
+        "discarded": 0,
+        "rejected_claims": []
+      }
+    ],
+    "execution_mode": "agentic",
+    "warning": "Extraits sélectionnés par le modèle et vérifiés textuellement ; leur pertinence et leur interprétation ne sont pas certifiées.",
+    "llm_error": null,
+    "citation_method": "indexed_sentence_ids",
+    "status": "generated_grounded_checks_passed",
+    "answer": "Extrait SEC : « To execute these responsibilities, the Market Risk Department monitors our risk against limits on aggregate risk exposures, performs a variety of risk analyses, routinely reports risk summaries, and maintains our VaR and scenario analysis systems. » [SEC:S1]\nExtrait SEC : « Value-at-Risk The statistical technique known as VaR is one of the tools we use to measure, monitor and review the market risk exposures of our trading portfolios. » [SEC:S2]",
+    "verification": {
+      "passed": true,
+      "valid_claims": 2,
+      "rejected_claims": [],
+      "partial": false,
+      "reason": "EVIDENCE_CHECKS_PASSED",
+      "warning": "Citations et chiffres contrôlés textuellement ; pas de validation sémantique ou financière indépendante."
+    },
+    "claims": [
+      {
+        "text": "To execute these responsibilities, the Market Risk Department monitors our risk against limits on aggregate risk exposures, performs a variety of risk analyses, routinely reports risk summaries, and maintains our VaR and scenario analysis systems.",
+        "evidence_quote": "To execute these responsibilities, the Market Risk Department monitors our risk against limits on aggregate risk exposures, performs a variety of risk analyses, routinely reports risk summaries, and maintains our VaR and scenario analysis systems.",
+        "source_id": "S1",
+        "quote_start": 685,
+        "quote_end": 932,
+        "sentence_id": "S1-P4",
+        "document_fiscal_year": 2022
+      },
+      {
+        "text": "Value-at-Risk The statistical technique known as VaR is one of the tools we use to measure, monitor and review the market risk exposures of our trading portfolios.",
+        "evidence_quote": "Value-at-Risk The statistical technique known as VaR is one of the tools we use to measure, monitor and review the market risk exposures of our trading portfolios.",
+        "source_id": "S2",
+        "quote_start": 768,
+        "quote_end": 931,
+        "sentence_id": "S2-P5",
+        "document_fiscal_year": 2022
+      }
+    ],
+    "protocol": "stage54-v4-final",
+    "case": 30,
+    "strategy": "tools_once",
+    "question": "What does MS report about market risk in 2022?",
+    "recorded_at_utc": "2026-12-16T20:59:44.111291+00:00",
+    "bank": "MS",
+    "year": 2022,
+    "topic": "market risk",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "timeout_s": 18.0,
+    "attempts_allowed": 1,
+    "source_sha256": "8a138bf88d2de408b5d3ad50735426167875ac8669fff11b13cac2717ac3e96f",
+    "ms": 295.44,
+    "calls": [
+      {
+        "request_sha256": "0dd5c8dca75a66243232a03929596b03b2111f4b649dc20b4560a094852c4ef3",
+        "options": {
+          "temperature": 0,
+          "num_predict": 200,
+          "num_ctx": 8192
+        },
+        "candidate_ids": [
+          "S1-P3",
+          "S1-P4",
+          "S2-P4",
+          "S2-P5",
+          "S3-P1",
+          "S4-P1",
+          "S1-P2",
+          "S2-P2"
+        ],
+        "ms": 275.22,
+        "selected_ids": [
+          "S1-P4",
+          "S2-P5"
+        ]
+      }
+    ],
+    "model_calls": 1,
+    "verified_citations": true,
+    "selection_exact": true,
+    "fallback": false,
+    "checks": {
+      "bank_match": true,
+      "year_match": true,
+      "document_identity_match": true,
+      "accession_match": true,
+      "sha256_match": true,
+      "provenance_match": true,
+      "passage_authentic": true,
+      "bank_period_match": true,
+      "passages": 6,
+      "source_ids_unique": true,
+      "citations": 2,
+      "resolved_references": 2,
+      "citation_resolution": true,
+      "citations_valid": 2,
+      "topic_hits": 2,
+      "topic_match": true,
+      "displayed_quotes_valid": 2,
+      "displayed_quotes_authentic": true,
+      "unmatched_quotes": 0,
+      "claims_aligned": true,
+      "documentary_pass": true
+    },
+    "partial": false,
+    "success": true,
+    "revisions": 0,
+    "corrected": null,
+    "rejections": [],
+    "failed_attempts": 0,
+    "tool_calls": 1,
+    "mode": "llm_sentence_selection",
+    "group": "documentary",
+    "sequence": 50,
+    "load_before": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 8192,
+      "size_vram": 3118863482
+    },
+    "load_after": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 8192,
+      "size_vram": 3118863482
+    }
+  },
+  "digest": "abf7ea0cf0b22d8dc33e407ac2fb596f8c1ef58d1fb923b9de5484fcb6a6ddaf"
+}

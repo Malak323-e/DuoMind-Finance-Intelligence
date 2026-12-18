@@ -1,0 +1,263 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "plan": {
+      "task": "SEC_DOCUMENT_RESEARCH",
+      "bank": "C",
+      "year": 2023,
+      "requires_sources": true,
+      "allow_estimates": false,
+      "rank_complete_passages": true
+    },
+    "sources": [
+      {
+        "source_id": "S1",
+        "bank": "C",
+        "year": 2023,
+        "document": "C_2023_000083100124000033.html",
+        "accession_number": "0000831001-24-000033",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000033/c-20231231.htm",
+        "sha256": "59660c16f551e8e29209d68054f947f9aa3a048fafa6fd9fc22584140bf0fb4b",
+        "doc_type": "10-K",
+        "chunk_id": 14356,
+        "excerpt": "lusive of those related to U.S. Basel III, Comprehensive Capital Analysis and Review (CCAR), Heightened Standards for Large Financial Institutions and Dodd-Frank Act Stress Testing (DFAST). Citi manages operational risk consistent with the overall framework described in “Managing Global Risk—Overview” above. Citi’s goal is to keep operational risk at appropriate levels relative to the characteristics of its businesses, the markets in which it operates, its capital and liquidity and the competitive, economic and regulatory environment. This includes effectively managing operational risk and maintaining or reducing operational risk exposures within Citi’s operational risk appetite. Citi’s Independent Operational Risk Management group has established a global Operational Risk Management Framework with policies and practices for identification, measurement, monitoring, managing and reporting operational risks and the overall operating effectiveness of the internal control environment. As part of this framework, Citi has defined its operational risk appetite and established a manager’s control assessment (MCA) process for self-identification of significant operational risks, assessment of the performance of key controls and mitigation of residual risk above acceptable levels. Each Citi operating segment must implement operational risk processes consistent with the requirements of this framework. This includes: • understanding the operational risks they are exposed to; • designing controls to mitigate identified risks; • establishing key indicators; • monitoring and reporting whether the operational risk exposures are in or out of their operational risk appetite; • having",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S2",
+        "bank": "C",
+        "year": 2023,
+        "document": "C_2023_000083100124000033.html",
+        "accession_number": "0000831001-24-000033",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000033/c-20231231.htm",
+        "sha256": "59660c16f551e8e29209d68054f947f9aa3a048fafa6fd9fc22584140bf0fb4b",
+        "doc_type": "10-K",
+        "chunk_id": 14358,
+        "excerpt": "al Risk Management Framework requirements and the quality of operational risk management practices and outcomes. 115 Information about businesses’ key operational risks, historical operational risk losses and the control environment is reported by each major business segment and functional area. Citi’s operational risk profile and related information is summarized and reported to senior management, as well as to the Audit and Risk Committees of Citi’s Board of Directors by the Head of Operational Risk Management. Operational risk is measured through Operational Risk Capital and Operational Risk Regulatory Capital for the Advanced Approaches under Basel III. Projected operational risk losses under stress scenarios are estimated as a required part of the FRB’s CCAR process. For additional information on Citi’s operational risks, see “Risk Factors—Operational Risks” above. Cybersecurity Risk Overview Cybersecurity risk is the business risk associated with the threat posed by a cyberattack, cyber breach or the failure to protect Citi’s most vital business information assets or operations, resulting in a financial or reputational loss (see the operational processes and systems and cybersecurity risk factors in “Risk Factors—Operational Risks” above). With an evolving threat landscape, ever-increasing sophistication of threat actor tactics, techniques and procedures, ongoing and emerging geopolitical conflicts, and the use of new technologies, including those enabled by artificial intelligence and machine learning capabilities, to conduct financial transactions, Citi and its clients, customers and third parties (and fourth parties, etc.) continue to be at risk from",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S3",
+        "bank": "C",
+        "year": 2023,
+        "document": "C_2023_000083100124000033.html",
+        "accession_number": "0000831001-24-000033",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000033/c-20231231.htm",
+        "sha256": "59660c16f551e8e29209d68054f947f9aa3a048fafa6fd9fc22584140bf0fb4b",
+        "doc_type": "10-K",
+        "chunk_id": 14357,
+        "excerpt": "tigate identified risks; • establishing key indicators; • monitoring and reporting whether the operational risk exposures are in or out of their operational risk appetite; • having processes in place to bring operational risk exposures within acceptable levels; • periodically estimating and aggregating the operational risks they are exposed to; and • ensuring that sufficient resources are available to actively improve the operational risk environment and mitigate emerging risks. Citi considers operational risks that result from the introduction of new or changes to existing products, or result from significant changes in its organizational structures, systems, processes and personnel. Citi has a governance structure for the oversight of operational risk exposures through Business Risk and Controls Committees (BRCCs), which are focused at the group, business or function, or geography level. BRCCs provide channels to inform senior management about operational risk exposures, control issues and operational risk events, and allow them to take and document decisions around the mitigation, remediation or acceptance of operational risk exposures. In addition, Independent Risk Management, including the Operational Risk Management group, works proactively with Citi’s businesses and functions to drive a strong and embedded operational risk management culture and framework across Citi. The Operational Risk Management group actively challenges business and functions implementation of the Operational Risk Management Framework requirements and the quality of operational risk management practices and outcomes. 115 Information about businesses’ key operational risks, historical",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S4",
+        "bank": "C",
+        "year": 2023,
+        "document": "C_2023_000083100124000033.html",
+        "accession_number": "0000831001-24-000033",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000033/c-20231231.htm",
+        "sha256": "59660c16f551e8e29209d68054f947f9aa3a048fafa6fd9fc22584140bf0fb4b",
+        "doc_type": "10-K",
+        "chunk_id": 14355,
+        "excerpt": "ket values are defined over a one-year horizon. For the most liquid positions and market factors, changes in market values are defined over a shorter two-month horizon. The limited set of positions and market factors whose market value changes are defined over a two-month horizon are those that in management’s judgment have historically remained very liquid during financial crises, even as the trading liquidity of most other positions and market factors materially declined. OPERATIONAL RISK Overview Operational risk is the risk of loss resulting from inadequate or failed internal processes or systems, including human error or misjudgment, or from external events. This includes legal risk, which is the risk of loss (including litigation costs, settlements and regulatory fines) resulting from the failure of Citi to comply with laws, regulations, prudent ethical standards and contractual obligations in any aspect of its businesses, but excludes strategic and reputation risks. Citi also recognizes the impact of operational risk on the reputation risk associated with Citi’s business activities. Operational risk is inherent in Citi’s global business activities, as well as related support functions, and can result in losses. Citi maintains a comprehensive Company-wide risk taxonomy to classify operational risks that it faces using standardized definitions across Citi’s Operational Risk Management Framework (see discussion below). This taxonomy also supports regulatory requirements and expectations inclusive of those related to U.S. Basel III, Comprehensive Capital Analysis and Review (CCAR), Heightened Standards for Large Financial Institutions and Dodd-Frank Act Stress Testing",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S5",
+        "bank": "C",
+        "year": 2023,
+        "document": "C_2023_000083100124000033.html",
+        "accession_number": "0000831001-24-000033",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000033/c-20231231.htm",
+        "sha256": "59660c16f551e8e29209d68054f947f9aa3a048fafa6fd9fc22584140bf0fb4b",
+        "doc_type": "10-K",
+        "chunk_id": 14361,
+        "excerpt": "Chief Information Security Office is responsible for application and infrastructure defense and security controls, performing vulnerability assessments and third-party information security assessments (including cybersecurity risk assessments associated with Citi’s use of products and services from vendors and other third-party providers), employee awareness and training programs and security incident management. In each case, the enterprise information security team works in coordination with a network of information security officers who are embedded within Citi’s global businesses and functions, consistent with Citi’s philosophy that all Citi stakeholders have a responsibility in managing cyber and information security risks. Citi’s Technology and Cyber Compliance and Operational Risk Office (TCCORO) serves as the second line of defense. This office independently evaluates and challenges Citi’s risk mitigation practices and capabilities, from a fused operational risk and compliance lens. It functions as a joint second line of defense and in accordance with Citi’s Cybersecurity Risk Appetite Statement. TCCORO also advises first line partners in CISO, supporting enterprise-wide efforts to proactively identify and remediate cybersecurity risks before they materialize as incidents that negatively affect business operations. To address evolving cybersecurity risks and corresponding regulations, TCCORO monitors cybersecurity legal and regulatory requirements, identifies and defines emerging risks, executes strategic cybersecurity threat assessments, performs new product and initiative reviews, performs data management risk oversight and conducts cybersecurity risk",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S6",
+        "bank": "C",
+        "year": 2023,
+        "document": "C_2023_000083100124000033.html",
+        "accession_number": "0000831001-24-000033",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000033/c-20231231.htm",
+        "sha256": "59660c16f551e8e29209d68054f947f9aa3a048fafa6fd9fc22584140bf0fb4b",
+        "doc_type": "10-K",
+        "chunk_id": 14362,
+        "excerpt": "ing risks, executes strategic cybersecurity threat assessments, performs new product and initiative reviews, performs data management risk oversight and conducts cybersecurity risk assurance reviews (inclusive of third-party assessments). In addition, this office oversees and challenges metrics related to cybersecurity and technology and ensures they remain aligned with Citi’s overall operational risk management framework to effectively track, identify and manage risk. TCCORO presents an independent viewpoint on enterprise cybersecurity risk posture, and oversees CISO’s 116 cybersecurity risk identification, measurement and enterprise-wide governance of cybersecurity risk. Internal Audit serves as Citi’s third line of defense and provides independent assurance to the Audit Committee of the Board on the effectiveness of controls operated by the first and second lines of defense to manage cybersecurity risk. Citi recognizes the risks associated with outsourcing services to, sharing data with, and/or technologically interacting with third parties. Citi has built a robust third-party information security risk management program that governs third-party engagements from selection, to the establishment of legal agreements that govern the relationship, to ongoing monitoring through the duration of the relationship. Third-party risk management includes contractual requirements around data and cybersecurity, vulnerability assessments, third-party information security assessments performed at intervals determined by risk, governance to manage end-of-life and end-of-vendor-support risks, and third-party incident response protocols. Management Governance Citi’s Head of Operations",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      }
+    ],
+    "agent_trace": [
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      },
+      {
+        "agent": "CitationSelector",
+        "status": "candidates_ready",
+        "candidate_count": 8
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 1
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "passed",
+        "attempt": 1,
+        "reason": "EVIDENCE_CHECKS_PASSED",
+        "rejected_claims": []
+      },
+      {
+        "agent": "CitationDisplayGuard",
+        "status": "passed",
+        "attempt": 1,
+        "discarded": 0,
+        "rejected_claims": []
+      }
+    ],
+    "execution_mode": "agentic",
+    "warning": "Extraits sélectionnés par le modèle et vérifiés textuellement ; leur pertinence et leur interprétation ne sont pas certifiées.",
+    "llm_error": null,
+    "citation_method": "indexed_sentence_ids",
+    "status": "generated_grounded_checks_passed",
+    "answer": "Extrait SEC : « Citi’s Independent Operational Risk Management group has established a global Operational Risk Management Framework with policies and practices for identification, measurement, monitoring, managing and reporting operational risks and the overall operating effectiveness of the internal control environment. » [SEC:S1]\nExtrait SEC : « As part of this framework, Citi has defined its operational risk appetite and established a manager’s control assessment (MCA) process for self-identification of significant operational risks, assessment of the performance of key controls and mitigation of residual risk above acceptable levels. » [SEC:S1]",
+    "verification": {
+      "passed": true,
+      "valid_claims": 2,
+      "rejected_claims": [],
+      "partial": false,
+      "reason": "EVIDENCE_CHECKS_PASSED",
+      "warning": "Citations et chiffres contrôlés textuellement ; pas de validation sémantique ou financière indépendante."
+    },
+    "claims": [
+      {
+        "text": "Citi’s Independent Operational Risk Management group has established a global Operational Risk Management Framework with policies and practices for identification, measurement, monitoring, managing and reporting operational risks and the overall operating effectiveness of the internal control environment.",
+        "evidence_quote": "Citi’s Independent Operational Risk Management group has established a global Operational Risk Management Framework with policies and practices for identification, measurement, monitoring, managing and reporting operational risks and the overall operating effectiveness of the internal control environment.",
+        "source_id": "S1",
+        "quote_start": 689,
+        "quote_end": 995,
+        "sentence_id": "S1-P2",
+        "document_fiscal_year": 2023
+      },
+      {
+        "text": "As part of this framework, Citi has defined its operational risk appetite and established a manager’s control assessment (MCA) process for self-identification of significant operational risks, assessment of the performance of key controls and mitigation of residual risk above acceptable levels.",
+        "evidence_quote": "As part of this framework, Citi has defined its operational risk appetite and established a manager’s control assessment (MCA) process for self-identification of significant operational risks, assessment of the performance of key controls and mitigation of residual risk above acceptable levels.",
+        "source_id": "S1",
+        "quote_start": 996,
+        "quote_end": 1291,
+        "sentence_id": "S1-P3",
+        "document_fiscal_year": 2023
+      }
+    ],
+    "protocol": "stage54-v4-final",
+    "case": 28,
+    "strategy": "tools_once",
+    "question": "What does C report about operational risk in 2023?",
+    "recorded_at_utc": "2026-12-16T20:59:42.201715+00:00",
+    "bank": "C",
+    "year": 2023,
+    "topic": "operational risk",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "timeout_s": 18.0,
+    "attempts_allowed": 1,
+    "source_sha256": "dcac1d69851190c0ab47e552c0df1ab241bcfe6007c7df74287fcbceca0e65ca",
+    "ms": 403.69,
+    "calls": [
+      {
+        "request_sha256": "5c5b61bd5193e58b71ac6910bbac4685133a1704643bdcc36b5bb0fffdcf654b",
+        "options": {
+          "temperature": 0,
+          "num_predict": 200,
+          "num_ctx": 8192
+        },
+        "candidate_ids": [
+          "S1-P2",
+          "S1-P3",
+          "S2-P2",
+          "S2-P1",
+          "S3-P2",
+          "S3-P3",
+          "S3-P4",
+          "S3-P1"
+        ],
+        "ms": 384.41,
+        "selected_ids": [
+          "S1-P2",
+          "S1-P3"
+        ]
+      }
+    ],
+    "model_calls": 1,
+    "verified_citations": true,
+    "selection_exact": true,
+    "fallback": false,
+    "checks": {
+      "bank_match": true,
+      "year_match": true,
+      "document_identity_match": true,
+      "accession_match": true,
+      "sha256_match": true,
+      "provenance_match": true,
+      "passage_authentic": true,
+      "bank_period_match": true,
+      "passages": 6,
+      "source_ids_unique": true,
+      "citations": 2,
+      "resolved_references": 2,
+      "citation_resolution": true,
+      "citations_valid": 2,
+      "topic_hits": 1,
+      "topic_match": true,
+      "displayed_quotes_valid": 2,
+      "displayed_quotes_authentic": true,
+      "unmatched_quotes": 0,
+      "claims_aligned": true,
+      "documentary_pass": true
+    },
+    "partial": false,
+    "success": true,
+    "revisions": 0,
+    "corrected": null,
+    "rejections": [],
+    "failed_attempts": 0,
+    "tool_calls": 1,
+    "mode": "llm_sentence_selection",
+    "group": "documentary",
+    "sequence": 44,
+    "load_before": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 8192,
+      "size_vram": 3118863482
+    },
+    "load_after": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 8192,
+      "size_vram": 3118863482
+    }
+  },
+  "digest": "ff2eaec3e8094dbc787ee813c07f1575dc6da0371c1e677e0a479eee57b37793"
+}

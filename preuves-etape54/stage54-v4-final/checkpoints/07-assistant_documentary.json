@@ -1,0 +1,110 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "completed",
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 280
+      }
+    ],
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "BAC"
+      ],
+      "intent": "quantitative",
+      "quarters": [],
+      "overview": false,
+      "comparison": false,
+      "resolved_question": "Total liabilities BAC 2021",
+      "years": [
+        2021
+      ],
+      "metrics": [
+        "total_liabilities"
+      ],
+      "topics": [],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Total liabilities BAC 2021",
+            "bank": null,
+            "year": null
+          }
+        }
+      ]
+    },
+    "tool_calls": 1,
+    "model_calls": 0,
+    "reference": [
+      {
+        "bank": "BAC",
+        "year": 2021,
+        "metric": "total_liabilities",
+        "usd": "2899429000000",
+        "fact": "id3VybDovL2RvY3MudjEvZG9jOjA2MDY5ZmY1ZTUwOTQ4MzJiYjZlNzc5NzNkYzA3OGEwL3NlYzowNjA2OWZmNWU1MDk0ODMyYmI2ZTc3OTczZGMwNzhhMF8xNDIvZnJhZzo2NTdkZTAxM2Q0M2M0Y2RjYjQwNTcyODRkMmFlN2E3Ni90YWJsZTo3MTQyNGViNzIyNWE0Y2EwOTBmN2UyYzc0OTA4ZDIzZi90YWJsZXJhbmdlOjcxNDI0ZWI3MjI1YTRjYTA5MGY3ZTJjNzQ5MDhkMjNmXzQyLTItMS0xLTExNTU1MA_01824a0c-c3b3-4c10-be7c-b5ac87a7ba22",
+        "context_id": "i5170825ac8f24ffdb32ba030e747d3ec_I20211231",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "id3VybDovL2RvY3MudjEvZG9jOjA2MDY5ZmY1ZTUwOTQ4MzJiYjZlNzc5NzNkYzA3OGEwL3NlYzowNjA2OWZmNWU1MDk0ODMyYmI2ZTc3OTczZGMwNzhhMF8xNDIvZnJhZzo2NTdkZTAxM2Q0M2M0Y2RjYjQwNTcyODRkMmFlN2E3Ni90YWJsZTo3MTQyNGViNzIyNWE0Y2EwOTBmN2UyYzc0OTA4ZDIzZi90YWJsZXJhbmdlOjcxNDI0ZWI3MjI1YTRjYTA5MGY3ZTJjNzQ5MDhkMjNmXzQyLTItMS0xLTExNTU1MA_01824a0c-c3b3-4c10-be7c-b5ac87a7ba22",
+            "context_id": "i5170825ac8f24ffdb32ba030e747d3ec_I20211231",
+            "decimals": "-6"
+          }
+        ],
+        "document": "BAC_2021_000007085822000062.html",
+        "sha256": "980ddd4fd28ca91de2af8d029de60ff15e3be3b666e8eccf4beed65865574d53"
+      }
+    ],
+    "numeric_observed": [
+      {
+        "id": "E1",
+        "ticker": "BAC",
+        "metric": "total_liabilities",
+        "metric_label": "Total des passifs",
+        "period": "FY2021",
+        "period_start": null,
+        "period_end": "2021-12-31",
+        "value": "2899429000000",
+        "display": "2 899,43 Md$",
+        "display_exact": "2 899 429 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Liabilities",
+        "document": "BAC_2021_000007085822000062.html",
+        "doc_type": "10-K",
+        "accession_number": "0000070858-22-000062",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085822000062/bac-20211231.htm",
+        "sha256": "980ddd4fd28ca91de2af8d029de60ff15e3be3b666e8eccf4beed65865574d53",
+        "fact_id": "id3VybDovL2RvY3MudjEvZG9jOjA2MDY5ZmY1ZTUwOTQ4MzJiYjZlNzc5NzNkYzA3OGEwL3NlYzowNjA2OWZmNWU1MDk0ODMyYmI2ZTc3OTczZGMwNzhhMF8xNDIvZnJhZzo2NTdkZTAxM2Q0M2M0Y2RjYjQwNTcyODRkMmFlN2E3Ni90YWJsZTo3MTQyNGViNzIyNWE0Y2EwOTBmN2UyYzc0OTA4ZDIzZi90YWJsZXJhbmdlOjcxNDI0ZWI3MjI1YTRjYTA5MGY3ZTJjNzQ5MDhkMjNmXzQyLTItMS0xLTExNTU1MA_01824a0c-c3b3-4c10-be7c-b5ac87a7ba22",
+        "context_id": "i5170825ac8f24ffdb32ba030e747d3ec_I20211231",
+        "decimals": "-6",
+        "form": "10-K"
+      }
+    ],
+    "numeric_hits": 1,
+    "numeric_provenance_hits": 1,
+    "numeric_total": 1,
+    "bank_period_match": true,
+    "success": true,
+    "topic_each_bank": null,
+    "research": [],
+    "ms": 283.18,
+    "mode": "deterministic_financial",
+    "protocol": "stage54-v4-final",
+    "case": 7,
+    "group": "financial",
+    "question": "Total liabilities BAC 2021",
+    "strategy": "assistant_documentary",
+    "sequence": 7,
+    "recorded_at_utc": "2026-12-16T20:59:26.623597+00:00",
+    "load_before": null
+  },
+  "digest": "30af4911064c1fc354a7d237999e4bd4e305bd73169cc87ae43425534b5f4eb9"
+}

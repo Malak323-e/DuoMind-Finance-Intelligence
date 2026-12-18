@@ -1,0 +1,112 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "completed",
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 263
+      }
+    ],
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "JPM"
+      ],
+      "intent": "quantitative",
+      "quarters": [],
+      "overview": false,
+      "comparison": false,
+      "resolved_question": "Total liabilities JPM 2020",
+      "years": [
+        2020
+      ],
+      "metrics": [
+        "total_liabilities"
+      ],
+      "topics": [],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Total liabilities JPM 2020",
+            "bank": null,
+            "year": null
+          }
+        }
+      ]
+    },
+    "tool_calls": 1,
+    "model_calls": 0,
+    "reference": [
+      {
+        "bank": "JPM",
+        "year": 2020,
+        "metric": "total_liabilities",
+        "usd": "3106717000000",
+        "fact": "id3VybDovL2RvY3MudjEvZG9jOmQ0OTFjM2YzNDAxODQ3MDZiYmVhNzE2ZjgxOTU5YWZhL3NlYzpkNDkxYzNmMzQwMTg0NzA2YmJlYTcxNmY4MTk1OWFmYV8zMDcvZnJhZzo2MjUyNmMxODU1ZTk0NmEyOGQwZTcyZDJiNzQ1MWI5ZC90YWJsZToyZDViYjI5NDJiODg0MTRiYjg1ZmEyOTZmYzJjYjE5Zi90YWJsZXJhbmdlOjJkNWJiMjk0MmI4ODQxNGJiODVmYTI5NmZjMmNiMTlmXzI5LTEtMS0xLTA_d744cf85-d056-40e7-afc8-4523e76c1f91",
+        "context_id": "i5a2b4c9bdec2485583a827b102c8b825_I20201231",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "id3VybDovL2RvY3MudjEvZG9jOmQ0OTFjM2YzNDAxODQ3MDZiYmVhNzE2ZjgxOTU5YWZhL3NlYzpkNDkxYzNmMzQwMTg0NzA2YmJlYTcxNmY4MTk1OWFmYV8zMDcvZnJhZzo2MjUyNmMxODU1ZTk0NmEyOGQwZTcyZDJiNzQ1MWI5ZC90YWJsZToyZDViYjI5NDJiODg0MTRiYjg1ZmEyOTZmYzJjYjE5Zi90YWJsZXJhbmdlOjJkNWJiMjk0MmI4ODQxNGJiODVmYTI5NmZjMmNiMTlmXzI5LTEtMS0xLTA_d744cf85-d056-40e7-afc8-4523e76c1f91",
+            "context_id": "i5a2b4c9bdec2485583a827b102c8b825_I20201231",
+            "decimals": "-6"
+          }
+        ],
+        "document": "JPM_2020_000001961721000236.html",
+        "sha256": "6955a00bb8c178c5d856d6a036443c9b9c1fbb7c6907ac0bfc5490f0226d145b"
+      }
+    ],
+    "numeric_observed": [
+      {
+        "id": "E1",
+        "ticker": "JPM",
+        "metric": "total_liabilities",
+        "metric_label": "Total des passifs",
+        "period": "FY2020",
+        "period_start": null,
+        "period_end": "2020-12-31",
+        "value": "3106717000000",
+        "display": "3 106,72 Md$",
+        "display_exact": "3 106 717 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [
+          "Valeur retraitée dans le rapport FY2021 : 3,105,403,000,000 (publiée initialement : 3,106,717,000,000). La valeur du rapport d'origine est utilisée."
+        ],
+        "concept": "us-gaap:Liabilities",
+        "document": "JPM_2020_000001961721000236.html",
+        "doc_type": "10-K",
+        "accession_number": "0000019617-21-000236",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961721000236/jpm-20201231.htm",
+        "sha256": "6955a00bb8c178c5d856d6a036443c9b9c1fbb7c6907ac0bfc5490f0226d145b",
+        "fact_id": "id3VybDovL2RvY3MudjEvZG9jOmQ0OTFjM2YzNDAxODQ3MDZiYmVhNzE2ZjgxOTU5YWZhL3NlYzpkNDkxYzNmMzQwMTg0NzA2YmJlYTcxNmY4MTk1OWFmYV8zMDcvZnJhZzo2MjUyNmMxODU1ZTk0NmEyOGQwZTcyZDJiNzQ1MWI5ZC90YWJsZToyZDViYjI5NDJiODg0MTRiYjg1ZmEyOTZmYzJjYjE5Zi90YWJsZXJhbmdlOjJkNWJiMjk0MmI4ODQxNGJiODVmYTI5NmZjMmNiMTlmXzI5LTEtMS0xLTA_d744cf85-d056-40e7-afc8-4523e76c1f91",
+        "context_id": "i5a2b4c9bdec2485583a827b102c8b825_I20201231",
+        "decimals": "-6",
+        "form": "10-K"
+      }
+    ],
+    "numeric_hits": 1,
+    "numeric_provenance_hits": 1,
+    "numeric_total": 1,
+    "bank_period_match": true,
+    "success": true,
+    "topic_each_bank": null,
+    "research": [],
+    "ms": 266.07,
+    "mode": "deterministic_financial",
+    "protocol": "stage54-v4-final",
+    "case": 6,
+    "group": "financial",
+    "question": "Total liabilities JPM 2020",
+    "strategy": "assistant_documentary",
+    "sequence": 6,
+    "recorded_at_utc": "2026-12-16T20:59:26.334710+00:00",
+    "load_before": null
+  },
+  "digest": "b6d4c9400e3169b2dac7ef80bd17c56809aa7d2733e1dd93c4f6fd72278fb968"
+}

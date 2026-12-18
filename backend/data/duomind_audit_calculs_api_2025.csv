@@ -1,0 +1,115 @@
+﻿bank,year,period,metric,status,value,unit,method,source,note
+JPM,2025,ANNUAL,total_assets,API_PRESENTE_SOURCE_AUDITER,4424900000000,USD,reported_us_gaap,0001628280-26-008131,Verifier le concept XBRL dans sec_client.py
+JPM,2025,ANNUAL,total_liabilities,API_PRESENTE_SOURCE_AUDITER,4062462000000,USD,reported_us_gaap,0001628280-26-008131,Verifier le concept XBRL dans sec_client.py
+JPM,2025,ANNUAL,net_income,API_PRESENTE_SOURCE_AUDITER,57048000000,USD,reported_us_gaap,0001628280-26-008131,Verifier le concept XBRL dans sec_client.py
+JPM,2025,ANNUAL,roa,OK_CALCUL_ESTIMATION,1.354,%,Net income / mean(opening and closing assets) × 100,0001628280-26-008131 | 0001628280-26-008131 | 0001628280-26-008131,Ratio estime; peut differer du ratio officiel et du ROE common equity
+JPM,2025,ANNUAL,roe,OK_CALCUL_ESTIMATION,16.134,%,Net income / mean(opening and closing shareholders' equity) × 100,0001628280-26-008131 | 0001628280-26-008131 | 0001628280-26-008131,Ratio estime; peut differer du ratio officiel et du ROE common equity
+JPM,2025,ANNUAL,nii,COHERENT_CONCEPT_A_CONFIRMER,95443000000,USD,Reported US-GAAP net interest income (not estimated),0001628280-26-008131,Concept NII a rapprocher du rapport annuel
+JPM,2025,Q1,total_assets,API_PRESENTE_SOURCE_AUDITER,4357856000000,USD,reported_instant,0000019617-25-000421,Verification independante des valeurs SEC non realisee
+JPM,2025,Q1,total_liabilities,API_PRESENTE_SOURCE_AUDITER,4006436000000,USD,reported_instant,0000019617-25-000421,Verification independante des valeurs SEC non realisee
+JPM,2025,Q1,net_income,API_PRESENTE_SOURCE_AUDITER,14643000000,USD,reported_3_months,0000019617-25-000421,Verification independante des valeurs SEC non realisee
+JPM,2025,Q2,total_assets,API_PRESENTE_SOURCE_AUDITER,4552482000000,USD,reported_instant,0000019617-25-000615,Verification independante des valeurs SEC non realisee
+JPM,2025,Q2,total_liabilities,API_PRESENTE_SOURCE_AUDITER,4195558000000,USD,reported_instant,0000019617-25-000615,Verification independante des valeurs SEC non realisee
+JPM,2025,Q2,net_income,API_PRESENTE_SOURCE_AUDITER,14987000000,USD,reported_3_months,0000019617-25-000615,Verification independante des valeurs SEC non realisee
+JPM,2025,Q3,total_assets,API_PRESENTE_SOURCE_AUDITER,4560205000000,USD,reported_instant,0001628280-25-048859,Verification independante des valeurs SEC non realisee
+JPM,2025,Q3,total_liabilities,API_PRESENTE_SOURCE_AUDITER,4199993000000,USD,reported_instant,0001628280-25-048859,Verification independante des valeurs SEC non realisee
+JPM,2025,Q3,net_income,API_PRESENTE_SOURCE_AUDITER,14393000000,USD,reported_3_months,0001628280-25-048859,Verification independante des valeurs SEC non realisee
+JPM,2025,Q4,total_assets,API_PRESENTE_SOURCE_AUDITER,4424900000000,USD,reported_instant,0001628280-26-008131,Verification independante des valeurs SEC non realisee
+JPM,2025,Q4,total_liabilities,API_PRESENTE_SOURCE_AUDITER,4062462000000,USD,reported_instant,0001628280-26-008131,Verification independante des valeurs SEC non realisee
+JPM,2025,Q4,net_income,OK_CALCUL_DERIVE_A_RECONCILIER,13025000000,USD,derived_annual_minus_9m,0001628280-26-008131 | 0001628280-25-048859,Verification independante des valeurs SEC non realisee
+JPM,2025,Q1_Q4_VS_FY,net_income_reconciliation,OK_CALCUL_RECONCILIE,0,USD,sum(Q1..Q4) - FY,,"Ecart <= 1 million USD (seuil de controle, pas validation SEC)"
+BAC,2025,ANNUAL,total_assets,API_PRESENTE_SOURCE_AUDITER,3411738000000,USD,reported_us_gaap,0000070858-26-000157,Verifier le concept XBRL dans sec_client.py
+BAC,2025,ANNUAL,total_liabilities,API_PRESENTE_SOURCE_AUDITER,3108495000000,USD,reported_us_gaap,0000070858-26-000157,Verifier le concept XBRL dans sec_client.py
+BAC,2025,ANNUAL,net_income,API_PRESENTE_SOURCE_AUDITER,30509000000,USD,reported_us_gaap,0000070858-26-000157,Verifier le concept XBRL dans sec_client.py
+BAC,2025,ANNUAL,roa,OK_CALCUL_ESTIMATION,0.914,%,Net income / mean(opening and closing assets) × 100,0000070858-26-000157 | 0000070858-26-000157 | 0000070858-26-000157,Ratio estime; peut differer du ratio officiel et du ROE common equity
+BAC,2025,ANNUAL,roe,OK_CALCUL_ESTIMATION,10.217,%,Net income / mean(opening and closing shareholders' equity) × 100,0000070858-26-000157 | 0000070858-26-000157 | 0000070858-26-000157,Ratio estime; peut differer du ratio officiel et du ROE common equity
+BAC,2025,ANNUAL,nii,COHERENT_CONCEPT_A_CONFIRMER,60096000000,USD,Reported US-GAAP net interest income (not estimated),0000070858-26-000157,Concept NII a rapprocher du rapport annuel
+BAC,2025,Q1,total_assets,API_PRESENTE_SOURCE_AUDITER,3349424000000,USD,reported_instant,0000070858-25-000200,Verification independante des valeurs SEC non realisee
+BAC,2025,Q1,total_liabilities,API_PRESENTE_SOURCE_AUDITER,3053843000000,USD,reported_instant,0000070858-25-000200,Verification independante des valeurs SEC non realisee
+BAC,2025,Q1,net_income,API_PRESENTE_SOURCE_AUDITER,7396000000,USD,reported_3_months,0000070858-25-000200,Verification independante des valeurs SEC non realisee
+BAC,2025,Q2,total_assets,API_PRESENTE_SOURCE_AUDITER,3441142000000,USD,reported_instant,0000070858-25-000268,Verification independante des valeurs SEC non realisee
+BAC,2025,Q2,total_liabilities,API_PRESENTE_SOURCE_AUDITER,3141543000000,USD,reported_instant,0000070858-25-000268,Verification independante des valeurs SEC non realisee
+BAC,2025,Q2,net_income,API_PRESENTE_SOURCE_AUDITER,7116000000,USD,reported_3_months,0000070858-25-000268,Verification independante des valeurs SEC non realisee
+BAC,2025,Q3,total_assets,API_PRESENTE_SOURCE_AUDITER,3403716000000,USD,reported_instant,0000070858-25-000405,Verification independante des valeurs SEC non realisee
+BAC,2025,Q3,total_liabilities,API_PRESENTE_SOURCE_AUDITER,3099564000000,USD,reported_instant,0000070858-25-000405,Verification independante des valeurs SEC non realisee
+BAC,2025,Q3,net_income,API_PRESENTE_SOURCE_AUDITER,8469000000,USD,reported_3_months,0000070858-25-000405,Verification independante des valeurs SEC non realisee
+BAC,2025,Q4,total_assets,API_PRESENTE_SOURCE_AUDITER,3411738000000,USD,reported_instant,0000070858-26-000157,Verification independante des valeurs SEC non realisee
+BAC,2025,Q4,total_liabilities,API_PRESENTE_SOURCE_AUDITER,3108495000000,USD,reported_instant,0000070858-26-000157,Verification independante des valeurs SEC non realisee
+BAC,2025,Q4,net_income,OK_CALCUL_DERIVE_A_RECONCILIER,7528000000,USD,derived_annual_minus_9m,0000070858-26-000157 | 0000070858-25-000405,Verification independante des valeurs SEC non realisee
+BAC,2025,Q1_Q4_VS_FY,net_income_reconciliation,OK_CALCUL_RECONCILIE,0,USD,sum(Q1..Q4) - FY,,"Ecart <= 1 million USD (seuil de controle, pas validation SEC)"
+WFC,2025,ANNUAL,total_assets,API_PRESENTE_SOURCE_AUDITER,2148631000000,USD,reported_us_gaap,0000072971-26-000133,Verifier le concept XBRL dans sec_client.py
+WFC,2025,ANNUAL,total_liabilities,API_PRESENTE_SOURCE_AUDITER,1965593000000,USD,reported_us_gaap,0000072971-26-000133,Verifier le concept XBRL dans sec_client.py
+WFC,2025,ANNUAL,net_income,API_PRESENTE_SOURCE_AUDITER,21338000000,USD,reported_us_gaap,0000072971-26-000133,Verifier le concept XBRL dans sec_client.py
+WFC,2025,ANNUAL,roa,OK_CALCUL_ESTIMATION,1.046,%,Net income / mean(opening and closing assets) × 100,0000072971-26-000133 | 0000072971-26-000133 | 0000072971-26-000133,Ratio estime; peut differer du ratio officiel et du ROE common equity
+WFC,2025,ANNUAL,roe,OK_CALCUL_ESTIMATION,11.847,%,Net income / mean(opening and closing shareholders' equity) × 100,0000072971-26-000133 | 0000072971-26-000133 | 0000072971-26-000133,Ratio estime; peut differer du ratio officiel et du ROE common equity
+WFC,2025,ANNUAL,nii,COHERENT_CONCEPT_A_CONFIRMER,47484000000,USD,Reported US-GAAP net interest income (not estimated),0000072971-26-000133,Concept NII a rapprocher du rapport annuel
+WFC,2025,Q1,total_assets,API_PRESENTE_SOURCE_AUDITER,1950311000000,USD,reported_instant,0000072971-25-000129,Verification independante des valeurs SEC non realisee
+WFC,2025,Q1,total_liabilities,API_PRESENTE_SOURCE_AUDITER,1767405000000,USD,reported_instant,0000072971-25-000129,Verification independante des valeurs SEC non realisee
+WFC,2025,Q1,net_income,API_PRESENTE_SOURCE_AUDITER,4894000000,USD,reported_3_months,0000072971-25-000129,Verification independante des valeurs SEC non realisee
+WFC,2025,Q2,total_assets,API_PRESENTE_SOURCE_AUDITER,1981269000000,USD,reported_instant,0000072971-25-000201,Verification independante des valeurs SEC non realisee
+WFC,2025,Q2,total_liabilities,API_PRESENTE_SOURCE_AUDITER,1798315000000,USD,reported_instant,0000072971-25-000201,Verification independante des valeurs SEC non realisee
+WFC,2025,Q2,net_income,API_PRESENTE_SOURCE_AUDITER,5494000000,USD,reported_3_months,0000072971-25-000201,Verification independante des valeurs SEC non realisee
+WFC,2025,Q3,total_assets,API_PRESENTE_SOURCE_AUDITER,2062926000000,USD,reported_instant,0000072971-25-000253,Verification independante des valeurs SEC non realisee
+WFC,2025,Q3,total_liabilities,API_PRESENTE_SOURCE_AUDITER,1879914000000,USD,reported_instant,0000072971-25-000253,Verification independante des valeurs SEC non realisee
+WFC,2025,Q3,net_income,API_PRESENTE_SOURCE_AUDITER,5589000000,USD,reported_3_months,0000072971-25-000253,Verification independante des valeurs SEC non realisee
+WFC,2025,Q4,total_assets,API_PRESENTE_SOURCE_AUDITER,2148631000000,USD,reported_instant,0000072971-26-000133,Verification independante des valeurs SEC non realisee
+WFC,2025,Q4,total_liabilities,API_PRESENTE_SOURCE_AUDITER,1965593000000,USD,reported_instant,0000072971-26-000133,Verification independante des valeurs SEC non realisee
+WFC,2025,Q4,net_income,OK_CALCUL_DERIVE_A_RECONCILIER,5361000000,USD,derived_annual_minus_9m,0000072971-26-000133 | 0000072971-25-000253,Verification independante des valeurs SEC non realisee
+WFC,2025,Q1_Q4_VS_FY,net_income_reconciliation,OK_CALCUL_RECONCILIE,0,USD,sum(Q1..Q4) - FY,,"Ecart <= 1 million USD (seuil de controle, pas validation SEC)"
+C,2025,ANNUAL,total_assets,API_PRESENTE_SOURCE_AUDITER,2657202000000,USD,reported_us_gaap,0000831001-26-000011,Verifier le concept XBRL dans sec_client.py
+C,2025,ANNUAL,total_liabilities,API_PRESENTE_SOURCE_AUDITER,2443380000000,USD,reported_us_gaap,0000831001-26-000011,Verifier le concept XBRL dans sec_client.py
+C,2025,ANNUAL,net_income,API_PRESENTE_SOURCE_AUDITER,14306000000,USD,reported_us_gaap,0000831001-26-000011,Verifier le concept XBRL dans sec_client.py
+C,2025,ANNUAL,roa,OK_CALCUL_ESTIMATION,0.571,%,Net income / mean(opening and closing assets) × 100,0000831001-26-000011 | 0000831001-26-000011 | 0000831001-26-000011,Ratio estime; peut differer du ratio officiel et du ROE common equity
+C,2025,ANNUAL,roe,OK_CALCUL_ESTIMATION,6.798,%,Net income / mean(opening and closing shareholders' equity) × 100,0000831001-26-000011 | 0000831001-26-000011 | 0000831001-26-000011,Ratio estime; peut differer du ratio officiel et du ROE common equity
+C,2025,ANNUAL,nii,COHERENT_CONCEPT_A_CONFIRMER,59792000000,USD,Reported US-GAAP net interest income (not estimated),0000831001-26-000011,Concept NII a rapprocher du rapport annuel
+C,2025,Q1,total_assets,API_PRESENTE_SOURCE_AUDITER,2571514000000,USD,reported_instant,0000831001-25-000086,Verification independante des valeurs SEC non realisee
+C,2025,Q1,total_liabilities,API_PRESENTE_SOURCE_AUDITER,2358256000000,USD,reported_instant,0000831001-25-000086,Verification independante des valeurs SEC non realisee
+C,2025,Q1,net_income,API_PRESENTE_SOURCE_AUDITER,4064000000,USD,reported_3_months,0000831001-25-000086,Verification independante des valeurs SEC non realisee
+C,2025,Q2,total_assets,API_PRESENTE_SOURCE_AUDITER,2622772000000,USD,reported_instant,0000831001-25-000131,Verification independante des valeurs SEC non realisee
+C,2025,Q2,total_liabilities,API_PRESENTE_SOURCE_AUDITER,2408642000000,USD,reported_instant,0000831001-25-000131,Verification independante des valeurs SEC non realisee
+C,2025,Q2,net_income,API_PRESENTE_SOURCE_AUDITER,4019000000,USD,reported_3_months,0000831001-25-000131,Verification independante des valeurs SEC non realisee
+C,2025,Q3,total_assets,API_PRESENTE_SOURCE_AUDITER,2642475000000,USD,reported_instant,0000831001-25-000154,Verification independante des valeurs SEC non realisee
+C,2025,Q3,total_liabilities,API_PRESENTE_SOURCE_AUDITER,2428598000000,USD,reported_instant,0000831001-25-000154,Verification independante des valeurs SEC non realisee
+C,2025,Q3,net_income,API_PRESENTE_SOURCE_AUDITER,3752000000,USD,reported_3_months,0000831001-25-000154,Verification independante des valeurs SEC non realisee
+C,2025,Q4,total_assets,API_PRESENTE_SOURCE_AUDITER,2657202000000,USD,reported_instant,0000831001-26-000011,Verification independante des valeurs SEC non realisee
+C,2025,Q4,total_liabilities,API_PRESENTE_SOURCE_AUDITER,2443380000000,USD,reported_instant,0000831001-26-000011,Verification independante des valeurs SEC non realisee
+C,2025,Q4,net_income,OK_CALCUL_DERIVE_A_RECONCILIER,2471000000,USD,derived_annual_minus_9m,0000831001-26-000011 | 0000831001-25-000154,Verification independante des valeurs SEC non realisee
+C,2025,Q1_Q4_VS_FY,net_income_reconciliation,OK_CALCUL_RECONCILIE,0,USD,sum(Q1..Q4) - FY,,"Ecart <= 1 million USD (seuil de controle, pas validation SEC)"
+GS,2025,ANNUAL,total_assets,API_PRESENTE_SOURCE_AUDITER,1809320000000,USD,reported_us_gaap,0000886982-26-000091,Verifier le concept XBRL dans sec_client.py
+GS,2025,ANNUAL,total_liabilities,API_PRESENTE_SOURCE_AUDITER,1684348000000,USD,reported_us_gaap,0000886982-26-000091,Verifier le concept XBRL dans sec_client.py
+GS,2025,ANNUAL,net_income,API_PRESENTE_SOURCE_AUDITER,17176000000,USD,reported_us_gaap,0000886982-26-000091,Verifier le concept XBRL dans sec_client.py
+GS,2025,ANNUAL,roa,OK_CALCUL_ESTIMATION,0.986,%,Net income / mean(opening and closing assets) × 100,0000886982-26-000091 | 0000886982-26-000091 | 0000886982-26-000091,Ratio estime; peut differer du ratio officiel et du ROE common equity
+GS,2025,ANNUAL,roe,OK_CALCUL_ESTIMATION,13.909,%,Net income / mean(opening and closing shareholders' equity) × 100,0000886982-26-000091 | 0000886982-26-000091 | 0000886982-26-000091,Ratio estime; peut differer du ratio officiel et du ROE common equity
+GS,2025,ANNUAL,nii,COHERENT_CONCEPT_A_CONFIRMER,13559000000,USD,Reported US-GAAP net interest income (not estimated),0000886982-26-000091,Concept NII a rapprocher du rapport annuel
+GS,2025,Q1,total_assets,API_PRESENTE_SOURCE_AUDITER,1766181000000,USD,reported_instant,0000886982-25-000009,Verification independante des valeurs SEC non realisee
+GS,2025,Q1,total_liabilities,API_PRESENTE_SOURCE_AUDITER,1641881000000,USD,reported_instant,0000886982-25-000009,Verification independante des valeurs SEC non realisee
+GS,2025,Q1,net_income,API_PRESENTE_SOURCE_AUDITER,4738000000,USD,reported_3_months,0000886982-25-000009,Verification independante des valeurs SEC non realisee
+GS,2025,Q2,total_assets,API_PRESENTE_SOURCE_AUDITER,1785009000000,USD,reported_instant,0000886982-25-000022,Verification independante des valeurs SEC non realisee
+GS,2025,Q2,total_liabilities,API_PRESENTE_SOURCE_AUDITER,1660913000000,USD,reported_instant,0000886982-25-000022,Verification independante des valeurs SEC non realisee
+GS,2025,Q2,net_income,API_PRESENTE_SOURCE_AUDITER,3723000000,USD,reported_3_months,0000886982-25-000022,Verification independante des valeurs SEC non realisee
+GS,2025,Q3,total_assets,API_PRESENTE_SOURCE_AUDITER,1807982000000,USD,reported_instant,0000886982-25-001411,Verification independante des valeurs SEC non realisee
+GS,2025,Q3,total_liabilities,API_PRESENTE_SOURCE_AUDITER,1683580000000,USD,reported_instant,0000886982-25-001411,Verification independante des valeurs SEC non realisee
+GS,2025,Q3,net_income,API_PRESENTE_SOURCE_AUDITER,4098000000,USD,reported_3_months,0000886982-25-001411,Verification independante des valeurs SEC non realisee
+GS,2025,Q4,total_assets,API_PRESENTE_SOURCE_AUDITER,1809320000000,USD,reported_instant,0000886982-26-000091,Verification independante des valeurs SEC non realisee
+GS,2025,Q4,total_liabilities,API_PRESENTE_SOURCE_AUDITER,1684348000000,USD,reported_instant,0000886982-26-000091,Verification independante des valeurs SEC non realisee
+GS,2025,Q4,net_income,OK_CALCUL_DERIVE_A_RECONCILIER,4617000000,USD,derived_annual_minus_9m,0000886982-26-000091 | 0000886982-25-001411,Verification independante des valeurs SEC non realisee
+GS,2025,Q1_Q4_VS_FY,net_income_reconciliation,OK_CALCUL_RECONCILIE,0,USD,sum(Q1..Q4) - FY,,"Ecart <= 1 million USD (seuil de controle, pas validation SEC)"
+MS,2025,ANNUAL,total_assets,API_PRESENTE_SOURCE_AUDITER,1420270000000,USD,reported_us_gaap,0000895421-26-000086,Verifier le concept XBRL dans sec_client.py
+MS,2025,ANNUAL,total_liabilities,API_PRESENTE_SOURCE_AUDITER,1307618000000,USD,reported_us_gaap,0000895421-26-000086,Verifier le concept XBRL dans sec_client.py
+MS,2025,ANNUAL,net_income,API_PRESENTE_SOURCE_AUDITER,16861000000,USD,reported_us_gaap,0000895421-26-000086,Verifier le concept XBRL dans sec_client.py
+MS,2025,ANNUAL,roa,OK_CALCUL_ESTIMATION,1.28,%,Net income / mean(opening and closing assets) × 100,0000895421-26-000086 | 0000895421-26-000086 | 0000895421-26-000086,Ratio estime; peut differer du ratio officiel et du ROE common equity
+MS,2025,ANNUAL,roe,OK_CALCUL_ESTIMATION,15.602,%,Net income / mean(opening and closing shareholders' equity) × 100,0000895421-26-000086 | 0000895421-26-000086 | 0000895421-26-000086,Ratio estime; peut differer du ratio officiel et du ROE common equity
+MS,2025,ANNUAL,nii,COHERENT_CONCEPT_A_CONFIRMER,10046000000,USD,Reported US-GAAP net interest income (not estimated),0000895421-26-000086,Concept NII a rapprocher du rapport annuel
+MS,2025,Q1,total_assets,API_PRESENTE_SOURCE_AUDITER,1300296000000,USD,reported_instant,0000895421-25-000343,Verification independante des valeurs SEC non realisee
+MS,2025,Q1,total_liabilities,API_PRESENTE_SOURCE_AUDITER,1192449000000,USD,reported_instant,0000895421-25-000343,Verification independante des valeurs SEC non realisee
+MS,2025,Q1,net_income,API_PRESENTE_SOURCE_AUDITER,4315000000,USD,reported_3_months,0000895421-25-000343,Verification independante des valeurs SEC non realisee
+MS,2025,Q2,total_assets,API_PRESENTE_SOURCE_AUDITER,1353870000000,USD,reported_instant,0000895421-25-000440,Verification independante des valeurs SEC non realisee
+MS,2025,Q2,total_liabilities,API_PRESENTE_SOURCE_AUDITER,1244600000000,USD,reported_instant,0000895421-25-000440,Verification independante des valeurs SEC non realisee
+MS,2025,Q2,net_income,API_PRESENTE_SOURCE_AUDITER,3539000000,USD,reported_3_months,0000895421-25-000440,Verification independante des valeurs SEC non realisee
+MS,2025,Q3,total_assets,API_PRESENTE_SOURCE_AUDITER,1364806000000,USD,reported_instant,0000895421-25-000539,Verification independante des valeurs SEC non realisee
+MS,2025,Q3,total_liabilities,API_PRESENTE_SOURCE_AUDITER,1253755000000,USD,reported_instant,0000895421-25-000539,Verification independante des valeurs SEC non realisee
+MS,2025,Q3,net_income,API_PRESENTE_SOURCE_AUDITER,4610000000,USD,reported_3_months,0000895421-25-000539,Verification independante des valeurs SEC non realisee
+MS,2025,Q4,total_assets,API_PRESENTE_SOURCE_AUDITER,1420270000000,USD,reported_instant,0000895421-26-000086,Verification independante des valeurs SEC non realisee
+MS,2025,Q4,total_liabilities,API_PRESENTE_SOURCE_AUDITER,1307618000000,USD,reported_instant,0000895421-26-000086,Verification independante des valeurs SEC non realisee
+MS,2025,Q4,net_income,OK_CALCUL_DERIVE_A_RECONCILIER,4397000000,USD,derived_annual_minus_9m,0000895421-26-000086 | 0000895421-25-000539,Verification independante des valeurs SEC non realisee
+MS,2025,Q1_Q4_VS_FY,net_income_reconciliation,OK_CALCUL_RECONCILIE,0,USD,sum(Q1..Q4) - FY,,"Ecart <= 1 million USD (seuil de controle, pas validation SEC)"

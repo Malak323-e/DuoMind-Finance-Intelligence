@@ -1,0 +1,11 @@
+case,strategy,question,protocol,status,success_v3,model_calls,ms_v3,citations,displayed_valid_v3,displayed_valid_v4,documentary_pass_v4,success_v4
+N1,tools_reflection,How does Bank of America describe liquidity risk management in its FY2023 report?,stage54-v3-pilot,generated_grounded_checks_passed,True,1,357.76,2,2,2,True,True
+N1,tools_once,How does Bank of America describe liquidity risk management in its FY2023 report?,stage54-v3-pilot,generated_grounded_checks_passed,True,1,643.33,2,2,2,True,True
+N2,tools_once,Quels éléments du risque opérationnel Citi décrit-elle dans son rapport annuel 2024 ?,stage54-v3-pilot,generated_grounded_checks_passed,True,1,516.67,2,2,2,True,True
+N2,tools_reflection,Quels éléments du risque opérationnel Citi décrit-elle dans son rapport annuel 2024 ?,stage54-v3-pilot,generated_grounded_checks_passed,True,1,519.14,2,2,2,True,True
+N3,tools_reflection,Which market risk exposures does Morgan Stanley discuss for fiscal 2023?,stage54-v3-pilot,generated_grounded_checks_passed,True,1,568.22,2,2,2,True,True
+N3,tools_once,Which market risk exposures does Morgan Stanley discuss for fiscal 2023?,stage54-v3-pilot,generated_grounded_checks_passed,True,1,575.54,2,2,2,True,True
+N4,tools_once,Comment Wells Fargo décrit-elle le risque de crédit dans son rapport pour l’exercice 2021 ?,stage54-v3-pilot,generated_grounded_checks_passed,True,1,535.38,2,2,2,True,True
+N4,tools_reflection,Comment Wells Fargo décrit-elle le risque de crédit dans son rapport pour l’exercice 2021 ?,stage54-v3-pilot,generated_grounded_checks_passed,True,1,575.67,2,2,2,True,True
+N5,tools_reflection,Why did net income change according to JPMorgan's 2024 annual report?,stage54-v3-pilot,extractive_fallback,False,0,35.85,3,0,3,True,False
+N5,tools_once,Why did net income change according to JPMorgan's 2024 annual report?,stage54-v3-pilot,extractive_fallback,False,0,35.49,3,0,3,True,False

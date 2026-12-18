@@ -1,0 +1,263 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "plan": {
+      "task": "SEC_DOCUMENT_RESEARCH",
+      "bank": "GS",
+      "year": 2024,
+      "requires_sources": true,
+      "allow_estimates": false,
+      "rank_complete_passages": true
+    },
+    "sources": [
+      {
+        "source_id": "S1",
+        "bank": "GS",
+        "year": 2024,
+        "document": "GS_2024_000088698225000005.html",
+        "accession_number": "0000886982-25-000005",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698225000005/gs-20241231.htm",
+        "sha256": "ed155d265944b2db0361f84fc4d0a62510e1398a195225e9174691a8b45102aa",
+        "doc_type": "10-K",
+        "chunk_id": 19631,
+        "excerpt": "IHC) and Group Inc.’s major broker-dealer and bank subsidiaries, asset types and clearing agents with the goal of providing us with sufficient operating liquidity to ensure timely settlement in all major markets, even in a difficult funding environment. In addition to the GCLA, we maintain cash balances and securities in several of our other entities, primarily for use in specific currencies, entities or jurisdictions where we do not have immediate access to parent company liquidity. Asset-Liability Management. Our liquidity risk management policies are designed to ensure we have a sufficient amount of financing, even when funding markets experience persistent stress. We manage the maturities and diversity of our funding across markets, products and counterparties, and seek to maintain a diversified funding profile with an appropriate tenor, taking into consideration the characteristics and liquidity profile of our assets. Our approach to asset-liability management includes: • Conservatively managing the overall characteristics of our funding book, with a focus on maintaining long-term, diversified sources of funding in excess of our current requirements. See “Balance Sheet and Funding Sources — Funding Sources” for further information; • Actively managing and monitoring our asset base, with particular focus on the liquidity, holding period and ability to fund assets on a secured basis. We assess our funding requirements and our ability to liquidate assets in a stressed environment while appropriately managing risk. This enables us to determine the most appropriate funding products and tenors. See “Balance Sheet and Funding Sources — Balance Sheet Management” for",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S2",
+        "bank": "GS",
+        "year": 2024,
+        "document": "GS_2024_000088698225000005.html",
+        "accession_number": "0000886982-25-000005",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698225000005/gs-20241231.htm",
+        "sha256": "ed155d265944b2db0361f84fc4d0a62510e1398a195225e9174691a8b45102aa",
+        "doc_type": "10-K",
+        "chunk_id": 19639,
+        "excerpt": "use liquidity risk limits at various levels and across liquidity risk types to manage the size of our liquidity exposures. Limits are measured relative to acceptable levels of risk given our liquidity risk tolerance. See “Overview and Structure of Risk Management” for information about the limit approval process. Limits are monitored by Corporate Treasury and Liquidity Risk. Liquidity Risk is responsible for identifying and escalating to senior management and/or the appropriate risk committee, on a timely basis, instances where limits have been exceeded. GCLA and Unencumbered Metrics GCLA. Based on the results of our internal liquidity risk models, described above, as well as our consideration of other factors, including, but not limited to, a qualitative assessment of our condition, as well as the financial markets, we believe our liquidity position as of both December 2024 and December 2023 was appropriate. We strictly limit our GCLA to a narrowly defined list of securities and cash because they are highly liquid, even in a difficult funding environment. We do not include other potential sources of excess liquidity in our GCLA, such as less liquid unencumbered securities or committed credit facilities. 102 Goldman Sachs 2024 Form 10-K THE GOLDMAN SACHS GROUP, INC. AND SUBSIDIARIES Management’s Discussion and Analysis The table below presents information about our GCLA. Average for the Three Months Year Ended Ended December December $ in millions 2024 2023 2024 2023 Denomination U.S. dollar $ 311,839 $ 282,414 $ 300,535 $ 282,307 Non-U.S. dollar 110,252 131,176 128,645 124,691 Total $ 422,091 $ 413,590 $ 429,180 $ 406,998 Asset Class Overnight cash deposits $ 143,563 $",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S3",
+        "bank": "GS",
+        "year": 2024,
+        "document": "GS_2024_000088698225000005.html",
+        "accession_number": "0000886982-25-000005",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698225000005/gs-20241231.htm",
+        "sha256": "ed155d265944b2db0361f84fc4d0a62510e1398a195225e9174691a8b45102aa",
+        "doc_type": "10-K",
+        "chunk_id": 19353,
+        "excerpt": "k. The updated securitization framework has been implemented in the E.U. and U.K. The Basel Committee has also published a final standard on the prudential treatment of cryptoasset exposures. The Basel Committee contemplates that national regulators will have incorporated the standard into local capital requirements by January 1, 2026. U.S. federal bank regulatory agencies and E.U. and U.K. authorities have not yet proposed rules implementing the standards. Leverage Ratios. Under the Capital Framework, we and GS Bank USA are subject to Tier 1 leverage ratios and supplementary leverage ratios (SLRs) established by the FRB. As a G-SIB, the SLR requirements applicable to us include both a minimum requirement and a buffer requirement, which operates in the same manner as the risk-based buffer requirements described above. GSBE and certain of our U.K. entities are also subject to requirements relating to leverage ratios, which are generally based on the Basel Committee leverage ratio standards. See “Management’s Discussion and Analysis of Financial Condition and Results of Operations — Capital Management and Regulatory Capital” in Part II, Item 7 of this Form 10-K and Note 20 to the consolidated financial statements in Part II, Item 8 of this Form 10-K for information about our and GS Bank USA’s Tier 1 leverage ratios and SLRs, and GSI’s leverage ratio. Liquidity Ratios. The Basel Committee’s framework for liquidity risk measurement, standards and monitoring requires banking organizations to measure their liquidity against two specific liquidity tests: the Liquidity Coverage Ratio (LCR) and the Net Stable Funding Ratio (NSFR). The LCR rule issued by the U.S. federal bank",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S4",
+        "bank": "GS",
+        "year": 2024,
+        "document": "GS_2024_000088698225000005.html",
+        "accession_number": "0000886982-25-000005",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698225000005/gs-20241231.htm",
+        "sha256": "ed155d265944b2db0361f84fc4d0a62510e1398a195225e9174691a8b45102aa",
+        "doc_type": "10-K",
+        "chunk_id": 19629,
+        "excerpt": "d to enable our core businesses to continue to serve clients and generate revenues, even under adverse circumstances. Corporate Treasury is responsible for our liquidity, including developing and executing our liquidity and funding strategy. Liquidity Risk, which is part of our second line of defense and reports to our chief risk officer, has primary responsibility for assessing, monitoring and managing our liquidity risk by providing independent firmwide oversight and challenge across our global businesses. Liquidity Risk is also responsible for the establishment of stress testing and limits frameworks. Goldman Sachs 2024 Form 10-K 99 THE GOLDMAN SACHS GROUP, INC. AND SUBSIDIARIES Management’s Discussion and Analysis Liquidity Risk Management Principles We manage liquidity risk according to three principles: (i) hold sufficient excess liquidity in the form of GCLA to cover outflows during a stressed period, (ii) maintain appropriate Asset-Liability Management and (iii) maintain a viable Contingency Funding Plan. GCLA. GCLA is liquidity that we maintain to meet a broad range of potential cash outflows and collateral needs in a stressed environment. A primary liquidity principle is to pre-fund our estimated potential cash and collateral needs during a liquidity crisis and hold this liquidity in the form of unencumbered, highly liquid securities and cash. We believe that the securities held in our GCLA would be readily convertible to cash in a matter of days, through liquidation, by entering into repurchase agreements or from maturities of resale agreements, and that this cash would allow us to meet immediate obligations without needing to sell other assets or depend on",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S5",
+        "bank": "GS",
+        "year": 2024,
+        "document": "GS_2024_000088698225000005.html",
+        "accession_number": "0000886982-25-000005",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698225000005/gs-20241231.htm",
+        "sha256": "ed155d265944b2db0361f84fc4d0a62510e1398a195225e9174691a8b45102aa",
+        "doc_type": "10-K",
+        "chunk_id": 19638,
+        "excerpt": "ay liquidity model considers a variety of factors, including historical settlement activity. Long-Term Stress Testing. We utilize longer-term stress tests to take a forward view on our liquidity position through prolonged stress periods in which we experience a severe liquidity stress and recover in an environment that continues to be challenging. We are focused on ensuring conservative asset-liability management to prepare for a prolonged period of potential stress, seeking to maintain a diversified funding profile with an appropriate tenor, taking into consideration the characteristics and liquidity profile of our assets. Resolution Liquidity Models. In connection with our resolution planning efforts, we have established our Resolution Liquidity Adequacy and Positioning framework, which estimates liquidity needs of our major subsidiaries in a stressed environment. The liquidity needs are measured using our Modeled Liquidity Outflow assumptions and include certain additional inter-affiliate exposures. We have also established our Resolution Liquidity Execution Need framework, which measures the liquidity needs of our major subsidiaries to stabilize and wind down following a Group Inc. bankruptcy filing in accordance with our preferred resolution strategy. In addition, we have established a triggers and alerts framework, which is designed to provide the Board with information needed to make an informed decision on whether and when to commence bankruptcy proceedings for Group Inc. Limits We use liquidity risk limits at various levels and across liquidity risk types to manage the size of our liquidity exposures. Limits are measured relative to acceptable levels of risk",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S6",
+        "bank": "GS",
+        "year": 2024,
+        "document": "GS_2024_000088698225000005.html",
+        "accession_number": "0000886982-25-000005",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698225000005/gs-20241231.htm",
+        "sha256": "ed155d265944b2db0361f84fc4d0a62510e1398a195225e9174691a8b45102aa",
+        "doc_type": "10-K",
+        "chunk_id": 19635,
+        "excerpt": "potential risk factors, key reports and metrics that are reviewed on an ongoing basis to assist in assessing the severity of, and managing through, a liquidity crisis and/or market dislocation. The contingency funding plan also describes in detail our potential responses if our assessments indicate that we have entered a liquidity crisis, which include pre-funding for what we estimate will be our potential cash and collateral needs, as well as utilizing secondary sources of liquidity. Mitigants and action items to address specific risks which may arise are also described and assigned to individuals responsible for execution. The contingency funding plan identifies key groups of individuals and their responsibilities, which include fostering effective coordination, control and distribution of information, implementing liquidity maintenance activities and managing internal and external communication, all of which are critical in the management of a crisis or period of market stress. Stress Tests In order to determine the appropriate size of our GCLA, we model liquidity outflows over a range of scenarios and time horizons. One of our primary internal liquidity risk models, referred to as the Modeled Liquidity Outflow, quantifies our liquidity risks over a 30-day stress scenario. We also consider other factors, including, but not limited to, an assessment of our potential intraday liquidity needs through an additional internal liquidity risk model, referred to as the Intraday Liquidity Model, the results of our long-term stress testing models, our resolution liquidity models and other applicable regulatory requirements and a qualitative assessment of our condition, as well",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      }
+    ],
+    "agent_trace": [
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      },
+      {
+        "agent": "CitationSelector",
+        "status": "candidates_ready",
+        "candidate_count": 8
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 1
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "passed",
+        "attempt": 1,
+        "reason": "EVIDENCE_CHECKS_PASSED",
+        "rejected_claims": []
+      },
+      {
+        "agent": "CitationDisplayGuard",
+        "status": "passed",
+        "attempt": 1,
+        "discarded": 0,
+        "rejected_claims": []
+      }
+    ],
+    "execution_mode": "agentic",
+    "warning": "Extraits sélectionnés par le modèle et vérifiés textuellement ; leur pertinence et leur interprétation ne sont pas certifiées.",
+    "llm_error": null,
+    "citation_method": "indexed_sentence_ids",
+    "status": "generated_grounded_checks_passed",
+    "answer": "Extrait SEC : « Limits are measured relative to acceptable levels of risk given our liquidity risk tolerance. » [SEC:S2]\nExtrait SEC : « Liquidity Risk, which is part of our second line of defense and reports to our chief risk officer, has primary responsibility for assessing, monitoring and managing our liquidity risk by providing independent firmwide oversight and challenge across our global businesses. » [SEC:S4]",
+    "verification": {
+      "passed": true,
+      "valid_claims": 2,
+      "rejected_claims": [],
+      "partial": false,
+      "reason": "EVIDENCE_CHECKS_PASSED",
+      "warning": "Citations et chiffres contrôlés textuellement ; pas de validation sémantique ou financière indépendante."
+    },
+    "claims": [
+      {
+        "text": "Limits are measured relative to acceptable levels of risk given our liquidity risk tolerance.",
+        "evidence_quote": "Limits are measured relative to acceptable levels of risk given our liquidity risk tolerance.",
+        "source_id": "S2",
+        "quote_start": 123,
+        "quote_end": 216,
+        "sentence_id": "S2-P1",
+        "document_fiscal_year": 2024
+      },
+      {
+        "text": "Liquidity Risk, which is part of our second line of defense and reports to our chief risk officer, has primary responsibility for assessing, monitoring and managing our liquidity risk by providing independent firmwide oversight and challenge across our global businesses.",
+        "evidence_quote": "Liquidity Risk, which is part of our second line of defense and reports to our chief risk officer, has primary responsibility for assessing, monitoring and managing our liquidity risk by providing independent firmwide oversight and challenge across our global businesses.",
+        "source_id": "S4",
+        "quote_start": 242,
+        "quote_end": 513,
+        "sentence_id": "S4-P1",
+        "document_fiscal_year": 2024
+      }
+    ],
+    "protocol": "stage54-v4-final",
+    "case": 27,
+    "strategy": "tools_once",
+    "question": "What does GS report about liquidity risk in 2024?",
+    "recorded_at_utc": "2026-12-16T20:59:40.657274+00:00",
+    "bank": "GS",
+    "year": 2024,
+    "topic": "liquidity risk",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "timeout_s": 18.0,
+    "attempts_allowed": 1,
+    "source_sha256": "f95b2ee270748c3df3d2a844d888825ba9570b03f4f8ab92927cc7d138f205e9",
+    "ms": 346.76,
+    "calls": [
+      {
+        "request_sha256": "ecee44c74da9a0d6c9e9964f4c392df914ab34eba678fd97edfb59e3c3a565ed",
+        "options": {
+          "temperature": 0,
+          "num_predict": 200,
+          "num_ctx": 8192
+        },
+        "candidate_ids": [
+          "S1-P1",
+          "S2-P2",
+          "S2-P3",
+          "S3-P1",
+          "S4-P2",
+          "S5-P1",
+          "S2-P1",
+          "S4-P1"
+        ],
+        "ms": 332.54,
+        "selected_ids": [
+          "S2-P1",
+          "S4-P1"
+        ]
+      }
+    ],
+    "model_calls": 1,
+    "verified_citations": true,
+    "selection_exact": true,
+    "fallback": false,
+    "checks": {
+      "bank_match": true,
+      "year_match": true,
+      "document_identity_match": true,
+      "accession_match": true,
+      "sha256_match": true,
+      "provenance_match": true,
+      "passage_authentic": true,
+      "bank_period_match": true,
+      "passages": 6,
+      "source_ids_unique": true,
+      "citations": 2,
+      "resolved_references": 2,
+      "citation_resolution": true,
+      "citations_valid": 2,
+      "topic_hits": 2,
+      "topic_match": true,
+      "displayed_quotes_valid": 2,
+      "displayed_quotes_authentic": true,
+      "unmatched_quotes": 0,
+      "claims_aligned": true,
+      "documentary_pass": true
+    },
+    "partial": false,
+    "success": true,
+    "revisions": 0,
+    "corrected": null,
+    "rejections": [],
+    "failed_attempts": 0,
+    "tool_calls": 1,
+    "mode": "llm_sentence_selection",
+    "group": "documentary",
+    "sequence": 40,
+    "load_before": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 8192,
+      "size_vram": 3118863482
+    },
+    "load_after": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 8192,
+      "size_vram": 3118863482
+    }
+  },
+  "digest": "5541f82a697db363311b8a60b543a76c2caae9f7cad57285539db98920d4a084"
+}

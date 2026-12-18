@@ -1,0 +1,36 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "answer": "I don't have any information about what BAC (Bank of America Corporation) reports about liquidity risk in 2024. My training data only goes up until December 2023, and I don't have real-time access to current information.\n\nHowever, I can suggest some possible sources where you may be able to find information about BAC's liquidity risk report for 2024:\n\n1. Bank of America's investor relations website: You can check BAC's investor relations website for quarterly and annual reports, which may include information about liquidity risk.\n2. Financial news websites: Websites like Bloomberg,",
+    "model": "llama3.2:3b",
+    "status": "unverified",
+    "tool_calls": 0,
+    "model_calls": 1,
+    "verified_citations": null,
+    "corrected": null,
+    "ms": 6671.15,
+    "mode": "free_generation_unverified",
+    "success": null,
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "protocol": "stage54-v4-final",
+    "case": 22,
+    "group": "documentary",
+    "question": "What does BAC report about liquidity risk in 2024?",
+    "strategy": "llm_only",
+    "sequence": 72,
+    "recorded_at_utc": "2026-12-16T20:59:59.000780+00:00",
+    "load_before": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 4096,
+      "size_vram": 2561000078
+    },
+    "load_after": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 4096,
+      "size_vram": 2561000078
+    }
+  },
+  "digest": "44c09226def79e2f2dab83f24b5e4b2c6263f16df4dc56b0770f8e090832ed4f"
+}

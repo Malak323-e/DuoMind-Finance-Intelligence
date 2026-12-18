@@ -1,0 +1,155 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "completed",
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 200
+      }
+    ],
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "JPM",
+        "C"
+      ],
+      "intent": "quantitative",
+      "quarters": [],
+      "overview": false,
+      "comparison": true,
+      "resolved_question": "Compare total liabilities of JPM and C in 2024",
+      "years": [
+        2024
+      ],
+      "metrics": [
+        "total_liabilities"
+      ],
+      "topics": [],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Compare total liabilities of JPM and C in 2024",
+            "bank": null,
+            "year": null
+          }
+        }
+      ]
+    },
+    "tool_calls": 1,
+    "model_calls": 0,
+    "reference": [
+      {
+        "bank": "JPM",
+        "year": 2024,
+        "metric": "total_liabilities",
+        "usd": "3658056000000",
+        "fact": "f-312",
+        "context_id": "c-26",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-312",
+            "context_id": "c-26",
+            "decimals": "-6"
+          }
+        ],
+        "document": "JPM_2024_000001961725000270.html",
+        "sha256": "1d9dd52cfd1acd337cea04d2bdf3ef98921517c240f973b87ccfd9449f14b632"
+      },
+      {
+        "bank": "C",
+        "year": 2024,
+        "metric": "total_liabilities",
+        "usd": "2143579000000",
+        "fact": "f-307",
+        "context_id": "c-6",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "f-307",
+            "context_id": "c-6",
+            "decimals": "-6"
+          }
+        ],
+        "document": "C_2024_000083100125000067.html",
+        "sha256": "636e71aeda499385a346726508bbbb33b352cfd194c802d417828e95950241ec"
+      }
+    ],
+    "numeric_observed": [
+      {
+        "id": "E1",
+        "ticker": "JPM",
+        "metric": "total_liabilities",
+        "metric_label": "Total des passifs",
+        "period": "FY2024",
+        "period_start": null,
+        "period_end": "2024-12-31",
+        "value": "3658056000000",
+        "display": "3 658,06 Md$",
+        "display_exact": "3 658 056 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Liabilities",
+        "document": "JPM_2024_000001961725000270.html",
+        "doc_type": "10-K",
+        "accession_number": "0000019617-25-000270",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961725000270/jpm-20241231.htm",
+        "sha256": "1d9dd52cfd1acd337cea04d2bdf3ef98921517c240f973b87ccfd9449f14b632",
+        "fact_id": "f-312",
+        "context_id": "c-26",
+        "decimals": "-6",
+        "form": "10-K"
+      },
+      {
+        "id": "E2",
+        "ticker": "C",
+        "metric": "total_liabilities",
+        "metric_label": "Total des passifs",
+        "period": "FY2024",
+        "period_start": null,
+        "period_end": "2024-12-31",
+        "value": "2143579000000",
+        "display": "2 143,58 Md$",
+        "display_exact": "2 143 579 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Liabilities",
+        "document": "C_2024_000083100125000067.html",
+        "doc_type": "10-K",
+        "accession_number": "0000831001-25-000067",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100125000067/c-20241231.htm",
+        "sha256": "636e71aeda499385a346726508bbbb33b352cfd194c802d417828e95950241ec",
+        "fact_id": "f-307",
+        "context_id": "c-6",
+        "decimals": "-6",
+        "form": "10-K"
+      }
+    ],
+    "numeric_hits": 2,
+    "numeric_provenance_hits": 2,
+    "numeric_total": 2,
+    "bank_period_match": true,
+    "success": true,
+    "topic_each_bank": null,
+    "research": [],
+    "ms": 203.56,
+    "mode": "deterministic_financial",
+    "protocol": "stage54-v4-final",
+    "case": 17,
+    "group": "comparison",
+    "question": "Compare total liabilities of JPM and C in 2024",
+    "strategy": "assistant_documentary",
+    "sequence": 17,
+    "recorded_at_utc": "2026-12-16T20:59:28.600653+00:00",
+    "load_before": null
+  },
+  "digest": "4da62fafa0998031ecd77f03ba15497454df3ed1b399ba879da1df50d6c964a5"
+}

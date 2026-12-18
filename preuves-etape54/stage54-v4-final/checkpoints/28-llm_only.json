@@ -1,0 +1,36 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "answer": "I don't have information on the 2023 report from the Committee of Sponsoring Organizations of the Treadway Commission (COSO) on operational risk. However, I can suggest some possible sources where you may be able to find the information:\n\n1. COSO's website: You can check COSO's website for the latest reports and publications on operational risk.\n2. Financial news websites: Websites such as Bloomberg, Reuters, and Financial Times often publish news and analysis on operational risk and risk management practices.\n3. Regulatory bodies: Regulatory bodies such as the Financial Stability Board (FS",
+    "model": "llama3.2:3b",
+    "status": "unverified",
+    "tool_calls": 0,
+    "model_calls": 1,
+    "verified_citations": null,
+    "corrected": null,
+    "ms": 1702.18,
+    "mode": "free_generation_unverified",
+    "success": null,
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "protocol": "stage54-v4-final",
+    "case": 28,
+    "group": "documentary",
+    "question": "What does C report about operational risk in 2023?",
+    "strategy": "llm_only",
+    "sequence": 78,
+    "recorded_at_utc": "2026-12-16T21:00:07.760502+00:00",
+    "load_before": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 4096,
+      "size_vram": 2561000078
+    },
+    "load_after": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 4096,
+      "size_vram": 2561000078
+    }
+  },
+  "digest": "12c9dbcfc439f91273e60eda49e959e0fd6c6d35f2f73b468b8ac2ecd3b3483a"
+}

@@ -1,0 +1,1401 @@
+[
+  {
+    "case": 1,
+    "question": "Quel est le résultat net de JPMorgan en 2025 ?",
+    "mode": "documentary",
+    "status": "completed",
+    "ms": 347,
+    "checks": {
+      "scope": true,
+      "financial_evidence_available": true
+    },
+    "tool_calls": 1,
+    "model_calls": 0,
+    "reflections": 0,
+    "fallbacks": 0,
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 292
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done",
+        "detail": "1 entité(s), 1 métrique(s), intention « single »"
+      },
+      {
+        "agent": "ExtractionAgent",
+        "status": "done",
+        "detail": "1 valeur(s) extraite(s), 0 indisponible(s)"
+      },
+      {
+        "agent": "CalculationAgent",
+        "status": "done",
+        "detail": "0 métrique(s) dérivée(s) calculée(s) en Python (Decimal)"
+      },
+      {
+        "agent": "ComparisonAgent",
+        "status": "done",
+        "detail": "0 classement(s), 0 série(s) temporelle(s)"
+      },
+      {
+        "agent": "ChartAgent",
+        "status": "done",
+        "detail": "0 graphique(s)"
+      },
+      {
+        "agent": "AuditAgent",
+        "status": "passed",
+        "detail": "7/7 contrôles réalisés et réussis ; 0 contrôle(s) non vérifié(s)"
+      }
+    ]
+  },
+  {
+    "case": 2,
+    "question": "Et en 2024 ?",
+    "mode": "documentary",
+    "status": "completed",
+    "ms": 342,
+    "checks": {
+      "scope": true,
+      "financial_evidence_available": true
+    },
+    "tool_calls": 1,
+    "model_calls": 0,
+    "reflections": 0,
+    "fallbacks": 0,
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 339
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done",
+        "detail": "1 entité(s), 1 métrique(s), intention « single »"
+      },
+      {
+        "agent": "ExtractionAgent",
+        "status": "done",
+        "detail": "1 valeur(s) extraite(s), 0 indisponible(s)"
+      },
+      {
+        "agent": "CalculationAgent",
+        "status": "done",
+        "detail": "0 métrique(s) dérivée(s) calculée(s) en Python (Decimal)"
+      },
+      {
+        "agent": "ComparisonAgent",
+        "status": "done",
+        "detail": "0 classement(s), 0 série(s) temporelle(s)"
+      },
+      {
+        "agent": "ChartAgent",
+        "status": "done",
+        "detail": "0 graphique(s)"
+      },
+      {
+        "agent": "AuditAgent",
+        "status": "passed",
+        "detail": "7/7 contrôles réalisés et réussis ; 0 contrôle(s) non vérifié(s)"
+      }
+    ]
+  },
+  {
+    "case": 3,
+    "question": "Et pour Bank of America en 2024, risque de marché ?",
+    "mode": "documentary",
+    "status": "completed",
+    "ms": 50,
+    "checks": {
+      "scope": true,
+      "topic": true,
+      "documentary_coverage": true,
+      "verbatim_scoped_excerpts": true
+    },
+    "tool_calls": 1,
+    "model_calls": 0,
+    "reflections": 0,
+    "fallbacks": 0,
+    "trace": [
+      {
+        "tool": "research_documentary",
+        "status": "completed",
+        "elapsed_ms": 42
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      }
+    ]
+  },
+  {
+    "case": 4,
+    "question": "Compare les deux banques en 2022 pour le risque de crédit.",
+    "mode": "documentary",
+    "status": "completed",
+    "ms": 726,
+    "checks": {
+      "scope": true,
+      "topic": true,
+      "documentary_coverage": true,
+      "verbatim_scoped_excerpts": true,
+      "comparison": true
+    },
+    "tool_calls": 2,
+    "model_calls": 0,
+    "reflections": 0,
+    "fallbacks": 0,
+    "trace": [
+      {
+        "tool": "research_documentary",
+        "status": "completed",
+        "elapsed_ms": 286
+      },
+      {
+        "tool": "research_documentary",
+        "status": "completed",
+        "elapsed_ms": 342
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      }
+    ]
+  },
+  {
+    "case": 5,
+    "question": "Compare la rentabilité de JPMorgan et Bank of America en 2025 et explique les principaux risques mentionnés dans leurs rapports.",
+    "mode": "documentary",
+    "status": "completed",
+    "ms": 1284,
+    "checks": {
+      "scope": true,
+      "topic": true,
+      "documentary_coverage": true,
+      "verbatim_scoped_excerpts": true,
+      "financial_evidence_available": true,
+      "comparison": true
+    },
+    "tool_calls": 3,
+    "model_calls": 0,
+    "reflections": 0,
+    "fallbacks": 0,
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 191
+      },
+      {
+        "tool": "research_documentary",
+        "status": "completed",
+        "elapsed_ms": 807
+      },
+      {
+        "tool": "research_documentary",
+        "status": "completed",
+        "elapsed_ms": 278
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done",
+        "detail": "2 entité(s), 4 métrique(s), intention « compare »"
+      },
+      {
+        "agent": "ExtractionAgent",
+        "status": "done",
+        "detail": "8 valeur(s) extraite(s), 0 indisponible(s)"
+      },
+      {
+        "agent": "CalculationAgent",
+        "status": "done",
+        "detail": "3 métrique(s) dérivée(s) calculée(s) en Python (Decimal)"
+      },
+      {
+        "agent": "ComparisonAgent",
+        "status": "done",
+        "detail": "4 classement(s), 0 série(s) temporelle(s)"
+      },
+      {
+        "agent": "ChartAgent",
+        "status": "done",
+        "detail": "4 graphique(s)"
+      },
+      {
+        "agent": "AuditAgent",
+        "status": "passed",
+        "detail": "7/7 contrôles réalisés et réussis ; 0 contrôle(s) non vérifié(s)"
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      }
+    ]
+  },
+  {
+    "case": 6,
+    "question": "Analyse le résultat net de Wells Fargo en 2024 et explique les facteurs qui influencent sa performance financière selon son rapport annuel.",
+    "mode": "documentary",
+    "status": "partial",
+    "ms": 1691,
+    "checks": {
+      "scope": true,
+      "topic": true,
+      "documentary_coverage": true,
+      "verbatim_scoped_excerpts": true,
+      "financial_evidence_available": true,
+      "wfc_complete_decimal_in_source": true,
+      "wfc_no_truncated_decimal_in_answer": true
+    },
+    "tool_calls": 2,
+    "model_calls": 0,
+    "reflections": 0,
+    "fallbacks": 0,
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 1545
+      },
+      {
+        "tool": "research_documentary",
+        "status": "completed",
+        "elapsed_ms": 59
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done",
+        "detail": "1 entité(s), 1 métrique(s), intention « single »"
+      },
+      {
+        "agent": "ExtractionAgent",
+        "status": "done",
+        "detail": "1 valeur(s) extraite(s), 0 indisponible(s)"
+      },
+      {
+        "agent": "CalculationAgent",
+        "status": "done",
+        "detail": "0 métrique(s) dérivée(s) calculée(s) en Python (Decimal)"
+      },
+      {
+        "agent": "ComparisonAgent",
+        "status": "done",
+        "detail": "0 classement(s), 0 série(s) temporelle(s)"
+      },
+      {
+        "agent": "ChartAgent",
+        "status": "done",
+        "detail": "0 graphique(s)"
+      },
+      {
+        "agent": "AuditAgent",
+        "status": "partial",
+        "detail": "6/6 contrôles réalisés et réussis ; 1 contrôle(s) non vérifié(s)"
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      }
+    ]
+  },
+  {
+    "case": 7,
+    "question": "Compare le risque de crédit de JPMorgan et Bank of America en 2024.",
+    "mode": "documentary",
+    "status": "completed",
+    "ms": 140,
+    "checks": {
+      "scope": true,
+      "topic": true,
+      "documentary_coverage": true,
+      "verbatim_scoped_excerpts": true,
+      "comparison": true
+    },
+    "tool_calls": 2,
+    "model_calls": 0,
+    "reflections": 0,
+    "fallbacks": 0,
+    "trace": [
+      {
+        "tool": "research_documentary",
+        "status": "completed",
+        "elapsed_ms": 68
+      },
+      {
+        "tool": "research_documentary",
+        "status": "completed",
+        "elapsed_ms": 65
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      }
+    ]
+  },
+  {
+    "case": 8,
+    "question": "Compare les deux banques",
+    "mode": "documentary",
+    "status": "clarification_needed",
+    "ms": 0,
+    "checks": {
+      "clarification_without_tools": true
+    },
+    "tool_calls": 0,
+    "model_calls": 0,
+    "reflections": 0,
+    "fallbacks": 0,
+    "trace": []
+  },
+  {
+    "case": 1,
+    "question": "Quel est le résultat net de JPMorgan en 2025 ?",
+    "mode": "auto",
+    "status": "completed",
+    "ms": 11,
+    "checks": {
+      "scope": true,
+      "financial_evidence_available": true
+    },
+    "tool_calls": 1,
+    "model_calls": 0,
+    "reflections": 0,
+    "fallbacks": 0,
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 6
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done",
+        "detail": "1 entité(s), 1 métrique(s), intention « single »"
+      },
+      {
+        "agent": "ExtractionAgent",
+        "status": "done",
+        "detail": "1 valeur(s) extraite(s), 0 indisponible(s)"
+      },
+      {
+        "agent": "CalculationAgent",
+        "status": "done",
+        "detail": "0 métrique(s) dérivée(s) calculée(s) en Python (Decimal)"
+      },
+      {
+        "agent": "ComparisonAgent",
+        "status": "done",
+        "detail": "0 classement(s), 0 série(s) temporelle(s)"
+      },
+      {
+        "agent": "ChartAgent",
+        "status": "done",
+        "detail": "0 graphique(s)"
+      },
+      {
+        "agent": "AuditAgent",
+        "status": "passed",
+        "detail": "7/7 contrôles réalisés et réussis ; 0 contrôle(s) non vérifié(s)"
+      }
+    ]
+  },
+  {
+    "case": 2,
+    "question": "Et en 2024 ?",
+    "mode": "auto",
+    "status": "completed",
+    "ms": 7,
+    "checks": {
+      "scope": true,
+      "financial_evidence_available": true
+    },
+    "tool_calls": 1,
+    "model_calls": 0,
+    "reflections": 0,
+    "fallbacks": 0,
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 3
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done",
+        "detail": "1 entité(s), 1 métrique(s), intention « single »"
+      },
+      {
+        "agent": "ExtractionAgent",
+        "status": "done",
+        "detail": "1 valeur(s) extraite(s), 0 indisponible(s)"
+      },
+      {
+        "agent": "CalculationAgent",
+        "status": "done",
+        "detail": "0 métrique(s) dérivée(s) calculée(s) en Python (Decimal)"
+      },
+      {
+        "agent": "ComparisonAgent",
+        "status": "done",
+        "detail": "0 classement(s), 0 série(s) temporelle(s)"
+      },
+      {
+        "agent": "ChartAgent",
+        "status": "done",
+        "detail": "0 graphique(s)"
+      },
+      {
+        "agent": "AuditAgent",
+        "status": "passed",
+        "detail": "7/7 contrôles réalisés et réussis ; 0 contrôle(s) non vérifié(s)"
+      }
+    ]
+  },
+  {
+    "case": 3,
+    "question": "Et pour Bank of America en 2024, risque de marché ?",
+    "mode": "auto",
+    "status": "partial",
+    "ms": 8350,
+    "checks": {
+      "scope": true,
+      "topic": true,
+      "documentary_coverage": true,
+      "verbatim_scoped_excerpts": true
+    },
+    "tool_calls": 1,
+    "model_calls": 2,
+    "reflections": 1,
+    "fallbacks": 1,
+    "trace": [
+      {
+        "tool": "research_agentic",
+        "status": "completed",
+        "elapsed_ms": 8344
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 1
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "rejected",
+        "attempt": 1,
+        "reason": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S2",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 1,
+            "source_id": "S4",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 2,
+            "source_id": "S3",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          }
+        ]
+      },
+      {
+        "agent": "Reflection",
+        "status": "revised_request",
+        "attempt": 2,
+        "feedback_source": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S2",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 1,
+            "source_id": "S4",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 2,
+            "source_id": "S3",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          }
+        ],
+        "action": "request_corrected_claims"
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 2
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "rejected",
+        "attempt": 2,
+        "reason": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S5",
+            "stage": "VerificationAgent",
+            "reason": "QUOTE_NOT_VERBATIM_IN_SEC_CHUNK"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": 4,
+    "question": "Compare les deux banques en 2022 pour le risque de crédit.",
+    "mode": "auto",
+    "status": "partial",
+    "ms": 15820,
+    "checks": {
+      "scope": true,
+      "topic": true,
+      "documentary_coverage": true,
+      "verbatim_scoped_excerpts": true,
+      "comparison": true
+    },
+    "tool_calls": 2,
+    "model_calls": 4,
+    "reflections": 2,
+    "fallbacks": 1,
+    "trace": [
+      {
+        "tool": "research_agentic",
+        "status": "completed",
+        "elapsed_ms": 7153
+      },
+      {
+        "tool": "research_agentic",
+        "status": "completed",
+        "elapsed_ms": 8661
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 1
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "rejected",
+        "attempt": 1,
+        "reason": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S1",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 1,
+            "source_id": "S2",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 2,
+            "source_id": "S4",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          }
+        ]
+      },
+      {
+        "agent": "Reflection",
+        "status": "revised_request",
+        "attempt": 2,
+        "feedback_source": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S1",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 1,
+            "source_id": "S2",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 2,
+            "source_id": "S4",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          }
+        ],
+        "action": "request_corrected_claims"
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 2
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "rejected",
+        "attempt": 2,
+        "reason": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S1",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          }
+        ]
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 1
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "rejected",
+        "attempt": 1,
+        "reason": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S1",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 1,
+            "source_id": "S2",
+            "stage": "VerificationAgent",
+            "reason": "QUOTE_NOT_VERBATIM_IN_SEC_CHUNK"
+          },
+          {
+            "claim_index": 2,
+            "source_id": "S3",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          }
+        ]
+      },
+      {
+        "agent": "Reflection",
+        "status": "revised_request",
+        "attempt": 2,
+        "feedback_source": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S1",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 1,
+            "source_id": "S2",
+            "stage": "VerificationAgent",
+            "reason": "QUOTE_NOT_VERBATIM_IN_SEC_CHUNK"
+          },
+          {
+            "claim_index": 2,
+            "source_id": "S3",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          }
+        ],
+        "action": "request_corrected_claims"
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 2
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "passed",
+        "attempt": 2,
+        "reason": "EVIDENCE_CHECKS_PASSED",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S2",
+            "stage": "VerificationAgent",
+            "reason": "QUOTE_NOT_VERBATIM_IN_SEC_CHUNK"
+          }
+        ]
+      },
+      {
+        "agent": "CitationDisplayGuard",
+        "status": "partial",
+        "attempt": 2,
+        "discarded": 1,
+        "rejected_claims": [
+          {
+            "claim_index": 1,
+            "source_id": "S3",
+            "stage": "CitationDisplayGuard",
+            "reason": "NO_COMPLETE_VERBATIM_SENTENCE"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": 5,
+    "question": "Compare la rentabilité de JPMorgan et Bank of America en 2025 et explique les principaux risques mentionnés dans leurs rapports.",
+    "mode": "auto",
+    "status": "partial",
+    "ms": 11962,
+    "checks": {
+      "scope": true,
+      "topic": true,
+      "documentary_coverage": true,
+      "verbatim_scoped_excerpts": true,
+      "financial_evidence_available": true,
+      "comparison": true
+    },
+    "tool_calls": 3,
+    "model_calls": 4,
+    "reflections": 2,
+    "fallbacks": 1,
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 6
+      },
+      {
+        "tool": "research_agentic",
+        "status": "completed",
+        "elapsed_ms": 7192
+      },
+      {
+        "tool": "research_agentic",
+        "status": "completed",
+        "elapsed_ms": 4757
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done",
+        "detail": "2 entité(s), 4 métrique(s), intention « compare »"
+      },
+      {
+        "agent": "ExtractionAgent",
+        "status": "done",
+        "detail": "8 valeur(s) extraite(s), 0 indisponible(s)"
+      },
+      {
+        "agent": "CalculationAgent",
+        "status": "done",
+        "detail": "3 métrique(s) dérivée(s) calculée(s) en Python (Decimal)"
+      },
+      {
+        "agent": "ComparisonAgent",
+        "status": "done",
+        "detail": "4 classement(s), 0 série(s) temporelle(s)"
+      },
+      {
+        "agent": "ChartAgent",
+        "status": "done",
+        "detail": "4 graphique(s)"
+      },
+      {
+        "agent": "AuditAgent",
+        "status": "passed",
+        "detail": "7/7 contrôles réalisés et réussis ; 0 contrôle(s) non vérifié(s)"
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 1
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "rejected",
+        "attempt": 1,
+        "reason": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S1",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 1,
+            "source_id": "S3",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 2,
+            "source_id": "S5",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          }
+        ]
+      },
+      {
+        "agent": "Reflection",
+        "status": "revised_request",
+        "attempt": 2,
+        "feedback_source": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S1",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 1,
+            "source_id": "S3",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 2,
+            "source_id": "S5",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          }
+        ],
+        "action": "request_corrected_claims"
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 2
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "rejected",
+        "attempt": 2,
+        "reason": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S5",
+            "stage": "VerificationAgent",
+            "reason": "QUOTE_NOT_VERBATIM_IN_SEC_CHUNK"
+          }
+        ]
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 1
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "rejected",
+        "attempt": 1,
+        "reason": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S1",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 1,
+            "source_id": "S2",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 2,
+            "source_id": "S5",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          }
+        ]
+      },
+      {
+        "agent": "Reflection",
+        "status": "revised_request",
+        "attempt": 2,
+        "feedback_source": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S1",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 1,
+            "source_id": "S2",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 2,
+            "source_id": "S5",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          }
+        ],
+        "action": "request_corrected_claims"
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 2
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "passed",
+        "attempt": 2,
+        "reason": "EVIDENCE_CHECKS_PASSED",
+        "rejected_claims": []
+      },
+      {
+        "agent": "CitationDisplayGuard",
+        "status": "passed",
+        "attempt": 2,
+        "discarded": 0,
+        "rejected_claims": []
+      }
+    ]
+  },
+  {
+    "case": 6,
+    "question": "Analyse le résultat net de Wells Fargo en 2024 et explique les facteurs qui influencent sa performance financière selon son rapport annuel.",
+    "mode": "auto",
+    "status": "partial",
+    "ms": 7911,
+    "checks": {
+      "scope": true,
+      "topic": true,
+      "documentary_coverage": true,
+      "verbatim_scoped_excerpts": true,
+      "financial_evidence_available": true,
+      "wfc_complete_decimal_in_source": true,
+      "wfc_no_truncated_decimal_in_answer": true
+    },
+    "tool_calls": 2,
+    "model_calls": 1,
+    "reflections": 0,
+    "fallbacks": 0,
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 1062
+      },
+      {
+        "tool": "research_agentic",
+        "status": "completed",
+        "elapsed_ms": 6843
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done",
+        "detail": "1 entité(s), 1 métrique(s), intention « single »"
+      },
+      {
+        "agent": "ExtractionAgent",
+        "status": "done",
+        "detail": "1 valeur(s) extraite(s), 0 indisponible(s)"
+      },
+      {
+        "agent": "CalculationAgent",
+        "status": "done",
+        "detail": "0 métrique(s) dérivée(s) calculée(s) en Python (Decimal)"
+      },
+      {
+        "agent": "ComparisonAgent",
+        "status": "done",
+        "detail": "0 classement(s), 0 série(s) temporelle(s)"
+      },
+      {
+        "agent": "ChartAgent",
+        "status": "done",
+        "detail": "0 graphique(s)"
+      },
+      {
+        "agent": "AuditAgent",
+        "status": "partial",
+        "detail": "6/6 contrôles réalisés et réussis ; 1 contrôle(s) non vérifié(s)"
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 1
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "passed",
+        "attempt": 1,
+        "reason": "EVIDENCE_CHECKS_PASSED",
+        "rejected_claims": [
+          {
+            "claim_index": 2,
+            "source_id": "S3",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          }
+        ]
+      },
+      {
+        "agent": "CitationDisplayGuard",
+        "status": "partial",
+        "attempt": 1,
+        "discarded": 1,
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S1",
+            "stage": "CitationDisplayGuard",
+            "reason": "NO_COMPLETE_VERBATIM_SENTENCE"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": 7,
+    "question": "Compare le risque de crédit de JPMorgan et Bank of America en 2024.",
+    "mode": "auto",
+    "status": "partial",
+    "ms": 13421,
+    "checks": {
+      "scope": true,
+      "topic": true,
+      "documentary_coverage": true,
+      "verbatim_scoped_excerpts": true,
+      "comparison": true
+    },
+    "tool_calls": 2,
+    "model_calls": 4,
+    "reflections": 2,
+    "fallbacks": 1,
+    "trace": [
+      {
+        "tool": "research_agentic",
+        "status": "completed",
+        "elapsed_ms": 6679
+      },
+      {
+        "tool": "research_agentic",
+        "status": "completed",
+        "elapsed_ms": 6738
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 1
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "rejected",
+        "attempt": 1,
+        "reason": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S1",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 1,
+            "source_id": "S2",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 2,
+            "source_id": "S3",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          }
+        ]
+      },
+      {
+        "agent": "Reflection",
+        "status": "revised_request",
+        "attempt": 2,
+        "feedback_source": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S1",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 1,
+            "source_id": "S2",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 2,
+            "source_id": "S3",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          }
+        ],
+        "action": "request_corrected_claims"
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 2
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "rejected",
+        "attempt": 2,
+        "reason": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S2",
+            "stage": "VerificationAgent",
+            "reason": "QUOTE_NOT_VERBATIM_IN_SEC_CHUNK"
+          }
+        ]
+      },
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 1
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "rejected",
+        "attempt": 1,
+        "reason": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S1",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 1,
+            "source_id": "S2",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 2,
+            "source_id": "S3",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          }
+        ]
+      },
+      {
+        "agent": "Reflection",
+        "status": "revised_request",
+        "attempt": 2,
+        "feedback_source": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "source_id": "S1",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 1,
+            "source_id": "S2",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 2,
+            "source_id": "S3",
+            "stage": "VerificationAgent",
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          }
+        ],
+        "action": "request_corrected_claims"
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 2
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "passed",
+        "attempt": 2,
+        "reason": "EVIDENCE_CHECKS_PASSED",
+        "rejected_claims": []
+      },
+      {
+        "agent": "CitationDisplayGuard",
+        "status": "partial",
+        "attempt": 2,
+        "discarded": 1,
+        "rejected_claims": [
+          {
+            "claim_index": 1,
+            "source_id": "S5",
+            "stage": "CitationDisplayGuard",
+            "reason": "NO_COMPLETE_VERBATIM_SENTENCE"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": 8,
+    "question": "Compare les deux banques",
+    "mode": "auto",
+    "status": "clarification_needed",
+    "ms": 0,
+    "checks": {
+      "clarification_without_tools": true
+    },
+    "tool_calls": 0,
+    "model_calls": 0,
+    "reflections": 0,
+    "fallbacks": 0,
+    "trace": []
+  }
+]

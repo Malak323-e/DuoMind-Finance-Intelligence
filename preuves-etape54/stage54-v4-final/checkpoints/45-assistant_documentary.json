@@ -1,0 +1,33 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "clarification_needed",
+    "trace": [],
+    "plan": {
+      "clarification": "L'exercice demandé est hors du périmètre annuel 2020–2025.",
+      "steps": []
+    },
+    "tool_calls": 0,
+    "model_calls": 0,
+    "reference": [],
+    "numeric_observed": [],
+    "numeric_hits": 0,
+    "numeric_provenance_hits": 0,
+    "numeric_total": 0,
+    "bank_period_match": null,
+    "success": true,
+    "topic_each_bank": null,
+    "research": [],
+    "ms": 1.5,
+    "mode": "clarification",
+    "protocol": "stage54-v4-final",
+    "case": 45,
+    "group": "ambiguity",
+    "question": "Total assets GS 2027",
+    "strategy": "assistant_documentary",
+    "sequence": 65,
+    "recorded_at_utc": "2026-12-16T20:59:44.930088+00:00",
+    "load_before": null
+  },
+  "digest": "5234ed19de1220003016de1969a68c30f3b0826f1eae23c725d3acf8f31c4b22"
+}

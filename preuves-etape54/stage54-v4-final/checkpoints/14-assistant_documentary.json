@@ -1,0 +1,174 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "completed",
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 265
+      }
+    ],
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "JPM",
+        "GS"
+      ],
+      "intent": "quantitative",
+      "quarters": [],
+      "overview": false,
+      "comparison": true,
+      "resolved_question": "Compare total assets of JPM and GS in 2021",
+      "years": [
+        2021
+      ],
+      "metrics": [
+        "total_assets"
+      ],
+      "topics": [],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Compare total assets of JPM and GS in 2021",
+            "bank": null,
+            "year": null
+          }
+        }
+      ]
+    },
+    "tool_calls": 1,
+    "model_calls": 0,
+    "reference": [
+      {
+        "bank": "JPM",
+        "year": 2021,
+        "metric": "total_assets",
+        "usd": "3743567000000",
+        "fact": "id3VybDovL2RvY3MudjEvZG9jOjM0ZDhmYzFjMDA1OTQ1ZDI5MzBmOWVhYWU5YmVjNmRkL3NlYzozNGQ4ZmMxYzAwNTk0NWQyOTMwZjllYWFlOWJlYzZkZF8zMTMvZnJhZzo1OGQwNmE1YmM3NGU0MjEyOGM1OTVlZDZjNzZjZDFhNi90YWJsZTplYzBkYTIxNDA5MmI0ZjY5YmEwNmM5MzBlMDcwMmQ2NC90YWJsZXJhbmdlOmVjMGRhMjE0MDkyYjRmNjliYTA2YzkzMGUwNzAyZDY0XzIwLTEtMS0xLTE4OTM0OQ_e1d2a7b5-ece6-4efa-9d08-6324cc130dd9",
+        "context_id": "ia52457e3f2f5437bbd1e511756b227ef_I20211231",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "id3VybDovL2RvY3MudjEvZG9jOjM0ZDhmYzFjMDA1OTQ1ZDI5MzBmOWVhYWU5YmVjNmRkL3NlYzozNGQ4ZmMxYzAwNTk0NWQyOTMwZjllYWFlOWJlYzZkZF8zMTMvZnJhZzo1OGQwNmE1YmM3NGU0MjEyOGM1OTVlZDZjNzZjZDFhNi90YWJsZTplYzBkYTIxNDA5MmI0ZjY5YmEwNmM5MzBlMDcwMmQ2NC90YWJsZXJhbmdlOmVjMGRhMjE0MDkyYjRmNjliYTA2YzkzMGUwNzAyZDY0XzIwLTEtMS0xLTE4OTM0OQ_e1d2a7b5-ece6-4efa-9d08-6324cc130dd9",
+            "context_id": "ia52457e3f2f5437bbd1e511756b227ef_I20211231",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "id3VybDovL2RvY3MudjEvZG9jOjM0ZDhmYzFjMDA1OTQ1ZDI5MzBmOWVhYWU5YmVjNmRkL3NlYzozNGQ4ZmMxYzAwNTk0NWQyOTMwZjllYWFlOWJlYzZkZF81MTQvZnJhZzpkMThlYWIzY2FjZmY0MDAzYjM2NDlhMDc3MjhiMzBmYi90YWJsZToyZTRlNzAyYWZmYmM0ZDVjOWE1NzZmMmU1NzFkZjlhOS90YWJsZXJhbmdlOjJlNGU3MDJhZmZiYzRkNWM5YTU3NmYyZTU3MWRmOWE5XzctMTAtMS0xLTE4OTM0OQ_8679d00a-3eb3-4a69-b576-e6cc32470827",
+            "context_id": "ia52457e3f2f5437bbd1e511756b227ef_I20211231",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "id3VybDovL2RvY3MudjEvZG9jOjM0ZDhmYzFjMDA1OTQ1ZDI5MzBmOWVhYWU5YmVjNmRkL3NlYzozNGQ4ZmMxYzAwNTk0NWQyOTMwZjllYWFlOWJlYzZkZF81MTcvZnJhZzpiYmNmMDJhMTNkNTQ0YjQyOTJiZTIyYTMxMWFiODQwZS90YWJsZToxZGNiMmJjOTZhNDg0MmM2YjI5YTkyNTdjNzZkZjhhOC90YWJsZXJhbmdlOjFkY2IyYmM5NmE0ODQyYzZiMjlhOTI1N2M3NmRmOGE4XzEyLTExLTEtMS0xODkzNDk_58d0749f-8d47-4cb4-aab0-f6a3a5e1cf7e",
+            "context_id": "ia52457e3f2f5437bbd1e511756b227ef_I20211231",
+            "decimals": "-6"
+          }
+        ],
+        "document": "JPM_2021_000001961722000272.html",
+        "sha256": "d88f77a1693d62da4df4e92e36dd9e9cdcb18fb27f7a0a3a80f44ac89a1308fd"
+      },
+      {
+        "bank": "GS",
+        "year": 2021,
+        "metric": "total_assets",
+        "usd": "1463988000000",
+        "fact": null,
+        "context_id": "PAsOn12_31_2021",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": null,
+            "context_id": "PAsOn12_31_2021",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": null,
+            "context_id": "PAsOn12_31_2021",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": null,
+            "context_id": "PAsOn12_31_2021",
+            "decimals": "-6"
+          }
+        ],
+        "document": "GS_2021_000119312522052682.html",
+        "sha256": "7e177e4cfb1eee8bbd71503e19bfbaddc23fc26d83a08fcfa35a1be7d026687a"
+      }
+    ],
+    "numeric_observed": [
+      {
+        "id": "E1",
+        "ticker": "JPM",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2021",
+        "period_start": null,
+        "period_end": "2021-12-31",
+        "value": "3743567000000",
+        "display": "3 743,57 Md$",
+        "display_exact": "3 743 567 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Assets",
+        "document": "JPM_2021_000001961722000272.html",
+        "doc_type": "10-K",
+        "accession_number": "0000019617-22-000272",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961722000272/jpm-20211231.htm",
+        "sha256": "d88f77a1693d62da4df4e92e36dd9e9cdcb18fb27f7a0a3a80f44ac89a1308fd",
+        "fact_id": "id3VybDovL2RvY3MudjEvZG9jOjM0ZDhmYzFjMDA1OTQ1ZDI5MzBmOWVhYWU5YmVjNmRkL3NlYzozNGQ4ZmMxYzAwNTk0NWQyOTMwZjllYWFlOWJlYzZkZF8zMTMvZnJhZzo1OGQwNmE1YmM3NGU0MjEyOGM1OTVlZDZjNzZjZDFhNi90YWJsZTplYzBkYTIxNDA5MmI0ZjY5YmEwNmM5MzBlMDcwMmQ2NC90YWJsZXJhbmdlOmVjMGRhMjE0MDkyYjRmNjliYTA2YzkzMGUwNzAyZDY0XzIwLTEtMS0xLTE4OTM0OQ_e1d2a7b5-ece6-4efa-9d08-6324cc130dd9",
+        "context_id": "ia52457e3f2f5437bbd1e511756b227ef_I20211231",
+        "decimals": "-6",
+        "form": "10-K"
+      },
+      {
+        "id": "E2",
+        "ticker": "GS",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2021",
+        "period_start": null,
+        "period_end": "2021-12-31",
+        "value": "1463988000000",
+        "display": "1 463,99 Md$",
+        "display_exact": "1 463 988 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Assets",
+        "document": "GS_2021_000119312522052682.html",
+        "doc_type": "10-K",
+        "accession_number": "0001193125-22-052682",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312522052682/d192225d10k.htm",
+        "sha256": "7e177e4cfb1eee8bbd71503e19bfbaddc23fc26d83a08fcfa35a1be7d026687a",
+        "context_id": "PAsOn12_31_2021",
+        "decimals": "-6",
+        "form": "10-K"
+      }
+    ],
+    "numeric_hits": 2,
+    "numeric_provenance_hits": 2,
+    "numeric_total": 2,
+    "bank_period_match": true,
+    "success": true,
+    "topic_each_bank": null,
+    "research": [],
+    "ms": 268.74,
+    "mode": "deterministic_financial",
+    "protocol": "stage54-v4-final",
+    "case": 14,
+    "group": "comparison",
+    "question": "Compare total assets of JPM and GS in 2021",
+    "strategy": "assistant_documentary",
+    "sequence": 14,
+    "recorded_at_utc": "2026-12-16T20:59:27.803559+00:00",
+    "load_before": null
+  },
+  "digest": "ee0f777de597dc94bca058e1afbe68924ff50d1941da821082fd632b00347df1"
+}

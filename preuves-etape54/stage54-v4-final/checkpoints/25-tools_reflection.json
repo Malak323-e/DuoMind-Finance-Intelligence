@@ -1,0 +1,263 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "plan": {
+      "task": "SEC_DOCUMENT_RESEARCH",
+      "bank": "MS",
+      "year": 2021,
+      "requires_sources": true,
+      "allow_estimates": false,
+      "rank_complete_passages": true
+    },
+    "sources": [
+      {
+        "source_id": "S1",
+        "bank": "MS",
+        "year": 2021,
+        "document": "MS_2021_000089542122000400.html",
+        "accession_number": "0000895421-22-000400",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542122000400/ms-20211231.htm",
+        "sha256": "0faaaff0321c4628598bb1211a05fd7bb8569d3eacb59bdc1d5e896b3ca44ad1",
+        "doc_type": "10-K",
+        "chunk_id": 21530,
+        "excerpt": "lity (or perceived ability) to meet our financial obligations without experiencing significant business disruption or reputational damage that may threaten our viability as a going concern. Liquidity risk also encompasses the associated funding risks triggered by the market or idiosyncratic stress events that may negatively affect our liquidity and may impact our ability to raise new funding. Generally, we incur liquidity and funding risk as a result of our trading, lending, investing and client facilitation activities. Our Liquidity Risk Management Framework is critical to helping ensure that we maintain sufficient liquidity reserves and durable funding sources to meet our daily obligations and to withstand unanticipated stress events. The Liquidity Risk Department is a distinct area in Risk Management responsible for the oversight and monitoring of liquidity risk. The Liquidity Risk Department ensures transparency of material liquidity and funding risks, compliance with established risk limits and escalation of risk concentrations to appropriate senior management. To execute these responsibilities, the Liquidity Risk Department establishes limits in line with our risk appetite, identifies and analyzes emerging liquidity and funding risks to ensure such risks are appropriately mitigated, monitors and reports risk exposures against metrics and limits, and reviews the methodologies and assumptions underpinning our Liquidity Stress Tests to ensure sufficient liquidity and funding under a range of adverse scenarios. The Treasury Department and applicable business units have primary responsibility for evaluating, monitoring and controlling the liquidity and funding risks",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S2",
+        "bank": "MS",
+        "year": 2021,
+        "document": "MS_2021_000089542122000400.html",
+        "accession_number": "0000895421-22-000400",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542122000400/ms-20211231.htm",
+        "sha256": "0faaaff0321c4628598bb1211a05fd7bb8569d3eacb59bdc1d5e896b3ca44ad1",
+        "doc_type": "10-K",
+        "chunk_id": 21441,
+        "excerpt": "ies, including management of the investment portfolio, comprising Investment securities, Cash and cash equivalents and Securities purchased under agreements to resell. Total assets increased slightly to $1,188 billion at December 31, 2021 compared with $1,116 billion at December 31, 2020. Liquidity Risk Management Framework The primary goal of our Liquidity Risk Management Framework is to ensure that we have access to adequate funding across a wide range of market conditions and time horizons. The framework is designed to enable us to fulfill our financial obligations and support the execution of our business strategies. The following principles guide our Liquidity Risk Management Framework: • Sufficient Liquidity Resources should be maintained to cover maturing liabilities and other planned and contingent outflows; • Maturity profile of assets and liabilities should be aligned, with limited reliance on short-term funding; • Source, counterparty, currency, region and term of funding should be diversified; and • Liquidity Stress Tests should anticipate, and account for, periods of limited access to funding. The core components of our Liquidity Risk Management Framework are the Required Liquidity Framework, Liquidity Stress Tests and Liquidity Resources, which support our target liquidity profile. Required Liquidity Framework Our Required Liquidity Framework establishes the amount of liquidity we must hold in both normal and stressed 41 December 2021 Form 10-K Table of Contents Management’s Discussion and Analysis environments to ensure that our financial condition and overall soundness are not adversely affected by an inability (or perceived inability) to meet our",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S3",
+        "bank": "MS",
+        "year": 2021,
+        "document": "MS_2021_000089542122000400.html",
+        "accession_number": "0000895421-22-000400",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542122000400/ms-20211231.htm",
+        "sha256": "0faaaff0321c4628598bb1211a05fd7bb8569d3eacb59bdc1d5e896b3ca44ad1",
+        "doc_type": "10-K",
+        "chunk_id": 21314,
+        "excerpt": "Requirements. In addition to capital regulations, the U.S. banking agencies have adopted liquidity and funding standards, including the LCR, the NSFR, liquidity stress testing and associated liquidity reserve requirements. For more information, see “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Balance Sheet—Regulatory Liquidity Framework.” Systemic Risk Regime. Under rules issued by the Federal Reserve, large BHCs, including Morgan Stanley, must conduct internal liquidity stress tests, maintain unencumbered highly liquid assets to meet projected net cash outflows for 30 days over the range of liquidity stress scenarios used in internal stress tests, and comply with various liquidity risk management requirements. These large BHCs also must comply with a range of risk management and corporate governance requirements. The Federal Reserve also imposes single-counterparty credit limits (“SCCL”) for large banking organizations. U.S. G-SIBs, including us, are subject to a limit of 15% of Tier 1 capital for aggregate net credit exposures to any “major counterparty” (defined to include other U.S. G-SIBs, foreign G-SIBs and non-bank systemically important financial institutions supervised by the Federal Reserve). In addition, we are subject to a limit of 25% of Tier 1 capital for aggregate net credit exposures to any other unaffiliated counterparty. The Federal Reserve has proposed rules that would create a new early remediation framework to address financial distress or material management weaknesses. The Federal Reserve also has the ability to establish additional prudential standards, including those",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S4",
+        "bank": "MS",
+        "year": 2021,
+        "document": "MS_2021_000089542122000400.html",
+        "accession_number": "0000895421-22-000400",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542122000400/ms-20211231.htm",
+        "sha256": "0faaaff0321c4628598bb1211a05fd7bb8569d3eacb59bdc1d5e896b3ca44ad1",
+        "doc_type": "10-K",
+        "chunk_id": 21483,
+        "excerpt": "ief Risk Officer also coordinates with the Chief Financial Officer regarding capital and liquidity management and works with the Compensation, Management Development and Succession Committee of the Board to help ensure that the structure and design of incentive compensation arrangements do not encourage unnecessary and excessive risk taking. Independent Risk Management Functions The risk management functions (Market Risk, Credit Risk, Operational Risk, Model Risk and Liquidity Risk Management departments) are independent of our business units and report to the Chief Risk Officer. These functions assist senior management and the FRC in monitoring and controlling our risk through a number of control processes. Each function maintains its own risk governance structure with specified individuals and committees responsible for aspects of managing risk. Further discussion about the responsibilities of the risk management functions may be found under “Market Risk,” “Credit Risk,” “Operational Risk,” “Model Risk” and “Liquidity Risk” herein. Support and Control Groups Our support and control groups include, but are not limited to, the Legal and Compliance Division, the Finance Division, Technology Division, Operations Division, the Human Resources Department, Corporate Services, Firm Resilience, and Firm Strategy and Execution. Our support and control groups coordinate with the business segment control groups to review the risk monitoring and risk management policies and procedures relating to, among other things, controls over financial reporting and disclosure; each business segment’s market, credit and operational risk profile; liquidity risks; model risks; sales practices;",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S5",
+        "bank": "MS",
+        "year": 2021,
+        "document": "MS_2021_000089542122000400.html",
+        "accession_number": "0000895421-22-000400",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542122000400/ms-20211231.htm",
+        "sha256": "0faaaff0321c4628598bb1211a05fd7bb8569d3eacb59bdc1d5e896b3ca44ad1",
+        "doc_type": "10-K",
+        "chunk_id": 21447,
+        "excerpt": "ables arising principally from sales and trading activities in the Institutional Securities business segment provides us with flexibility in managing the composition of our balance sheet. Secured financing investors principally focus on the quality of the eligible collateral posted. Accordingly, we actively manage our secured financings based on the quality of the assets being funded. We have established longer tenor secured funding requirements for less liquid asset classes, for which funding may be at risk in the event of a market disruption. We define highly liquid assets as government-issued or government-guaranteed securities with a high degree of fundability and less liquid assets as those that do not meet these criteria. To further minimize the refinancing risk of secured financing for less liquid assets, we have established concentration limits to diversify our investor base and reduce the amount of monthly maturities for secured financing of less liquid assets. Furthermore, we obtain term secured funding liabilities in excess of less liquid inventory as an additional risk mitigant to replace maturing trades in the event that secured financing markets, or our ability to access them, become limited. As a component of the Liquidity Risk Management Framework, we hold a portion of our Liquidity Resources against the potential disruption to our secured financing capabilities. We generally maintain a pool of liquid and easily fundable securities, which takes into account HQLA classifications consistent with LCR definitions, and other regulatory requirements, and provides a valuable future source of liquidity. Collateralized Financing Transactions $ in millions At",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S6",
+        "bank": "MS",
+        "year": 2021,
+        "document": "MS_2021_000089542122000400.html",
+        "accession_number": "0000895421-22-000400",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542122000400/ms-20211231.htm",
+        "sha256": "0faaaff0321c4628598bb1211a05fd7bb8569d3eacb59bdc1d5e896b3ca44ad1",
+        "doc_type": "10-K",
+        "chunk_id": 21449,
+        "excerpt": "okerage customers, are included in Customer and other payables in the balance sheet. Our risk exposure on these transactions is mitigated by collateral maintenance policies and the elements of our Liquidity Risk Management Framework. Unsecured Financing We view deposits and borrowings as stable sources of funding for unencumbered securities and non-security assets. Our unsecured financings include borrowings and certificates of deposit carried at fair value, which are primarily composed of: instruments whose payments and redemption values are linked to the performance of a specific index, a basket of stocks, a specific equity security, a commodity, a credit exposure or basket of credit exposures; and instruments with various interest rate-related features, including step-ups, step-downs and zero coupons. Also included are unsecured contracts which are not classified as OTC derivatives because they fail net investment criteria. As part of our asset/liability management strategy, when appropriate, we use derivatives to make adjustments to the interest rate risk profile of our borrowings (see Notes 7 and 14 to the financial statements). Deposits $ in millions At December 31, 2021 At December 31, 2020 Savings and demand deposits: Brokerage sweep deposits 1 $ 298,352 $ 232,071 Savings and other 34,395 47,150 Total Savings and demand deposits 332,747 279,221 Time deposits 14,827 31,561 Total 2 $ 347,574 $ 310,782 1. Amounts represent balances swept from client brokerage accounts. 2. Excludes approximately $9 billion and $25 billion of off-balance sheet deposits at unaffiliated financial institutions as of December 31, 2021 and December 31, 2020, respectively. This client cash",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      }
+    ],
+    "agent_trace": [
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      },
+      {
+        "agent": "CitationSelector",
+        "status": "candidates_ready",
+        "candidate_count": 8
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 1
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "passed",
+        "attempt": 1,
+        "reason": "EVIDENCE_CHECKS_PASSED",
+        "rejected_claims": []
+      },
+      {
+        "agent": "CitationDisplayGuard",
+        "status": "passed",
+        "attempt": 1,
+        "discarded": 0,
+        "rejected_claims": []
+      }
+    ],
+    "execution_mode": "agentic",
+    "warning": "Extraits sélectionnés par le modèle et vérifiés textuellement ; leur pertinence et leur interprétation ne sont pas certifiées.",
+    "llm_error": null,
+    "citation_method": "indexed_sentence_ids",
+    "status": "generated_grounded_checks_passed",
+    "answer": "Extrait SEC : « To execute these responsibilities, the Liquidity Risk Department establishes limits in line with our risk appetite, identifies and analyzes emerging liquidity and funding risks to ensure such risks are appropriately mitigated, monitors and reports risk exposures against metrics and limits, and reviews the methodologies and assumptions underpinning our Liquidity Stress Tests to ensure sufficient liquidity and funding under a range of adverse scenarios. » [SEC:S1]\nExtrait SEC : « The core components of our Liquidity Risk Management Framework are the Required Liquidity Framework, Liquidity Stress Tests and Liquidity Resources, which support our target liquidity profile. » [SEC:S2]",
+    "verification": {
+      "passed": true,
+      "valid_claims": 2,
+      "rejected_claims": [],
+      "partial": false,
+      "reason": "EVIDENCE_CHECKS_PASSED",
+      "warning": "Citations et chiffres contrôlés textuellement ; pas de validation sémantique ou financière indépendante."
+    },
+    "claims": [
+      {
+        "text": "To execute these responsibilities, the Liquidity Risk Department establishes limits in line with our risk appetite, identifies and analyzes emerging liquidity and funding risks to ensure such risks are appropriately mitigated, monitors and reports risk exposures against metrics and limits, and reviews the methodologies and assumptions underpinning our Liquidity Stress Tests to ensure sufficient liquidity and funding under a range of adverse scenarios.",
+        "evidence_quote": "To execute these responsibilities, the Liquidity Risk Department establishes limits in line with our risk appetite, identifies and analyzes emerging liquidity and funding risks to ensure such risks are appropriately mitigated, monitors and reports risk exposures against metrics and limits, and reviews the methodologies and assumptions underpinning our Liquidity Stress Tests to ensure sufficient liquidity and funding under a range of adverse scenarios.",
+        "source_id": "S1",
+        "quote_start": 1083,
+        "quote_end": 1538,
+        "sentence_id": "S1-P5",
+        "document_fiscal_year": 2021
+      },
+      {
+        "text": "The core components of our Liquidity Risk Management Framework are the Required Liquidity Framework, Liquidity Stress Tests and Liquidity Resources, which support our target liquidity profile.",
+        "evidence_quote": "The core components of our Liquidity Risk Management Framework are the Required Liquidity Framework, Liquidity Stress Tests and Liquidity Resources, which support our target liquidity profile.",
+        "source_id": "S2",
+        "quote_start": 1124,
+        "quote_end": 1316,
+        "sentence_id": "S2-P2",
+        "document_fiscal_year": 2021
+      }
+    ],
+    "protocol": "stage54-v4-final",
+    "case": 25,
+    "strategy": "tools_reflection",
+    "question": "What does MS report about liquidity risk in 2021?",
+    "recorded_at_utc": "2026-12-16T20:59:39.222595+00:00",
+    "bank": "MS",
+    "year": 2021,
+    "topic": "liquidity risk",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "timeout_s": 18.0,
+    "attempts_allowed": 2,
+    "source_sha256": "feaf5c9b1b320789f6943ac99b3f4983465c22e9f7492621c36fb7c7e46f0df0",
+    "ms": 284.48,
+    "calls": [
+      {
+        "request_sha256": "04ec2511cd13a6d07649256e4ba2d04b361388a9cdb1d9b7f7b49d8586235a98",
+        "options": {
+          "temperature": 0,
+          "num_predict": 200,
+          "num_ctx": 8192
+        },
+        "candidate_ids": [
+          "S1-P2",
+          "S1-P3",
+          "S1-P4",
+          "S1-P5",
+          "S2-P2",
+          "S3-P1",
+          "S2-P1",
+          "S4-P1"
+        ],
+        "ms": 269.54,
+        "selected_ids": [
+          "S1-P5",
+          "S2-P2"
+        ]
+      }
+    ],
+    "model_calls": 1,
+    "verified_citations": true,
+    "selection_exact": true,
+    "fallback": false,
+    "checks": {
+      "bank_match": true,
+      "year_match": true,
+      "document_identity_match": true,
+      "accession_match": true,
+      "sha256_match": true,
+      "provenance_match": true,
+      "passage_authentic": true,
+      "bank_period_match": true,
+      "passages": 6,
+      "source_ids_unique": true,
+      "citations": 2,
+      "resolved_references": 2,
+      "citation_resolution": true,
+      "citations_valid": 2,
+      "topic_hits": 2,
+      "topic_match": true,
+      "displayed_quotes_valid": 2,
+      "displayed_quotes_authentic": true,
+      "unmatched_quotes": 0,
+      "claims_aligned": true,
+      "documentary_pass": true
+    },
+    "partial": false,
+    "success": true,
+    "revisions": 0,
+    "corrected": null,
+    "rejections": [],
+    "failed_attempts": 0,
+    "tool_calls": 1,
+    "mode": "llm_sentence_selection",
+    "group": "documentary",
+    "sequence": 35,
+    "load_before": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 8192,
+      "size_vram": 3118863482
+    },
+    "load_after": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 8192,
+      "size_vram": 3118863482
+    }
+  },
+  "digest": "c1551737061c1de731d973bbda00a9739a894acdbfdbba94b26990c21da7c420"
+}

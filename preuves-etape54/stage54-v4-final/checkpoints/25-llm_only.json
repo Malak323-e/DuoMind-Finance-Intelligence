@@ -1,0 +1,36 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "answer": "I don't have access to real-time data or specific reports from 2021. However, I can provide some general information about liquidity risk and the Financial Stability Board's (FSB) recommendations for managing liquidity risk.\n\nIn 2021, the Financial Stability Board (FSB) published its report on liquidity risk management, which highlighted the importance of effective liquidity risk management in financial markets. The report emphasized the need for financial institutions to maintain sufficient liquidity buffers to absorb potential shocks and maintain financial stability.\n\nThe FSB also recommended that financial institutions implement robust liquidity risk management practices, including:\n\n1. Maint",
+    "model": "llama3.2:3b",
+    "status": "unverified",
+    "tool_calls": 0,
+    "model_calls": 1,
+    "verified_citations": null,
+    "corrected": null,
+    "ms": 1596.16,
+    "mode": "free_generation_unverified",
+    "success": null,
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "protocol": "stage54-v4-final",
+    "case": 25,
+    "group": "documentary",
+    "question": "What does MS report about liquidity risk in 2021?",
+    "strategy": "llm_only",
+    "sequence": 75,
+    "recorded_at_utc": "2026-12-16T21:00:03.738030+00:00",
+    "load_before": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 4096,
+      "size_vram": 2561000078
+    },
+    "load_after": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 4096,
+      "size_vram": 2561000078
+    }
+  },
+  "digest": "a7e67fccd0a7f7addc418ddd599fd97e6ae9680bb0e27f934d90d2d68cdcd11d"
+}

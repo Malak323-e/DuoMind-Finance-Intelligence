@@ -1,0 +1,33 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "clarification_needed",
+    "trace": [],
+    "plan": {
+      "clarification": "Précisez JPMorgan Chase ou Morgan Stanley.",
+      "steps": []
+    },
+    "tool_calls": 0,
+    "model_calls": 0,
+    "reference": [],
+    "numeric_observed": [],
+    "numeric_hits": 0,
+    "numeric_provenance_hits": 0,
+    "numeric_total": 0,
+    "bank_period_match": null,
+    "success": true,
+    "topic_each_bank": null,
+    "research": [],
+    "ms": 1.78,
+    "mode": "clarification",
+    "protocol": "stage54-v4-final",
+    "case": 49,
+    "group": "ambiguity",
+    "question": "Total assets Morgan 2025",
+    "strategy": "assistant_documentary",
+    "sequence": 69,
+    "recorded_at_utc": "2026-12-16T20:59:44.948094+00:00",
+    "load_before": null
+  },
+  "digest": "603ef9e5ead336cb8a0b762b5b893d2381498a701c6f00ee0865cbed8c67e7ee"
+}

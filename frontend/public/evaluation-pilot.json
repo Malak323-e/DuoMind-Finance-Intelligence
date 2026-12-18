@@ -1,0 +1,369 @@
+[
+  {
+    "question": "Compare JPM et BAC en 2025",
+    "strategy": "assistant_documentary",
+    "ms": 197,
+    "status": "completed",
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "JPM",
+        "BAC"
+      ],
+      "intent": "quantitative",
+      "quarters": [],
+      "overview": true,
+      "resolved_question": "Compare JPM et BAC en 2025",
+      "years": [
+        2025
+      ],
+      "metrics": [
+        "total_revenue",
+        "net_income",
+        "eps_diluted",
+        "efficiency_ratio",
+        "roe",
+        "total_assets"
+      ],
+      "topics": [],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Compare JPM et BAC en 2025",
+            "bank": null,
+            "year": null
+          }
+        }
+      ]
+    },
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 184
+      }
+    ],
+    "numeric_exact": null,
+    "tool_calls": 1
+  },
+  {
+    "question": "Total assets JPM 2025",
+    "strategy": "assistant_documentary",
+    "ms": 5,
+    "status": "completed",
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "JPM"
+      ],
+      "intent": "quantitative",
+      "quarters": [],
+      "overview": false,
+      "resolved_question": "Total assets JPM 2025",
+      "years": [
+        2025
+      ],
+      "metrics": [
+        "total_assets"
+      ],
+      "topics": [],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Total assets JPM 2025",
+            "bank": null,
+            "year": null
+          }
+        }
+      ]
+    },
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 2
+      }
+    ],
+    "numeric_exact": true,
+    "tool_calls": 1
+  },
+  {
+    "question": "Que dit le rapport ?",
+    "strategy": "assistant_documentary",
+    "ms": 18,
+    "status": "clarification_needed",
+    "plan": {
+      "clarification": "Quelle banque souhaitez-vous étudier ?",
+      "steps": []
+    },
+    "trace": [],
+    "numeric_exact": null,
+    "tool_calls": 0
+  },
+  {
+    "question": "Compare les actifs et les risques de JPM et BAC au Q2 2025",
+    "strategy": "assistant_documentary",
+    "ms": 334,
+    "status": "partial",
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "JPM",
+        "BAC"
+      ],
+      "intent": "mixed",
+      "quarters": [
+        [
+          2025,
+          2
+        ]
+      ],
+      "overview": false,
+      "resolved_question": "Compare les actifs et les risques de JPM et BAC au Q2 2025",
+      "years": [
+        2025
+      ],
+      "metrics": [
+        "total_assets"
+      ],
+      "topics": [
+        "risk factors"
+      ],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Compare les actifs et les risques de JPM et BAC au Q2 2025",
+            "bank": null,
+            "year": null
+          }
+        },
+        {
+          "tool": "research_quarterly",
+          "selection_reason": "Période 10-Q explicite : recherche documentaire trimestrielle séparée.",
+          "arguments": {
+            "question": "risk factors",
+            "bank": "JPM",
+            "year": 2025,
+            "quarter": 2,
+            "requested_mode": "documentary",
+            "risk_category": null
+          }
+        },
+        {
+          "tool": "research_quarterly",
+          "selection_reason": "Période 10-Q explicite : recherche documentaire trimestrielle séparée.",
+          "arguments": {
+            "question": "risk factors",
+            "bank": "BAC",
+            "year": 2025,
+            "quarter": 2,
+            "requested_mode": "documentary",
+            "risk_category": null
+          }
+        }
+      ]
+    },
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 204
+      },
+      {
+        "tool": "research_quarterly",
+        "status": "completed",
+        "elapsed_ms": 77
+      },
+      {
+        "tool": "research_quarterly",
+        "status": "completed",
+        "elapsed_ms": 50
+      }
+    ],
+    "numeric_exact": null,
+    "tool_calls": 3
+  },
+  {
+    "question": "Risque de crédit BAC Q4 2025",
+    "strategy": "assistant_documentary",
+    "ms": 26,
+    "status": "clarification_needed",
+    "plan": {
+      "clarification": "Pour la recherche 10-Q, précisez un trimestre Q1, Q2 ou Q3 et une année ; Q4 nécessite une recherche 10-K distincte.",
+      "steps": []
+    },
+    "trace": [],
+    "numeric_exact": null,
+    "tool_calls": 0
+  },
+  {
+    "question": "What does JPMorgan report about credit risk in 2025?",
+    "strategy": "rag",
+    "ms": 22,
+    "status": "documentary_retrieval",
+    "answer": "Passages documentaires récupérés, à examiner dans leur contexte :\n\n[SEC:S1] Credit risk management Credit risk is the risk associated with the default or change in credit profile of a client, counterparty or customer.\n\n[SEC:S2] Derivative contracts Derivatives enable clients and counterparties to manage risk, including credit risk and risks arising from fluctuations in interest rates, foreign exchange and equities and commodities prices.\n\n[SEC:S3] JPMorganChase regularly monitors various segments of its credit portfolios to assess potential credit risk concentrations and to obtain additional collateral when deemed necessary and permitted under the Firm’s agreements.",
+    "trace": [
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      }
+    ],
+    "bank_period_match": true,
+    "citation_references": 3,
+    "resolved_references": 3,
+    "verified_citations": null,
+    "fallback": false,
+    "corrected": null,
+    "tool_calls": 1,
+    "model_calls": 0
+  },
+  {
+    "question": "What does JPMorgan report about credit risk in 2025?",
+    "strategy": "llm_only",
+    "ms": 5825,
+    "answer": "I don't have any information about JPMorgan's 2025 report on credit risk. My training data only goes up to 2023, and I don't have the ability to predict the future or access information that has not been publicly released.\n\nHowever, I can suggest some possible sources where you may be able to find information on JPMorgan's 2025 report on credit risk:\n\n1. JPMorgan's official website: You can check JPMorgan's website for press releases and investor presentations that may include information on their 2025 report on credit risk.\n2. Financial",
+    "model": "llama3.2:3b",
+    "status": "unverified",
+    "tool_calls": 0,
+    "model_calls": 1,
+    "verified_citations": null,
+    "corrected": null
+  },
+  {
+    "question": "What does JPMorgan report about credit risk in 2025?",
+    "strategy": "tools_once",
+    "ms": 7875,
+    "status": "extractive_fallback",
+    "answer": "Les affirmations générées n'ont pas passé tous les contrôles. Extraits SEC à consulter, sans synthèse financière vérifiée :\n\n[SEC:S1] Credit risk management Credit risk is the risk associated with the default or change in credit profile of a client, counterparty or customer.\n\n[SEC:S2] Derivative contracts Derivatives enable clients and counterparties to manage risk, including credit risk and risks arising from fluctuations in interest rates, foreign exchange and equities and commodities prices.\n\n[SEC:S3] JPMorganChase regularly monitors various segments of its credit portfolios to assess potential credit risk concentrations and to obtain additional collateral when deemed necessary and permitted under the Firm’s agreements.",
+    "trace": [
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 1
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "rejected",
+        "attempt": 1,
+        "reason": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 1,
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 2,
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          }
+        ]
+      }
+    ],
+    "bank_period_match": true,
+    "citation_references": 3,
+    "resolved_references": 3,
+    "verified_citations": false,
+    "fallback": true,
+    "corrected": null,
+    "tool_calls": 1,
+    "model_calls": 1
+  },
+  {
+    "question": "What does JPMorgan report about credit risk in 2025?",
+    "strategy": "tools_reflection",
+    "ms": 8748,
+    "status": "extractive_fallback",
+    "answer": "Les affirmations générées n'ont pas passé tous les contrôles. Extraits SEC à consulter, sans synthèse financière vérifiée :\n\n[SEC:S1] Credit risk management Credit risk is the risk associated with the default or change in credit profile of a client, counterparty or customer.\n\n[SEC:S2] Derivative contracts Derivatives enable clients and counterparties to manage risk, including credit risk and risks arising from fluctuations in interest rates, foreign exchange and equities and commodities prices.\n\n[SEC:S3] JPMorganChase regularly monitors various segments of its credit portfolios to assess potential credit risk concentrations and to obtain additional collateral when deemed necessary and permitted under the Firm’s agreements.",
+    "trace": [
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 6
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 1
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "rejected",
+        "attempt": 1,
+        "reason": "NO_VERIFIED_CLAIM",
+        "rejected_claims": [
+          {
+            "claim_index": 0,
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 1,
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          },
+          {
+            "claim_index": 2,
+            "reason": "PERIOD_NOT_STATED_IN_CLAIM"
+          }
+        ]
+      },
+      {
+        "agent": "Reflection",
+        "status": "revised_request",
+        "attempt": 2,
+        "feedback_source": "NO_VERIFIED_CLAIM",
+        "action": "request_corrected_claims"
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 2
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "passed",
+        "attempt": 2,
+        "reason": "EVIDENCE_CHECKS_PASSED",
+        "rejected_claims": []
+      },
+      {
+        "agent": "CitationDisplayGuard",
+        "status": "rejected",
+        "discarded": 1
+      }
+    ],
+    "bank_period_match": true,
+    "citation_references": 3,
+    "resolved_references": 3,
+    "verified_citations": false,
+    "fallback": true,
+    "corrected": false,
+    "tool_calls": 1,
+    "model_calls": 2
+  }
+]

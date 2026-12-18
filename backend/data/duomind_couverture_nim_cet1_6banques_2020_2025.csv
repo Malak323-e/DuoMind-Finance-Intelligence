@@ -1,0 +1,73 @@
+﻿bank,year,metric,value_pct,status,source,comment
+JPM,2020,NIM,,A_EXTRAIRE_DEPUIS_10K,JPM_2020_000001961721000236.html,Do not invent a ratio; inspect the filing and its definition
+JPM,2020,CET1,,A_EXTRAIRE_DEPUIS_10K,JPM_2020_000001961721000236.html,Do not invent a ratio; inspect the filing and its definition
+JPM,2021,NIM,,A_EXTRAIRE_DEPUIS_10K,JPM_2021_000001961722000272.html,Do not invent a ratio; inspect the filing and its definition
+JPM,2021,CET1,,A_EXTRAIRE_DEPUIS_10K,JPM_2021_000001961722000272.html,Do not invent a ratio; inspect the filing and its definition
+JPM,2022,NIM,,A_EXTRAIRE_DEPUIS_10K,JPM_2022_000001961723000231.html,Do not invent a ratio; inspect the filing and its definition
+JPM,2022,CET1,,A_EXTRAIRE_DEPUIS_10K,JPM_2022_000001961723000231.html,Do not invent a ratio; inspect the filing and its definition
+JPM,2023,NIM,,A_EXTRAIRE_DEPUIS_10K,JPM_2023_000001961724000225.html,Do not invent a ratio; inspect the filing and its definition
+JPM,2023,CET1,,A_EXTRAIRE_DEPUIS_10K,JPM_2023_000001961724000225.html,Do not invent a ratio; inspect the filing and its definition
+JPM,2024,NIM,2.63,REFERENCE_MANUELLE,regulatory_metrics.py,Numerical value present; check validation class and scope
+JPM,2024,CET1,15.7,REFERENCE_MANUELLE,regulatory_metrics.py,Numerical value present; check validation class and scope
+JPM,2025,NIM,2.5,REFERENCE_MANUELLE,regulatory_metrics.py,Numerical value present; check validation class and scope
+JPM,2025,CET1,14.6,REFERENCE_MANUELLE,regulatory_metrics.py,Numerical value present; check validation class and scope
+BAC,2020,NIM,,A_EXTRAIRE_DEPUIS_10K,BAC_2020_000007085821000023.html,Do not invent a ratio; inspect the filing and its definition
+BAC,2020,CET1,,A_EXTRAIRE_DEPUIS_10K,BAC_2020_000007085821000023.html,Do not invent a ratio; inspect the filing and its definition
+BAC,2021,NIM,,A_EXTRAIRE_DEPUIS_10K,BAC_2021_000007085822000062.html,Do not invent a ratio; inspect the filing and its definition
+BAC,2021,CET1,,A_EXTRAIRE_DEPUIS_10K,BAC_2021_000007085822000062.html,Do not invent a ratio; inspect the filing and its definition
+BAC,2022,NIM,,A_EXTRAIRE_DEPUIS_10K,BAC_2022_000007085823000092.html,Do not invent a ratio; inspect the filing and its definition
+BAC,2022,CET1,,A_EXTRAIRE_DEPUIS_10K,BAC_2022_000007085823000092.html,Do not invent a ratio; inspect the filing and its definition
+BAC,2023,NIM,,A_EXTRAIRE_DEPUIS_10K,BAC_2023_000007085824000122.html,Do not invent a ratio; inspect the filing and its definition
+BAC,2023,CET1,,A_EXTRAIRE_DEPUIS_10K,BAC_2023_000007085824000122.html,Do not invent a ratio; inspect the filing and its definition
+BAC,2024,NIM,1.95,REFERENCE_MANUELLE,regulatory_metrics.py,Numerical value present; check validation class and scope
+BAC,2024,CET1,11.9,REFERENCE_MANUELLE,regulatory_metrics.py,Numerical value present; check validation class and scope
+BAC,2025,NIM,2.01,REFERENCE_MANUELLE,regulatory_metrics.py,Numerical value present; check validation class and scope
+BAC,2025,CET1,11.4,REFERENCE_MANUELLE,regulatory_metrics.py,Numerical value present; check validation class and scope
+WFC,2020,NIM,2.27,PILOTE_REVIEW_REQUIRED,WFC_2020_exhibit13.html,Numerical value present; check validation class and scope
+WFC,2020,CET1,11.59,PILOTE_REVIEW_APPROACH_NOT_PROVEN,WFC_2020_exhibit13.html,Numerical value present; check validation class and scope
+WFC,2021,NIM,2.05,PILOTE_CROSS_CHECKED_TWO_FILINGS,WFC_2021_exhibit13.html,Numerical value present; check validation class and scope
+WFC,2021,CET1,11.35,PILOTE_CROSS_CHECKED_TWO_FILINGS,WFC_2021_exhibit13.html,Numerical value present; check validation class and scope
+WFC,2022,NIM,2.63,PILOTE_CROSS_CHECKED_TWO_FILINGS,WFC_2022_exhibit13.html,Numerical value present; check validation class and scope
+WFC,2022,CET1,10.60,PILOTE_CROSS_CHECKED_TWO_FILINGS,WFC_2022_exhibit13.html,Numerical value present; check validation class and scope
+WFC,2023,NIM,3.06,PILOTE_CROSS_CHECKED_TWO_FILINGS,WFC_2023_exhibit13.html,Numerical value present; check validation class and scope
+WFC,2023,CET1,11.43,PILOTE_CROSS_CHECKED_TWO_FILINGS,WFC_2023_exhibit13.html,Numerical value present; check validation class and scope
+WFC,2024,NIM,2.73,PILOTE_CROSS_CHECKED_TWO_FILINGS,WFC_2024_exhibit13.html,Numerical value present; check validation class and scope
+WFC,2024,CET1,11.07,PILOTE_CROSS_CHECKED_TWO_FILINGS,WFC_2024_exhibit13.html,Numerical value present; check validation class and scope
+WFC,2025,NIM,2.64,PILOTE_PROVISIONAL_ONE_FILING,WFC_2025_exhibit13.html,Numerical value present; check validation class and scope
+WFC,2025,CET1,10.61,PILOTE_PROVISIONAL_ONE_FILING,WFC_2025_exhibit13.html,Numerical value present; check validation class and scope
+C,2020,NIM,2.16,PILOTE_REVIEW_REQUIRED,C_2020_000083100121000042.html,Numerical value present; check validation class and scope
+C,2020,CET1,12.06,PILOTE_REVIEW_REQUIRED,C_2020_000083100121000042.html,Numerical value present; check validation class and scope
+C,2021,NIM,1.99,PILOTE_CROSS_CHECKED_TWO_FILINGS,C_2021_000083100122000036.html,Numerical value present; check validation class and scope
+C,2021,CET1,12.25,PILOTE_CROSS_CHECKED_TWO_FILINGS,C_2021_000083100122000036.html,Numerical value present; check validation class and scope
+C,2022,NIM,2.25,PILOTE_CROSS_CHECKED_TWO_FILINGS,C_2022_000083100123000037.html,Numerical value present; check validation class and scope
+C,2022,CET1,13.03,PILOTE_CROSS_CHECKED_TWO_FILINGS,C_2022_000083100123000037.html,Numerical value present; check validation class and scope
+C,2023,NIM,2.46,PILOTE_CROSS_CHECKED_TWO_FILINGS,C_2023_000083100124000033.html,Numerical value present; check validation class and scope
+C,2023,CET1,13.37,PILOTE_CROSS_CHECKED_TWO_FILINGS,C_2023_000083100124000033.html,Numerical value present; check validation class and scope
+C,2024,NIM,2.40,PILOTE_CROSS_CHECKED_TWO_FILINGS,C_2024_000083100125000067.html,Numerical value present; check validation class and scope
+C,2024,CET1,13.63,PILOTE_CROSS_CHECKED_TWO_FILINGS,C_2024_000083100125000067.html,Numerical value present; check validation class and scope
+C,2025,NIM,2.47,PILOTE_PROVISIONAL_ONE_FILING,C_2025_000083100126000011.html,Numerical value present; check validation class and scope
+C,2025,CET1,13.18,PILOTE_PROVISIONAL_ONE_FILING,C_2025_000083100126000011.html,Numerical value present; check validation class and scope
+GS,2020,NIM,,A_EXTRAIRE_DEPUIS_10K,GS_2020_000119312521049380.html,Do not invent a ratio; inspect the filing and its definition
+GS,2020,CET1,,A_EXTRAIRE_DEPUIS_10K,GS_2020_000119312521049380.html,Do not invent a ratio; inspect the filing and its definition
+GS,2021,NIM,,A_EXTRAIRE_DEPUIS_10K,GS_2021_000119312522052682.html,Do not invent a ratio; inspect the filing and its definition
+GS,2021,CET1,,A_EXTRAIRE_DEPUIS_10K,GS_2021_000119312522052682.html,Do not invent a ratio; inspect the filing and its definition
+GS,2022,NIM,,A_EXTRAIRE_DEPUIS_10K,GS_2022_000088698223000003.html,Do not invent a ratio; inspect the filing and its definition
+GS,2022,CET1,,A_EXTRAIRE_DEPUIS_10K,GS_2022_000088698223000003.html,Do not invent a ratio; inspect the filing and its definition
+GS,2023,NIM,,A_EXTRAIRE_DEPUIS_10K,GS_2023_000088698224000006.html,Do not invent a ratio; inspect the filing and its definition
+GS,2023,CET1,,A_EXTRAIRE_DEPUIS_10K,GS_2023_000088698224000006.html,Do not invent a ratio; inspect the filing and its definition
+GS,2024,NIM,,A_EXTRAIRE_DEPUIS_10K,GS_2024_000088698225000005.html,Do not invent a ratio; inspect the filing and its definition
+GS,2024,CET1,,A_EXTRAIRE_DEPUIS_10K,GS_2024_000088698225000005.html,Do not invent a ratio; inspect the filing and its definition
+GS,2025,NIM,,A_EXTRAIRE_DEPUIS_10K,GS_2025_000088698226000091.html,Do not invent a ratio; inspect the filing and its definition
+GS,2025,CET1,,A_EXTRAIRE_DEPUIS_10K,GS_2025_000088698226000091.html,Do not invent a ratio; inspect the filing and its definition
+MS,2020,NIM,,A_EXTRAIRE_DEPUIS_10K,MS_2020_000089542121000286.html,Do not invent a ratio; inspect the filing and its definition
+MS,2020,CET1,,A_EXTRAIRE_DEPUIS_10K,MS_2020_000089542121000286.html,Do not invent a ratio; inspect the filing and its definition
+MS,2021,NIM,,A_EXTRAIRE_DEPUIS_10K,MS_2021_000089542122000400.html,Do not invent a ratio; inspect the filing and its definition
+MS,2021,CET1,,A_EXTRAIRE_DEPUIS_10K,MS_2021_000089542122000400.html,Do not invent a ratio; inspect the filing and its definition
+MS,2022,NIM,,A_EXTRAIRE_DEPUIS_10K,MS_2022_000089542123000284.html,Do not invent a ratio; inspect the filing and its definition
+MS,2022,CET1,,A_EXTRAIRE_DEPUIS_10K,MS_2022_000089542123000284.html,Do not invent a ratio; inspect the filing and its definition
+MS,2023,NIM,,A_EXTRAIRE_DEPUIS_10K,MS_2023_000089542124000300.html,Do not invent a ratio; inspect the filing and its definition
+MS,2023,CET1,,A_EXTRAIRE_DEPUIS_10K,MS_2023_000089542124000300.html,Do not invent a ratio; inspect the filing and its definition
+MS,2024,NIM,,A_EXTRAIRE_DEPUIS_10K,MS_2024_000089542125000304.html,Do not invent a ratio; inspect the filing and its definition
+MS,2024,CET1,,A_EXTRAIRE_DEPUIS_10K,MS_2024_000089542125000304.html,Do not invent a ratio; inspect the filing and its definition
+MS,2025,NIM,,A_EXTRAIRE_DEPUIS_10K,MS_2025_000089542126000086.html,Do not invent a ratio; inspect the filing and its definition
+MS,2025,CET1,,A_EXTRAIRE_DEPUIS_10K,MS_2025_000089542126000086.html,Do not invent a ratio; inspect the filing and its definition

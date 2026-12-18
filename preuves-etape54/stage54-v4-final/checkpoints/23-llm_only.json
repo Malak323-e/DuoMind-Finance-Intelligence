@@ -1,0 +1,36 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "answer": "I don't have information on what GS (Goldman Sachs) reports about market risk in 2023. My training data only goes up to 2022, and I don't have real-time access to current market data or reports.\n\nHowever, I can suggest some possible sources where you may be able to find information on market risk reports from Goldman Sachs in 2023:\n\n1. Goldman Sachs' official website: You can check Goldman Sachs' website for their latest market risk reports, research, and analysis.\n2. Financial news websites: Websites like Bloomberg, Reuters, and CNBC often publish market",
+    "model": "llama3.2:3b",
+    "status": "unverified",
+    "tool_calls": 0,
+    "model_calls": 1,
+    "verified_citations": null,
+    "corrected": null,
+    "ms": 1527.15,
+    "mode": "free_generation_unverified",
+    "success": null,
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "protocol": "stage54-v4-final",
+    "case": 23,
+    "group": "documentary",
+    "question": "What does GS report about market risk in 2023?",
+    "strategy": "llm_only",
+    "sequence": 73,
+    "recorded_at_utc": "2026-12-16T21:00:00.557047+00:00",
+    "load_before": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 4096,
+      "size_vram": 2561000078
+    },
+    "load_after": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 4096,
+      "size_vram": 2561000078
+    }
+  },
+  "digest": "65b4ca7e2d08b2a38c60e2748445b8e10cea461fe5d06a44805b020ea486f0d7"
+}

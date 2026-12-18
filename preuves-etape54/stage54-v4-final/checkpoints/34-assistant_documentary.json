@@ -1,0 +1,501 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "completed",
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 142
+      },
+      {
+        "tool": "research_documentary",
+        "status": "completed",
+        "elapsed_ms": 37
+      },
+      {
+        "tool": "research_documentary",
+        "status": "completed",
+        "elapsed_ms": 33
+      }
+    ],
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "JPM",
+        "C"
+      ],
+      "intent": "mixed",
+      "quarters": [],
+      "overview": false,
+      "comparison": true,
+      "resolved_question": "Compare total assets and credit risk of JPM and C in 2020",
+      "years": [
+        2020
+      ],
+      "metrics": [
+        "total_assets"
+      ],
+      "topics": [
+        "credit risk"
+      ],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Compare total assets and credit risk of JPM and C in 2020",
+            "bank": null,
+            "year": null
+          }
+        },
+        {
+          "tool": "research_documentary",
+          "selection_reason": "Mode demandé explicitement par l'utilisateur.",
+          "arguments": {
+            "question": "credit risk",
+            "bank": "JPM",
+            "year": 2020
+          }
+        },
+        {
+          "tool": "research_documentary",
+          "selection_reason": "Mode demandé explicitement par l'utilisateur.",
+          "arguments": {
+            "question": "credit risk",
+            "bank": "C",
+            "year": 2020
+          }
+        }
+      ]
+    },
+    "tool_calls": 3,
+    "model_calls": 0,
+    "reference": [
+      {
+        "bank": "JPM",
+        "year": 2020,
+        "metric": "total_assets",
+        "usd": "3386071000000",
+        "fact": "id3VybDovL2RvY3MudjEvZG9jOmQ0OTFjM2YzNDAxODQ3MDZiYmVhNzE2ZjgxOTU5YWZhL3NlYzpkNDkxYzNmMzQwMTg0NzA2YmJlYTcxNmY4MTk1OWFmYV8zMDcvZnJhZzo2MjUyNmMxODU1ZTk0NmEyOGQwZTcyZDJiNzQ1MWI5ZC90YWJsZToyZDViYjI5NDJiODg0MTRiYjg1ZmEyOTZmYzJjYjE5Zi90YWJsZXJhbmdlOjJkNWJiMjk0MmI4ODQxNGJiODVmYTI5NmZjMmNiMTlmXzE4LTEtMS0xLTA_41451b75-2b52-44ab-982a-406e83587da8",
+        "context_id": "i5a2b4c9bdec2485583a827b102c8b825_I20201231",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "id3VybDovL2RvY3MudjEvZG9jOmQ0OTFjM2YzNDAxODQ3MDZiYmVhNzE2ZjgxOTU5YWZhL3NlYzpkNDkxYzNmMzQwMTg0NzA2YmJlYTcxNmY4MTk1OWFmYV8zMDcvZnJhZzo2MjUyNmMxODU1ZTk0NmEyOGQwZTcyZDJiNzQ1MWI5ZC90YWJsZToyZDViYjI5NDJiODg0MTRiYjg1ZmEyOTZmYzJjYjE5Zi90YWJsZXJhbmdlOjJkNWJiMjk0MmI4ODQxNGJiODVmYTI5NmZjMmNiMTlmXzE4LTEtMS0xLTA_41451b75-2b52-44ab-982a-406e83587da8",
+            "context_id": "i5a2b4c9bdec2485583a827b102c8b825_I20201231",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "id3VybDovL2RvY3MudjEvZG9jOmQ0OTFjM2YzNDAxODQ3MDZiYmVhNzE2ZjgxOTU5YWZhL3NlYzpkNDkxYzNmMzQwMTg0NzA2YmJlYTcxNmY4MTk1OWFmYV81MDUvZnJhZzo2MDk3NjE2MmNhZDQ0Y2QzOGIwMTE3NGQwZjAwM2ZkMi90YWJsZTo1OTgwNjQ1NDZlM2Y0OWMwOTQ0MGUyNmEyMmQyODhjMC90YWJsZXJhbmdlOjU5ODA2NDU0NmUzZjQ5YzA5NDQwZTI2YTIyZDI4OGMwXzctMTAtMS0xLTA_df422dae-01e5-4353-9136-0677397c5243",
+            "context_id": "i5a2b4c9bdec2485583a827b102c8b825_I20201231",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "id3VybDovL2RvY3MudjEvZG9jOmQ0OTFjM2YzNDAxODQ3MDZiYmVhNzE2ZjgxOTU5YWZhL3NlYzpkNDkxYzNmMzQwMTg0NzA2YmJlYTcxNmY4MTk1OWFmYV81MTEvZnJhZzpmM2NmOTdiYzg5ODQ0MTk1OTNlMGJlNTBjMWI0ZjhkMS90YWJsZTpmNDhjNjc2ZTgyMGU0OTQ2OTM0YTZhMzZjMjc5MmRmYS90YWJsZXJhbmdlOmY0OGM2NzZlODIwZTQ5NDY5MzRhNmEzNmMyNzkyZGZhXzEyLTExLTEtMS0w_2f849ac6-6c8d-4c67-bdcf-7b718d858846",
+            "context_id": "i5a2b4c9bdec2485583a827b102c8b825_I20201231",
+            "decimals": "-6"
+          }
+        ],
+        "document": "JPM_2020_000001961721000236.html",
+        "sha256": "6955a00bb8c178c5d856d6a036443c9b9c1fbb7c6907ac0bfc5490f0226d145b"
+      },
+      {
+        "bank": "C",
+        "year": 2020,
+        "metric": "total_assets",
+        "usd": "2260090000000",
+        "fact": "id3VybDovL2RvY3MudjEvZG9jOjlhZjY5YmMxODY0ZDQ1NDM5M2QxNTEwYjNiMmU5MGIxL3NlYzo5YWY2OWJjMTg2NGQ0NTQzOTNkMTUxMGIzYjJlOTBiMV8xNjkvZnJhZzo3ZWQzMWM5NDU0ODQ0OWVhYmFlMTc2MzU5MmYyMjkyYy90YWJsZTpiNGYxNjJmMzI2MjA0NDgxYmNlNTVlMDkyNWVkM2ZmZS90YWJsZXJhbmdlOmI0ZjE2MmYzMjYyMDQ0ODFiY2U1NWUwOTI1ZWQzZmZlXzIzLTEtMS0xLTA_1416cb06-4ccd-4778-8b50-cdaa36f34153",
+        "context_id": "i49c4862cb1eb4eefb1bfd2fabcb5ef9b_I20201231",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "id3VybDovL2RvY3MudjEvZG9jOjlhZjY5YmMxODY0ZDQ1NDM5M2QxNTEwYjNiMmU5MGIxL3NlYzo5YWY2OWJjMTg2NGQ0NTQzOTNkMTUxMGIzYjJlOTBiMV8xNjkvZnJhZzo3ZWQzMWM5NDU0ODQ0OWVhYmFlMTc2MzU5MmYyMjkyYy90YWJsZTpiNGYxNjJmMzI2MjA0NDgxYmNlNTVlMDkyNWVkM2ZmZS90YWJsZXJhbmdlOmI0ZjE2MmYzMjYyMDQ0ODFiY2U1NWUwOTI1ZWQzZmZlXzIzLTEtMS0xLTA_1416cb06-4ccd-4778-8b50-cdaa36f34153",
+            "context_id": "i49c4862cb1eb4eefb1bfd2fabcb5ef9b_I20201231",
+            "decimals": "-6"
+          },
+          {
+            "fact_id": "id3VybDovL2RvY3MudjEvZG9jOjlhZjY5YmMxODY0ZDQ1NDM5M2QxNTEwYjNiMmU5MGIxL3NlYzo5YWY2OWJjMTg2NGQ0NTQzOTNkMTUxMGIzYjJlOTBiMV8zNTUvZnJhZzpjNjk3YTliZGE4YTQ0ZjM4ODQ4YzQwY2NkMjJlZjg3MC90YWJsZTo5ZjU1MzM3Zjc4ZjI0N2Y4YjI0NjcxNmEwNDEyYjE3Zi90YWJsZXJhbmdlOjlmNTUzMzdmNzhmMjQ3ZjhiMjQ2NzE2YTA0MTJiMTdmXzIwLTUtMS0xLTA_1a3fd67b-b57c-4da1-a3ca-a158c78485f6",
+            "context_id": "i49c4862cb1eb4eefb1bfd2fabcb5ef9b_I20201231",
+            "decimals": "-6"
+          }
+        ],
+        "document": "C_2020_000083100121000042.html",
+        "sha256": "635abb3d93685c2ae6769fec05453fca4f7c0eec6994ff136917eb9ab0f40273"
+      }
+    ],
+    "numeric_observed": [
+      {
+        "id": "E1",
+        "ticker": "JPM",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2020",
+        "period_start": null,
+        "period_end": "2020-12-31",
+        "value": "3386071000000",
+        "display": "3 386,07 Md$",
+        "display_exact": "3 386 071 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [
+          "Valeur retraitée dans le rapport FY2021 : 3,384,757,000,000 (publiée initialement : 3,386,071,000,000). La valeur du rapport d'origine est utilisée."
+        ],
+        "concept": "us-gaap:Assets",
+        "document": "JPM_2020_000001961721000236.html",
+        "doc_type": "10-K",
+        "accession_number": "0000019617-21-000236",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961721000236/jpm-20201231.htm",
+        "sha256": "6955a00bb8c178c5d856d6a036443c9b9c1fbb7c6907ac0bfc5490f0226d145b",
+        "fact_id": "id3VybDovL2RvY3MudjEvZG9jOmQ0OTFjM2YzNDAxODQ3MDZiYmVhNzE2ZjgxOTU5YWZhL3NlYzpkNDkxYzNmMzQwMTg0NzA2YmJlYTcxNmY4MTk1OWFmYV8zMDcvZnJhZzo2MjUyNmMxODU1ZTk0NmEyOGQwZTcyZDJiNzQ1MWI5ZC90YWJsZToyZDViYjI5NDJiODg0MTRiYjg1ZmEyOTZmYzJjYjE5Zi90YWJsZXJhbmdlOjJkNWJiMjk0MmI4ODQxNGJiODVmYTI5NmZjMmNiMTlmXzE4LTEtMS0xLTA_41451b75-2b52-44ab-982a-406e83587da8",
+        "context_id": "i5a2b4c9bdec2485583a827b102c8b825_I20201231",
+        "decimals": "-6",
+        "form": "10-K"
+      },
+      {
+        "id": "E2",
+        "ticker": "C",
+        "metric": "total_assets",
+        "metric_label": "Total des actifs",
+        "period": "FY2020",
+        "period_start": null,
+        "period_end": "2020-12-31",
+        "value": "2260090000000",
+        "display": "2 260,09 Md$",
+        "display_exact": "2 260 090 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Assets",
+        "document": "C_2020_000083100121000042.html",
+        "doc_type": "10-K",
+        "accession_number": "0000831001-21-000042",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100121000042/c-20201231.htm",
+        "sha256": "635abb3d93685c2ae6769fec05453fca4f7c0eec6994ff136917eb9ab0f40273",
+        "fact_id": "id3VybDovL2RvY3MudjEvZG9jOjlhZjY5YmMxODY0ZDQ1NDM5M2QxNTEwYjNiMmU5MGIxL3NlYzo5YWY2OWJjMTg2NGQ0NTQzOTNkMTUxMGIzYjJlOTBiMV8xNjkvZnJhZzo3ZWQzMWM5NDU0ODQ0OWVhYmFlMTc2MzU5MmYyMjkyYy90YWJsZTpiNGYxNjJmMzI2MjA0NDgxYmNlNTVlMDkyNWVkM2ZmZS90YWJsZXJhbmdlOmI0ZjE2MmYzMjYyMDQ0ODFiY2U1NWUwOTI1ZWQzZmZlXzIzLTEtMS0xLTA_1416cb06-4ccd-4778-8b50-cdaa36f34153",
+        "context_id": "i49c4862cb1eb4eefb1bfd2fabcb5ef9b_I20201231",
+        "decimals": "-6",
+        "form": "10-K"
+      }
+    ],
+    "numeric_hits": 2,
+    "numeric_provenance_hits": 2,
+    "numeric_total": 2,
+    "bank_period_match": true,
+    "success": true,
+    "topic_each_bank": true,
+    "research": [
+      {
+        "bank": "JPM",
+        "result": {
+          "plan": {
+            "task": "SEC_DOCUMENT_RESEARCH",
+            "bank": "JPM",
+            "year": 2020,
+            "requires_sources": true,
+            "allow_estimates": false,
+            "rank_complete_passages": true
+          },
+          "sources": [
+            {
+              "source_id": "S1",
+              "bank": "JPM",
+              "year": 2020,
+              "document": "JPM_2020_000001961721000236.html",
+              "accession_number": "0000019617-21-000236",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961721000236/jpm-20201231.htm",
+              "sha256": "6955a00bb8c178c5d856d6a036443c9b9c1fbb7c6907ac0bfc5490f0226d145b",
+              "doc_type": "10-K",
+              "chunk_id": 1072,
+              "excerpt": "risk policy framework • Monitoring, measuring and managing credit risk across all portfolio segments, including transaction and exposure approval • Setting industry and geographic concentration limits, as appropriate, and establishing underwriting guidelines • Assigning and managing credit authorities in connection with the approval of credit exposure • Managing criticized exposures and delinquent loans and • Estimating credit losses and ensuring appropriate credit risk-based capital management Risk identification and measurement The Credit Risk Management function monitors, measures, manages and limits credit risk across the Firm’s businesses. To measure credit risk, the Firm employs several methodologies for estimating the likelihood of obligor or counterparty default. Methodologies for measuring credit risk vary depending on several factors, including type of asset (e.g., consumer versus wholesale), risk measurement parameters (e.g., delinquency status and borrower’s credit score versus wholesale risk-rating) and risk management and collection processes (e.g., retail collection center versus centrally managed workout groups). Credit risk measurement is based on the probability of default of an obligor or counterparty, the loss severity given a default event and the exposure at default. Based on these factors and the methodology and estimates described in Note 13 and Note 10, the Firm estimates credit losses for its exposures. The allowance for loan losses reflects credit losses related to the consumer and wholesale held-for-investment loan portfolios, the allowance for lending-related commitments reflects credit losses related to the Firm’s lending-related",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S2",
+              "bank": "JPM",
+              "year": 2020,
+              "document": "JPM_2020_000001961721000236.html",
+              "accession_number": "0000019617-21-000236",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961721000236/jpm-20201231.htm",
+              "sha256": "6955a00bb8c178c5d856d6a036443c9b9c1fbb7c6907ac0bfc5490f0226d145b",
+              "doc_type": "10-K",
+              "chunk_id": 837,
+              "excerpt": "’s financial instruments which may have an adverse effect on JPMorgan Chase’s results of operations. JPMorgan Chase’s risk management and monitoring processes, including its stress testing framework, seek to quantify and control JPMorgan Chase’s exposure to more extreme market moves. However, JPMorgan Chase’s hedging and other risk management strategies may not be effective, and it could incur significant losses, if extreme market events were to occur. 16 Credit JPMorgan Chase can be negatively affected by adverse changes in the financial condition of clients, counterparties, custodians and CCPs. JPMorgan Chase routinely executes transactions with clients and counterparties such as corporations, financial institutions, asset managers, hedge funds, exchanges and government entities within and outside the U.S. Many of these transactions expose JPMorgan Chase to the credit risk of its clients and counterparties, and can involve JPMorgan Chase in disputes and litigation if a client or counterparty defaults. JPMorgan Chase can also be subject to losses or liability where a financial institution that it has appointed to provide custodial services for client assets or funds becomes insolvent as a result of fraud or the failure to abide by existing laws and obligations, including under the EU Alternative Investment Fund Managers Directive. A default by, or the financial or operational failure of, a CCP through which JPMorgan Chase executes contracts would require JPMorgan Chase to replace those contracts, thereby increasing its operational costs and potentially resulting in losses. JPMorgan Chase can also be exposed to losses if a member of a CCP in which JPMorgan Chase is also",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S3",
+              "bank": "JPM",
+              "year": 2020,
+              "document": "JPM_2020_000001961721000236.html",
+              "accession_number": "0000019617-21-000236",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961721000236/jpm-20201231.htm",
+              "sha256": "6955a00bb8c178c5d856d6a036443c9b9c1fbb7c6907ac0bfc5490f0226d145b",
+              "doc_type": "10-K",
+              "chunk_id": 1071,
+              "excerpt": "rgan Chase & Co./2020 Form 10-K 109 Management’s discussion and analysis CREDIT AND INVESTMENT RISK MANAGEMENT Credit and investment risk is the risk associated with the default or change in credit profile of a client, counterparty or customer; or loss of principal or a reduction in expected returns on investments, including consumer credit risk, wholesale credit risk, and investment portfolio risk. Credit risk management Credit risk is the risk associated with the default or change in credit profile of a client, counterparty or customer. The Firm provides credit to a variety of customers, ranging from large corporate and institutional clients to individual consumers and small businesses. In its consumer businesses, the Firm is exposed to credit risk primarily through its home lending, credit card, auto, and business banking businesses. In its wholesale businesses, the Firm is exposed to credit risk through its underwriting, lending, market-making, and hedging activities with and for clients and counterparties, as well as through its operating services activities (such as cash management and clearing activities), and securities financing activities. The Firm is also exposed to credit risk through its investment securities portfolio and cash placed with banks. Credit Risk Management monitors, measures and manages credit risk throughout the Firm and defines credit risk policies and procedures. The Firm’s credit risk management governance includes the following activities: • Maintaining a credit risk policy framework • Monitoring, measuring and managing credit risk across all portfolio segments, including transaction and exposure approval • Setting industry and geographic",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S4",
+              "bank": "JPM",
+              "year": 2020,
+              "document": "JPM_2020_000001961721000236.html",
+              "accession_number": "0000019617-21-000236",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961721000236/jpm-20201231.htm",
+              "sha256": "6955a00bb8c178c5d856d6a036443c9b9c1fbb7c6907ac0bfc5490f0226d145b",
+              "doc_type": "10-K",
+              "chunk_id": 1299,
+              "excerpt": "Chase makes markets in derivatives for clients and also uses derivatives to hedge or manage its own risk exposures. Predominantly all of the Firm’s derivatives are entered into for market-making or risk management purposes. Market-making derivatives The majority of the Firm’s derivatives are entered into for market-making purposes. Clients use derivatives to mitigate or modify interest rate, credit, foreign exchange, equity and commodity risks. The Firm actively manages the risks from its exposure to these derivatives by entering into other derivative contracts or by purchasing or selling other financial instruments that partially or fully offset the exposure from client derivatives. Risk management derivatives The Firm manages certain market and credit risk exposures using derivative instruments, including derivatives in hedge accounting relationships and other derivatives that are used to manage risks associated with specified assets and liabilities. The Firm generally uses interest rate derivatives to manage the risk associated with changes in interest rates. Fixed-rate assets and liabilities appreciate or depreciate in market value as interest rates change. Similarly, interest income and expense increase or decrease as a result of variable-rate assets and liabilities resetting to current market rates, and as a result of the repayment and subsequent origination or issuance of fixed-rate assets and liabilities at current market rates. Gains and losses on the derivative instruments related to these assets and liabilities are expected to substantially offset this variability. Foreign currency derivatives are used to manage the foreign exchange risk associated with",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S5",
+              "bank": "JPM",
+              "year": 2020,
+              "document": "JPM_2020_000001961721000236.html",
+              "accession_number": "0000019617-21-000236",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961721000236/jpm-20201231.htm",
+              "sha256": "6955a00bb8c178c5d856d6a036443c9b9c1fbb7c6907ac0bfc5490f0226d145b",
+              "doc_type": "10-K",
+              "chunk_id": 1074,
+              "excerpt": "d country- specific stress scenarios, as necessary. The Firm uses stress testing to inform decisions on setting risk appetite both at a Firm and LOB level, as well as to assess the impact of stress on individual counterparties. 110 JPMorgan Chase & Co./2020 Form 10-K Risk monitoring and management The Firm has developed policies and practices that are designed to preserve the independence and integrity of the approval and decision-making process of extending credit to ensure credit risks are assessed accurately, approved properly, monitored regularly and managed actively at both the transaction and portfolio levels. The policy framework establishes credit approval authorities, concentration limits, risk-rating methodologies, portfolio review parameters and guidelines for management of distressed exposures. In addition, certain models, assumptions and inputs used in evaluating and monitoring credit risk are independently validated by groups that are separate from the LOBs. Consumer credit risk is monitored for delinquency and other trends, including any concentrations at the portfolio level, as certain of these trends can be modified through changes in underwriting policies and portfolio guidelines. Consumer Risk Management evaluates delinquency and other trends against business expectations, current and forecasted economic conditions, and industry benchmarks. Historical and forecasted economic performance and trends are incorporated into the modeling of estimated consumer credit losses and are part of the monitoring of the credit risk profile of the portfolio. Wholesale credit risk is monitored regularly at an aggregate portfolio, industry, and individual client and",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S6",
+              "bank": "JPM",
+              "year": 2020,
+              "document": "JPM_2020_000001961721000236.html",
+              "accession_number": "0000019617-21-000236",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961721000236/jpm-20201231.htm",
+              "sha256": "6955a00bb8c178c5d856d6a036443c9b9c1fbb7c6907ac0bfc5490f0226d145b",
+              "doc_type": "10-K",
+              "chunk_id": 1075,
+              "excerpt": "are part of the monitoring of the credit risk profile of the portfolio. Wholesale credit risk is monitored regularly at an aggregate portfolio, industry, and individual client and counterparty level with established concentration limits that are reviewed and revised periodically as deemed appropriate by management. Industry and counterparty limits, as measured in terms of exposure and economic risk appetite, are subject to stress-based loss constraints. Wrong-way risk is the risk that exposure to a counterparty is positively correlated with the impact of a default by the same counterparty, which could cause exposure to increase at the same time as the counterparty’s capacity to meet its obligations is decreasing. Management of the Firm’s wholesale credit risk exposure is accomplished through a number of means, including: • Loan underwriting and credit approval process • Loan syndications and participations • Loan sales and securitizations • Credit derivatives • Master netting agreements, and • Collateral and other risk-reduction techniques In addition to Credit Risk Management, an independent Credit Review function is responsible for: • I ndependently validating or changing the risk grades assigned to exposures in the Firm’s wholesale credit portfolio, and assessing the timeliness of risk grade changes initiated by responsible business units; and • Evaluating the effectiveness of business units’ credit management processes, including the adequacy of credit analyses and risk grading/LGD rationales, proper monitoring and management of credit exposures, and compliance with applicable grading policies and underwriting guidelines. Refer to Note 12 for further discussion of",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            }
+          ],
+          "agent_trace": [
+            {
+              "agent": "PlannerAgent",
+              "status": "done"
+            },
+            {
+              "agent": "RetrievalAgent",
+              "status": "done",
+              "retrieved": 6
+            }
+          ],
+          "execution_mode": "documentary",
+          "warning": "Recherche documentaire sans LLM ni vérification d'affirmation ; les extraits peuvent être incomplets. La correspondance textuelle ne garantit pas leur pertinence sémantique.",
+          "llm_error": null,
+          "status": "documentary_retrieval",
+          "answer": "Passages documentaires récupérés, à examiner dans leur contexte :\n\n[SEC:S1] Credit risk measurement is based on the probability of default of an obligor or counterparty, the loss severity given a default event and the exposure at default.\n\n[SEC:S2] Many of these transactions expose JPMorgan Chase to the credit risk of its clients and counterparties, and can involve JPMorgan Chase in disputes and litigation if a client or counterparty defaults.\n\n[SEC:S3] In its wholesale businesses, the Firm is exposed to credit risk through its underwriting, lending, market-making, and hedging activities with and for clients and counterparties, as well as through its operating services activities (such as cash management and clearing activities), and securities financing activities.",
+          "claims": [],
+          "verification": {
+            "passed": null,
+            "reason": "NO_CLAIMS_TO_VERIFY"
+          }
+        },
+        "checks": {
+          "bank_match": true,
+          "year_match": true,
+          "document_identity_match": true,
+          "accession_match": true,
+          "sha256_match": true,
+          "provenance_match": true,
+          "passage_authentic": true,
+          "bank_period_match": true,
+          "passages": 6,
+          "source_ids_unique": true,
+          "citations": 3,
+          "resolved_references": 3,
+          "citation_resolution": true,
+          "citations_valid": 3,
+          "topic_hits": 3,
+          "topic_match": true,
+          "displayed_quotes_valid": 3,
+          "displayed_quotes_authentic": true,
+          "unmatched_quotes": 0,
+          "claims_aligned": true,
+          "documentary_pass": true
+        }
+      },
+      {
+        "bank": "C",
+        "result": {
+          "plan": {
+            "task": "SEC_DOCUMENT_RESEARCH",
+            "bank": "C",
+            "year": 2020,
+            "requires_sources": true,
+            "allow_estimates": false,
+            "rank_complete_passages": true
+          },
+          "sources": [
+            {
+              "source_id": "S1",
+              "bank": "C",
+              "year": 2020,
+              "document": "C_2020_000083100121000042.html",
+              "accession_number": "0000831001-21-000042",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100121000042/c-20201231.htm",
+              "sha256": "635abb3d93685c2ae6769fec05453fca4f7c0eec6994ff136917eb9ab0f40273",
+              "doc_type": "10-K",
+              "chunk_id": 11868,
+              "excerpt": "g; • capital markets derivative transactions; • structured finance; and • securities financing transactions (repurchase and reverse repurchase agreements, and securities loaned and borrowed). Credit risk also arises from clearing and settlement activities, when Citi transfers an asset in advance of receiving its counter-value or advances funds to settle a transaction on behalf of a client. Concentration risk, within credit risk, is the risk associated with having credit exposure concentrated within a specific client, industry, region or other category. Credit risk is one of the most significant risks Citi faces as an institution. For additional information, see “Risk Factors—Credit Risk” above. As a result, Citi has a well-established framework in place for managing credit risk across all businesses. This includes a defined risk appetite, credit limits and credit policies, both at the business level as well as at the Company-wide level. Citi’s credit risk management also includes processes and policies with respect to problem recognition, including “watch lists,” portfolio reviews, stress tests, updated risk ratings and classification triggers. With respect to Citi’s clearing and settlement activities, intraday client usage of clearing lines is monitored against limits, as well as against usage patterns with settlement activity monitored daily and intraday for select products. To the extent that a problem develops, Citi typically moves the client to a secured (collateralized) operating model. Generally, Citi’s intraday clearing and settlement lines are uncommitted and cancelable at any time. To manage concentration of risk within credit risk, Citi has in place a",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S2",
+              "bank": "C",
+              "year": 2020,
+              "document": "C_2020_000083100121000042.html",
+              "accession_number": "0000831001-21-000042",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100121000042/c-20201231.htm",
+              "sha256": "635abb3d93685c2ae6769fec05453fca4f7c0eec6994ff136917eb9ab0f40273",
+              "doc_type": "10-K",
+              "chunk_id": 11840,
+              "excerpt": "nd reporting standards risk factors above. For additional information on Citi’s ACL, see “Significant Accounting Policies and Significant Estimates” below and Notes 1 and 15 to the Consolidated Financial Statements. For additional information on Citi’s credit and country risk, see each respective business’s results of operations above and “Managing Global Risk—Credit Risk” and “Managing Global Risk—Strategic Risk—Country Risk” below and Notes 14 and 15 to the Consolidated Financial Statements. Concentrations of risk, particularly credit and market risks, can also increase Citi’s risk of significant losses. As of year-end 2020, Citi’s most significant concentration of credit risk was with the U.S. government and its agencies, which primarily results from trading assets and investments issued by the U.S. government and its agencies (for additional information, including concentrations of credit risk to other public sector entities, see Note 23 to the Consolidated Financial Statements). In addition, Citi routinely executes a high volume of securities, trading, derivative and foreign exchange transactions with non-U.S. sovereigns and with counterparties in the financial services industry, including banks, insurance companies, investment banks, governments, central banks and other financial institutions. Moreover, Citi has indemnification obligations in connection with various transactions that expose it to concentrations of risk, including credit risk from hedging or reinsurance arrangements related to those obligations (for additional information about these exposures, see Note 26 to the Consolidated Financial Statements). A rapid deterioration of a large borrower or other",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S3",
+              "bank": "C",
+              "year": 2020,
+              "document": "C_2020_000083100121000042.html",
+              "accession_number": "0000831001-21-000042",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100121000042/c-20201231.htm",
+              "sha256": "635abb3d93685c2ae6769fec05453fca4f7c0eec6994ff136917eb9ab0f40273",
+              "doc_type": "10-K",
+              "chunk_id": 11869,
+              "excerpt": "model. Generally, Citi’s intraday clearing and settlement lines are uncommitted and cancelable at any time. To manage concentration of risk within credit risk, Citi has in place a framework consisting of industry limits, an idiosyncratic framework consisting of single name concentrations for each business and across Citigroup and a specialized framework consisting of product limits. Credit exposures are generally reported in notional terms for accrual loans, reflecting the value at which the loans as well as other off-balance sheet commitments are carried on the Consolidated Balance Sheet. Credit exposure arising from capital markets activities is generally expressed as the current mark-to-market, net of margin, reflecting the net value owed to Citi by a given counterparty. The credit risk associated with these credit exposures is a function of the idiosyncratic creditworthiness of the obligor, as well as the terms and conditions of the specific obligation. Citi assesses the credit risk associated with its credit exposures on a regular basis through its ACL process (see “Significant Accounting Policies and Significant Estimates—Allowance for Credit Losses” below and Notes 1 and 15 to the 68 Consolidated Financial Statements), as well as through regular stress testing at the company, business, geography and product levels. These stress-testing processes typically estimate potential incremental credit costs that would occur as a result of either downgrades in the credit quality or defaults of the obligors or counterparties. For additional information on Citi’s credit risk management, see Note 14 to the Consolidated Financial Statements. CONSUMER CREDIT Citi provides",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S4",
+              "bank": "C",
+              "year": 2020,
+              "document": "C_2020_000083100121000042.html",
+              "accession_number": "0000831001-21-000042",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100121000042/c-20201231.htm",
+              "sha256": "635abb3d93685c2ae6769fec05453fca4f7c0eec6994ff136917eb9ab0f40273",
+              "doc_type": "10-K",
+              "chunk_id": 11838,
+              "excerpt": "eficient or ineffective. Such deficiencies or ineffectiveness could also result in inaccurate financial, regulatory or risk reporting. Moreover, Citi’s Basel III regulatory capital models, including its credit, market and operational risk models, currently remain subject to ongoing regulatory review and approval, which may result in refinements, modifications or enhancements (required or otherwise) to these models. Modifications or requirements resulting from these ongoing reviews, as well as any future changes or guidance provided by the U.S. banking agencies regarding the regulatory capital framework applicable to Citi, have resulted in, and could continue to result in, significant changes to Citi’s risk-weighted assets. These changes can negatively impact Citi’s capital ratios and its ability to achieve its regulatory capital requirements. CREDIT RISKS Credit Risk and Concentrations of Risk Can Increase the Potential for Citi to Incur Significant Losses. Credit risk primarily arises from Citi’s lending and other businesses in both GCB and ICG . Citi has credit exposures to consumer, corporate and public sector borrowers and other counterparties in the U.S. and various countries and jurisdictions globally, including end-of-period consumer loans of $289 billion and end-of-period corporate loans of $387 billion at year-end 2020. A default by a borrower or other counterparty, or a decline in the credit quality or value of any underlying collateral, exposes Citi to credit risk. Despite Citi’s target client strategy, various pandemic-related, macroeconomic, geopolitical and other factors, among other things, can increase Citi’s credit risk and credit costs (for additional",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S5",
+              "bank": "C",
+              "year": 2020,
+              "document": "C_2020_000083100121000042.html",
+              "accession_number": "0000831001-21-000042",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100121000042/c-20201231.htm",
+              "sha256": "635abb3d93685c2ae6769fec05453fca4f7c0eec6994ff136917eb9ab0f40273",
+              "doc_type": "10-K",
+              "chunk_id": 12071,
+              "excerpt": "n or issuance date. Citi classifies HTM beneficial interests rated AA- and lower obtained at origination from certain securitization transactions as PCD when there is a significant difference (i.e., 10% or greater) between contractual cash flows, adjusted for prepayments, and expected cash flows at the date of recognition. Reserve Estimates and Policies Management provides reserves for an estimate of lifetime ECLs in the funded loan portfolio on the Consolidated Balance Sheet in the form of an ACL. These reserves are established in accordance with Citigroup’s credit reserve policies, as approved by the Audit Committee of the Citigroup Board of Directors. Citi’s Chief Risk Officer and Chief Financial Officer review the adequacy of the credit loss reserves each quarter with risk management and finance representatives for each applicable business area. Applicable business areas include those having classifiably managed portfolios, where internal credit risk ratings are assigned (primarily ICG) and delinquency managed portfolios (primarily GCB) or modified consumer loans, where concessions were granted due to the borrowers’ financial difficulties. The aforementioned representatives for these business areas present recommended reserve balances for their funded and unfunded lending portfolios along with supporting quantitative and qualitative data discussed below: Estimated credit losses for non-performing, non-homogeneous exposures within a business line’s classifiably managed portfolio and impaired smaller-balance homogeneous loans whose terms have been modified due to the borrowers’ financial difficulties, where it was determined that a concession was granted to the",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            },
+            {
+              "source_id": "S6",
+              "bank": "C",
+              "year": 2020,
+              "document": "C_2020_000083100121000042.html",
+              "accession_number": "0000831001-21-000042",
+              "official_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100121000042/c-20201231.htm",
+              "sha256": "635abb3d93685c2ae6769fec05453fca4f7c0eec6994ff136917eb9ab0f40273",
+              "doc_type": "10-K",
+              "chunk_id": 12062,
+              "excerpt": "tely granular level and on a pooled basis where financial assets share risk characteristics. At a minimum, reserves are calculated at a portfolio level (product and country). Where a financial asset does not share risk characteristics with any of the pools, it is evaluated for credit losses individually. Quantitative and Qualitative Components of the ACL The loss likelihood and severity models use both internal and external information and are sensitive to forecasts of different macroeconomic conditions. For the quantitative component, Citi uses a single forward-looking macroeconomic forecast, complemented by the qualitative component that reflects economic uncertainty due to a different possible more adverse scenario for estimating the ACL. Estimates of these ECLs are based upon (i) Citigroup’s internal system of credit risk ratings; (ii) historical default and loss data, including comprehensive internal history and rating agency information regarding default rates and internal data on the severity of losses in the event of default; and (iii) a R&S forecast of future macroeconomic conditions. ECL is determined primarily by utilizing models for the borrowers’ PD, LGD and EAD. Adjustments may be made to this data, including (i) statistically calculated estimates to cover the historical fluctuation of the default rates over the credit cycle, the historical variability of loss severity among defaulted loans and the degree to which there are large obligor concentrations in the global portfolio, and (ii) adjustments made for specifically known items, such as current environmental factors and credit trends. Any adjustments needed to the modeled expected losses in the",
+              "quarter": null,
+              "section": null,
+              "section_anchor": null
+            }
+          ],
+          "agent_trace": [
+            {
+              "agent": "PlannerAgent",
+              "status": "done"
+            },
+            {
+              "agent": "RetrievalAgent",
+              "status": "done",
+              "retrieved": 6
+            }
+          ],
+          "execution_mode": "documentary",
+          "warning": "Recherche documentaire sans LLM ni vérification d'affirmation ; les extraits peuvent être incomplets. La correspondance textuelle ne garantit pas leur pertinence sémantique.",
+          "llm_error": null,
+          "status": "documentary_retrieval",
+          "answer": "Passages documentaires récupérés, à examiner dans leur contexte :\n\n[SEC:S1] Citi’s credit risk management also includes processes and policies with respect to problem recognition, including “watch lists,” portfolio reviews, stress tests, updated risk ratings and classification triggers.\n\n[SEC:S2] Moreover, Citi has indemnification obligations in connection with various transactions that expose it to concentrations of risk, including credit risk from hedging or reinsurance arrangements related to those obligations (for additional information about these exposures, see Note 26 to the Consolidated Financial Statements).\n\n[SEC:S3] To manage concentration of risk within credit risk, Citi has in place a framework consisting of industry limits, an idiosyncratic framework consisting of single name concentrations for each business and across Citigroup and a specialized framework consisting of product limits.",
+          "claims": [],
+          "verification": {
+            "passed": null,
+            "reason": "NO_CLAIMS_TO_VERIFY"
+          }
+        },
+        "checks": {
+          "bank_match": true,
+          "year_match": true,
+          "document_identity_match": true,
+          "accession_match": true,
+          "sha256_match": true,
+          "provenance_match": true,
+          "passage_authentic": true,
+          "bank_period_match": true,
+          "passages": 6,
+          "source_ids_unique": true,
+          "citations": 3,
+          "resolved_references": 3,
+          "citation_resolution": true,
+          "citations_valid": 3,
+          "topic_hits": 3,
+          "topic_match": true,
+          "displayed_quotes_valid": 3,
+          "displayed_quotes_authentic": true,
+          "unmatched_quotes": 0,
+          "claims_aligned": true,
+          "documentary_pass": true
+        }
+      }
+    ],
+    "ms": 219.26,
+    "mode": "deterministic_and_extractive",
+    "protocol": "stage54-v4-final",
+    "case": 34,
+    "group": "mixed",
+    "question": "Compare total assets and credit risk of JPM and C in 2020",
+    "strategy": "assistant_documentary",
+    "sequence": 54,
+    "recorded_at_utc": "2026-12-16T20:59:44.541099+00:00",
+    "load_before": null
+  },
+  "digest": "833a5425aab5fd12d90ca3337e8f7f1578116ccaed26447a701591a57751d000"
+}

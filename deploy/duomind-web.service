@@ -1,0 +1,22 @@
+[Unit]
+Description=DuoMind Next.js
+After=duomind-api.service
+Wants=duomind-api.service
+
+[Service]
+User=duomind
+Group=duomind
+WorkingDirectory=/opt/duomind/frontend
+Environment=NODE_ENV=production NEXT_TELEMETRY_DISABLED=1
+ExecStart=/usr/local/bin/node node_modules/next/dist/bin/next start -H 127.0.0.1 -p 3000
+Restart=on-failure
+RestartSec=10
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+ReadWritePaths=/opt/duomind/frontend/.next
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target

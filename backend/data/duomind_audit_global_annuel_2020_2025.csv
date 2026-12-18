@@ -1,0 +1,289 @@
+﻿bank,year,period,metric,value,unit,status,quality,priority,utility,source,notes
+JPM,2020,FY,total_assets,3384.757,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000019617-23-000231,; SOURCE_A_VERIFIER
+JPM,2020,FY,total_liabilities,3105.403,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000019617-22-000272,; SOURCE_A_VERIFIER
+JPM,2020,FY,net_income,29.131,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000019617-23-000231,; SOURCE_A_VERIFIER
+JPM,2020,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,JPM_2020_000001961721000236.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+JPM,2020,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,JPM_2020_000001961721000236.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+JPM,2020,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,JPM_2020_000001961721000236.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+JPM,2020,FY,NIM,,,SOURCE_LOCALE_A_EXAMINER,,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,JPM_2020_000001961721000236.html,Valeur potentiellement publiée ; extraction et contrôles requis
+JPM,2020,FY,CET1,,,SOURCE_LOCALE_A_EXAMINER,,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,JPM_2020_000001961721000236.html,Valeur potentiellement publiée ; extraction et contrôles requis
+JPM,2021,FY,total_assets,3743.567,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000019617-24-000225,; SOURCE_A_VERIFIER
+JPM,2021,FY,total_liabilities,3449.44,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000019617-23-000231,; SOURCE_A_VERIFIER
+JPM,2021,FY,net_income,48.334,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000019617-24-000225,; SOURCE_A_VERIFIER
+JPM,2021,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,JPM_2021_000001961722000272.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+JPM,2021,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,JPM_2021_000001961722000272.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+JPM,2021,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,JPM_2021_000001961722000272.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+JPM,2021,FY,NIM,,,SOURCE_LOCALE_A_EXAMINER,,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,JPM_2021_000001961722000272.html,Valeur potentiellement publiée ; extraction et contrôles requis
+JPM,2021,FY,CET1,,,SOURCE_LOCALE_A_EXAMINER,,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,JPM_2021_000001961722000272.html,Valeur potentiellement publiée ; extraction et contrôles requis
+JPM,2022,FY,total_assets,3665.743,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000019617-25-000270,; SOURCE_A_VERIFIER
+JPM,2022,FY,total_liabilities,3373.411,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000019617-24-000225,; SOURCE_A_VERIFIER
+JPM,2022,FY,net_income,37.676,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000019617-25-000270,; SOURCE_A_VERIFIER
+JPM,2022,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,JPM_2022_000001961723000231.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+JPM,2022,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,JPM_2022_000001961723000231.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+JPM,2022,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,JPM_2022_000001961723000231.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+JPM,2022,FY,NIM,,,SOURCE_LOCALE_A_EXAMINER,,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,JPM_2022_000001961723000231.html,Valeur potentiellement publiée ; extraction et contrôles requis
+JPM,2022,FY,CET1,,,SOURCE_LOCALE_A_EXAMINER,,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,JPM_2022_000001961723000231.html,Valeur potentiellement publiée ; extraction et contrôles requis
+JPM,2023,FY,total_assets,3875.393,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0001628280-26-008131,; SOURCE_A_VERIFIER
+JPM,2023,FY,total_liabilities,3547.515,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000019617-25-000270,; SOURCE_A_VERIFIER
+JPM,2023,FY,net_income,49.552,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0001628280-26-008131,; SOURCE_A_VERIFIER
+JPM,2023,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,JPM_2023_000001961724000225.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+JPM,2023,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,JPM_2023_000001961724000225.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+JPM,2023,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,JPM_2023_000001961724000225.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+JPM,2023,FY,NIM,,,SOURCE_LOCALE_A_EXAMINER,,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,JPM_2023_000001961724000225.html,Valeur potentiellement publiée ; extraction et contrôles requis
+JPM,2023,FY,CET1,,,SOURCE_LOCALE_A_EXAMINER,,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,JPM_2023_000001961724000225.html,Valeur potentiellement publiée ; extraction et contrôles requis
+JPM,2024,FY,total_assets,4002.814,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0001628280-26-008131,; SOURCE_A_VERIFIER
+JPM,2024,FY,total_liabilities,3658.056,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0001628280-26-008131,; SOURCE_A_VERIFIER
+JPM,2024,FY,net_income,58.471,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0001628280-26-008131,; SOURCE_A_VERIFIER
+JPM,2024,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,JPM_2024_000001961725000270.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+JPM,2024,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,JPM_2024_000001961725000270.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+JPM,2024,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,JPM_2024_000001961725000270.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+JPM,2024,FY,NIM,2.63,%,PRESENT_REFERENCE_MANUELLE,METHODE_A_CONFIRMER,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,regulatory_metrics.py,Référence existante ; vérifier extraction/table/approche avant extension
+JPM,2024,FY,CET1,15.7,%,PRESENT_REFERENCE_MANUELLE,METHODE_A_CONFIRMER,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,regulatory_metrics.py,Référence existante ; vérifier extraction/table/approche avant extension
+JPM,2025,FY,total_assets,4424.9,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0001628280-26-008131,; SOURCE_A_VERIFIER
+JPM,2025,FY,total_liabilities,4062.462,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0001628280-26-008131,; SOURCE_A_VERIFIER
+JPM,2025,FY,net_income,57.048,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0001628280-26-008131,; SOURCE_A_VERIFIER
+JPM,2025,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,JPM_2025_000162828026008131.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+JPM,2025,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,JPM_2025_000162828026008131.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+JPM,2025,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,JPM_2025_000162828026008131.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+JPM,2025,FY,NIM,2.5,%,PRESENT_REFERENCE_MANUELLE,METHODE_A_CONFIRMER,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,regulatory_metrics.py,Référence existante ; vérifier extraction/table/approche avant extension
+JPM,2025,FY,CET1,14.6,%,PRESENT_REFERENCE_MANUELLE,METHODE_A_CONFIRMER,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,regulatory_metrics.py,Référence existante ; vérifier extraction/table/approche avant extension
+BAC,2020,FY,total_assets,2819.627,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000070858-22-000062,; SOURCE_A_VERIFIER
+BAC,2020,FY,total_liabilities,2546.703,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000070858-22-000062,; SOURCE_A_VERIFIER
+BAC,2020,FY,net_income,17.894,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000070858-23-000092,; SOURCE_A_VERIFIER
+BAC,2020,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,BAC_2020_000007085821000023.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+BAC,2020,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,BAC_2020_000007085821000023.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+BAC,2020,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,BAC_2020_000007085821000023.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+BAC,2020,FY,NIM,,,SOURCE_LOCALE_A_EXAMINER,,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,BAC_2020_000007085821000023.html,Valeur potentiellement publiée ; extraction et contrôles requis
+BAC,2020,FY,CET1,,,SOURCE_LOCALE_A_EXAMINER,,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,BAC_2020_000007085821000023.html,Valeur potentiellement publiée ; extraction et contrôles requis
+BAC,2021,FY,total_assets,3169.495,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000070858-23-000092,; SOURCE_A_VERIFIER
+BAC,2021,FY,total_liabilities,2899.429,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000070858-23-000092,; SOURCE_A_VERIFIER
+BAC,2021,FY,net_income,31.978,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000070858-24-000122,; SOURCE_A_VERIFIER
+BAC,2021,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,BAC_2021_000007085822000062.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+BAC,2021,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,BAC_2021_000007085822000062.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+BAC,2021,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,BAC_2021_000007085822000062.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+BAC,2021,FY,NIM,,,SOURCE_LOCALE_A_EXAMINER,,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,BAC_2021_000007085822000062.html,Valeur potentiellement publiée ; extraction et contrôles requis
+BAC,2021,FY,CET1,,,SOURCE_LOCALE_A_EXAMINER,,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,BAC_2021_000007085822000062.html,Valeur potentiellement publiée ; extraction et contrôles requis
+BAC,2022,FY,total_assets,3051.375,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000070858-24-000122,; SOURCE_A_VERIFIER
+BAC,2022,FY,total_liabilities,2778.178,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000070858-24-000122,; SOURCE_A_VERIFIER
+BAC,2022,FY,net_income,27.528,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000070858-25-000139,; SOURCE_A_VERIFIER
+BAC,2022,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,BAC_2022_000007085823000092.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+BAC,2022,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,BAC_2022_000007085823000092.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+BAC,2022,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,BAC_2022_000007085823000092.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+BAC,2022,FY,NIM,,,SOURCE_LOCALE_A_EXAMINER,,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,BAC_2022_000007085823000092.html,Valeur potentiellement publiée ; extraction et contrôles requis
+BAC,2022,FY,CET1,,,SOURCE_LOCALE_A_EXAMINER,,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,BAC_2022_000007085823000092.html,Valeur potentiellement publiée ; extraction et contrôles requis
+BAC,2023,FY,total_assets,3180.151,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000070858-25-000139,; SOURCE_A_VERIFIER
+BAC,2023,FY,total_liabilities,2888.505,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000070858-25-000139,; SOURCE_A_VERIFIER
+BAC,2023,FY,net_income,26.305,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000070858-26-000157,; SOURCE_A_VERIFIER
+BAC,2023,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,BAC_2023_000007085824000122.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+BAC,2023,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,BAC_2023_000007085824000122.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+BAC,2023,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,BAC_2023_000007085824000122.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+BAC,2023,FY,NIM,,,SOURCE_LOCALE_A_EXAMINER,,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,BAC_2023_000007085824000122.html,Valeur potentiellement publiée ; extraction et contrôles requis
+BAC,2023,FY,CET1,,,SOURCE_LOCALE_A_EXAMINER,,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,BAC_2023_000007085824000122.html,Valeur potentiellement publiée ; extraction et contrôles requis
+BAC,2024,FY,total_assets,3261.299,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000070858-26-000157,; SOURCE_A_VERIFIER
+BAC,2024,FY,total_liabilities,2967.336,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000070858-26-000157,; SOURCE_A_VERIFIER
+BAC,2024,FY,net_income,26.973,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000070858-26-000157,; SOURCE_A_VERIFIER
+BAC,2024,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,BAC_2024_000007085825000139.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+BAC,2024,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,BAC_2024_000007085825000139.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+BAC,2024,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,BAC_2024_000007085825000139.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+BAC,2024,FY,NIM,1.95,%,PRESENT_REFERENCE_MANUELLE,METHODE_A_CONFIRMER,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,regulatory_metrics.py,Référence existante ; vérifier extraction/table/approche avant extension
+BAC,2024,FY,CET1,11.9,%,PRESENT_REFERENCE_MANUELLE,METHODE_A_CONFIRMER,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,regulatory_metrics.py,Référence existante ; vérifier extraction/table/approche avant extension
+BAC,2025,FY,total_assets,3411.738,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000070858-26-000157,; SOURCE_A_VERIFIER
+BAC,2025,FY,total_liabilities,3108.495,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000070858-26-000157,; SOURCE_A_VERIFIER
+BAC,2025,FY,net_income,30.509,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000070858-26-000157,; SOURCE_A_VERIFIER
+BAC,2025,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,BAC_2025_000007085826000157.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+BAC,2025,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,BAC_2025_000007085826000157.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+BAC,2025,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,BAC_2025_000007085826000157.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+BAC,2025,FY,NIM,2.01,%,PRESENT_REFERENCE_MANUELLE,METHODE_A_CONFIRMER,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,regulatory_metrics.py,Référence existante ; vérifier extraction/table/approche avant extension
+BAC,2025,FY,CET1,11.4,%,PRESENT_REFERENCE_MANUELLE,METHODE_A_CONFIRMER,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,regulatory_metrics.py,Référence existante ; vérifier extraction/table/approche avant extension
+WFC,2020,FY,total_assets,1952.911,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000072971-22-000096,; SOURCE_A_VERIFIER
+WFC,2020,FY,total_liabilities,1767.199,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000072971-22-000096,; SOURCE_A_VERIFIER
+WFC,2020,FY,net_income,3.377,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000072971-23-000071,; SOURCE_A_VERIFIER
+WFC,2020,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,WFC_2020_exhibit13.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+WFC,2020,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,WFC_2020_exhibit13.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+WFC,2020,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,WFC_2020_exhibit13.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+WFC,2020,FY,NIM,2.27,%,PRESENT_PILOTE,REVIEW_REQUIRED,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,WFC_2020_exhibit13.html,Conserver les réserves ; ne jamais présenter comme certifié
+WFC,2020,FY,CET1,11.59,%,PRESENT_PILOTE,REVIEW_APPROACH_NOT_PROVEN,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,WFC_2020_exhibit13.html,Conserver les réserves ; ne jamais présenter comme certifié
+WFC,2021,FY,total_assets,1948.068,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000072971-23-000071,; SOURCE_A_VERIFIER
+WFC,2021,FY,total_liabilities,1757.958,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000072971-23-000071,; SOURCE_A_VERIFIER
+WFC,2021,FY,net_income,22.109,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000072971-24-000064,; SOURCE_A_VERIFIER
+WFC,2021,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,WFC_2021_exhibit13.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+WFC,2021,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,WFC_2021_exhibit13.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+WFC,2021,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,WFC_2021_exhibit13.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+WFC,2021,FY,NIM,2.05,%,PRESENT_PILOTE,CROSS_CHECKED_TWO_FILINGS,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,WFC_2021_exhibit13.html,Conserver les réserves ; ne jamais présenter comme certifié
+WFC,2021,FY,CET1,11.35,%,PRESENT_PILOTE,CROSS_CHECKED_TWO_FILINGS,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,WFC_2021_exhibit13.html,Conserver les réserves ; ne jamais présenter comme certifié
+WFC,2022,FY,total_assets,1881.02,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000072971-24-000064,; SOURCE_A_VERIFIER
+WFC,2022,FY,total_liabilities,1698.807,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000072971-24-000064,; SOURCE_A_VERIFIER
+WFC,2022,FY,net_income,13.677,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000072971-25-000066,; SOURCE_A_VERIFIER
+WFC,2022,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,WFC_2022_exhibit13.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+WFC,2022,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,WFC_2022_exhibit13.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+WFC,2022,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,WFC_2022_exhibit13.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+WFC,2022,FY,NIM,2.63,%,PRESENT_PILOTE,CROSS_CHECKED_TWO_FILINGS,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,WFC_2022_exhibit13.html,Conserver les réserves ; ne jamais présenter comme certifié
+WFC,2022,FY,CET1,10.60,%,PRESENT_PILOTE,CROSS_CHECKED_TWO_FILINGS,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,WFC_2022_exhibit13.html,Conserver les réserves ; ne jamais présenter comme certifié
+WFC,2023,FY,total_assets,1932.468,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000072971-25-000066,; SOURCE_A_VERIFIER
+WFC,2023,FY,total_liabilities,1745.025,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000072971-25-000066,; SOURCE_A_VERIFIER
+WFC,2023,FY,net_income,19.142,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000072971-26-000133,; SOURCE_A_VERIFIER
+WFC,2023,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,WFC_2023_exhibit13.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+WFC,2023,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,WFC_2023_exhibit13.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+WFC,2023,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,WFC_2023_exhibit13.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+WFC,2023,FY,NIM,3.06,%,PRESENT_PILOTE,CROSS_CHECKED_TWO_FILINGS,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,WFC_2023_exhibit13.html,Conserver les réserves ; ne jamais présenter comme certifié
+WFC,2023,FY,CET1,11.43,%,PRESENT_PILOTE,CROSS_CHECKED_TWO_FILINGS,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,WFC_2023_exhibit13.html,Conserver les réserves ; ne jamais présenter comme certifié
+WFC,2024,FY,total_assets,1929.845,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000072971-26-000133,; SOURCE_A_VERIFIER
+WFC,2024,FY,total_liabilities,1748.779,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000072971-26-000133,; SOURCE_A_VERIFIER
+WFC,2024,FY,net_income,19.722,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000072971-26-000133,; SOURCE_A_VERIFIER
+WFC,2024,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,WFC_2024_exhibit13.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+WFC,2024,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,WFC_2024_exhibit13.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+WFC,2024,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,WFC_2024_exhibit13.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+WFC,2024,FY,NIM,2.73,%,PRESENT_PILOTE,CROSS_CHECKED_TWO_FILINGS,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,WFC_2024_exhibit13.html,Conserver les réserves ; ne jamais présenter comme certifié
+WFC,2024,FY,CET1,11.07,%,PRESENT_PILOTE,CROSS_CHECKED_TWO_FILINGS,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,WFC_2024_exhibit13.html,Conserver les réserves ; ne jamais présenter comme certifié
+WFC,2025,FY,total_assets,2148.631,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000072971-26-000133,; SOURCE_A_VERIFIER
+WFC,2025,FY,total_liabilities,1965.593,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000072971-26-000133,; SOURCE_A_VERIFIER
+WFC,2025,FY,net_income,21.338,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000072971-26-000133,; SOURCE_A_VERIFIER
+WFC,2025,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,WFC_2025_exhibit13.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+WFC,2025,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,WFC_2025_exhibit13.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+WFC,2025,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,WFC_2025_exhibit13.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+WFC,2025,FY,NIM,2.64,%,PRESENT_PILOTE,PROVISIONAL_ONE_FILING,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,WFC_2025_exhibit13.html,Conserver les réserves ; ne jamais présenter comme certifié
+WFC,2025,FY,CET1,10.61,%,PRESENT_PILOTE,PROVISIONAL_ONE_FILING,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,WFC_2025_exhibit13.html,Conserver les réserves ; ne jamais présenter comme certifié
+C,2020,FY,total_assets,2260.0,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000831001-23-000037,; SOURCE_A_VERIFIER
+C,2020,FY,total_liabilities,2059.89,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000831001-22-000036,; SOURCE_A_VERIFIER
+C,2020,FY,net_income,11.047,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000831001-23-000037,; SOURCE_A_VERIFIER
+C,2020,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,C_2020_000083100121000042.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+C,2020,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,C_2020_000083100121000042.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+C,2020,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,C_2020_000083100121000042.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+C,2020,FY,NIM,2.16,%,PRESENT_PILOTE,REVIEW_REQUIRED,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,C_2020_000083100121000042.html,Conserver les réserves ; ne jamais présenter comme certifié
+C,2020,FY,CET1,12.06,%,PRESENT_PILOTE,REVIEW_REQUIRED,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,C_2020_000083100121000042.html,Conserver les réserves ; ne jamais présenter comme certifié
+C,2021,FY,total_assets,2291.0,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000831001-24-000033,; SOURCE_A_VERIFIER
+C,2021,FY,total_liabilities,2088.741,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000831001-23-000037,; SOURCE_A_VERIFIER
+C,2021,FY,net_income,21.952,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000831001-24-000033,; SOURCE_A_VERIFIER
+C,2021,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,C_2021_000083100122000036.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+C,2021,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,C_2021_000083100122000036.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+C,2021,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,C_2021_000083100122000036.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+C,2021,FY,NIM,1.99,%,PRESENT_PILOTE,CROSS_CHECKED_TWO_FILINGS,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,C_2021_000083100122000036.html,Conserver les réserves ; ne jamais présenter comme certifié
+C,2021,FY,CET1,12.25,%,PRESENT_PILOTE,CROSS_CHECKED_TWO_FILINGS,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,C_2021_000083100122000036.html,Conserver les réserves ; ne jamais présenter comme certifié
+C,2022,FY,total_assets,2417.0,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000831001-25-000067,; SOURCE_A_VERIFIER
+C,2022,FY,total_liabilities,2214.838,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000831001-24-000033,; SOURCE_A_VERIFIER
+C,2022,FY,net_income,14.845,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000831001-25-000067,; SOURCE_A_VERIFIER
+C,2022,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,C_2022_000083100123000037.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+C,2022,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,C_2022_000083100123000037.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+C,2022,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,C_2022_000083100123000037.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+C,2022,FY,NIM,2.25,%,PRESENT_PILOTE,CROSS_CHECKED_TWO_FILINGS,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,C_2022_000083100123000037.html,Conserver les réserves ; ne jamais présenter comme certifié
+C,2022,FY,CET1,13.03,%,PRESENT_PILOTE,CROSS_CHECKED_TWO_FILINGS,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,C_2022_000083100123000037.html,Conserver les réserves ; ne jamais présenter comme certifié
+C,2023,FY,total_assets,2412.0,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000831001-26-000011,; SOURCE_A_VERIFIER
+C,2023,FY,total_liabilities,2205.583,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000831001-25-000067,; SOURCE_A_VERIFIER
+C,2023,FY,net_income,9.228,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000831001-26-000011,; SOURCE_A_VERIFIER
+C,2023,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,C_2023_000083100124000033.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+C,2023,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,C_2023_000083100124000033.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+C,2023,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,C_2023_000083100124000033.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+C,2023,FY,NIM,2.46,%,PRESENT_PILOTE,CROSS_CHECKED_TWO_FILINGS,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,C_2023_000083100124000033.html,Conserver les réserves ; ne jamais présenter comme certifié
+C,2023,FY,CET1,13.37,%,PRESENT_PILOTE,CROSS_CHECKED_TWO_FILINGS,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,C_2023_000083100124000033.html,Conserver les réserves ; ne jamais présenter comme certifié
+C,2024,FY,total_assets,2352.945,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000831001-26-000011,; SOURCE_A_VERIFIER
+C,2024,FY,total_liabilities,2143.579,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000831001-26-000011,; SOURCE_A_VERIFIER
+C,2024,FY,net_income,12.682,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000831001-26-000011,; SOURCE_A_VERIFIER
+C,2024,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,C_2024_000083100125000067.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+C,2024,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,C_2024_000083100125000067.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+C,2024,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,C_2024_000083100125000067.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+C,2024,FY,NIM,2.40,%,PRESENT_PILOTE,CROSS_CHECKED_TWO_FILINGS,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,C_2024_000083100125000067.html,Conserver les réserves ; ne jamais présenter comme certifié
+C,2024,FY,CET1,13.63,%,PRESENT_PILOTE,CROSS_CHECKED_TWO_FILINGS,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,C_2024_000083100125000067.html,Conserver les réserves ; ne jamais présenter comme certifié
+C,2025,FY,total_assets,2657.202,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000831001-26-000011,; SOURCE_A_VERIFIER
+C,2025,FY,total_liabilities,2443.38,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000831001-26-000011,; SOURCE_A_VERIFIER
+C,2025,FY,net_income,14.306,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000831001-26-000011,; SOURCE_A_VERIFIER
+C,2025,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,C_2025_000083100126000011.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+C,2025,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,C_2025_000083100126000011.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+C,2025,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,C_2025_000083100126000011.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+C,2025,FY,NIM,2.47,%,PRESENT_PILOTE,PROVISIONAL_ONE_FILING,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,C_2025_000083100126000011.html,Conserver les réserves ; ne jamais présenter comme certifié
+C,2025,FY,CET1,13.18,%,PRESENT_PILOTE,PROVISIONAL_ONE_FILING,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,C_2025_000083100126000011.html,Conserver les réserves ; ne jamais présenter comme certifié
+GS,2020,FY,total_assets,1163.028,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0001193125-22-052682,; SOURCE_A_VERIFIER
+GS,2020,FY,total_liabilities,1067.096,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0001193125-22-052682,; SOURCE_A_VERIFIER
+GS,2020,FY,net_income,9.459,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000886982-23-000003,; SOURCE_A_VERIFIER
+GS,2020,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,GS_2020_000119312521049380.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+GS,2020,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,GS_2020_000119312521049380.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+GS,2020,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,GS_2020_000119312521049380.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+GS,2020,FY,NIM,,,DEFINITION_A_ETUDIER,,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,GS_2020_000119312521049380.html,Chercher le yield NIM effectivement publié ; spread/margin ne sont pas automatiquement équivalents
+GS,2020,FY,CET1,,,SOURCE_LOCALE_A_EXAMINER,,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,GS_2020_000119312521049380.html,Valeur potentiellement publiée ; extraction et contrôles requis
+GS,2021,FY,total_assets,1463.988,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000886982-23-000003,; SOURCE_A_VERIFIER
+GS,2021,FY,total_liabilities,1354.062,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000886982-23-000003,; SOURCE_A_VERIFIER
+GS,2021,FY,net_income,21.635,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000886982-24-000006,; SOURCE_A_VERIFIER
+GS,2021,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,GS_2021_000119312522052682.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+GS,2021,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,GS_2021_000119312522052682.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+GS,2021,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,GS_2021_000119312522052682.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+GS,2021,FY,NIM,,,DEFINITION_A_ETUDIER,,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,GS_2021_000119312522052682.html,Chercher le yield NIM effectivement publié ; spread/margin ne sont pas automatiquement équivalents
+GS,2021,FY,CET1,,,SOURCE_LOCALE_A_EXAMINER,,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,GS_2021_000119312522052682.html,Valeur potentiellement publiée ; extraction et contrôles requis
+GS,2022,FY,total_assets,1441.799,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000886982-24-000006,; SOURCE_A_VERIFIER
+GS,2022,FY,total_liabilities,1324.61,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000886982-24-000006,; SOURCE_A_VERIFIER
+GS,2022,FY,net_income,11.261,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000886982-25-000005,; SOURCE_A_VERIFIER
+GS,2022,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,GS_2022_000088698223000003.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+GS,2022,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,GS_2022_000088698223000003.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+GS,2022,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,GS_2022_000088698223000003.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+GS,2022,FY,NIM,,,DEFINITION_A_ETUDIER,,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,GS_2022_000088698223000003.html,Chercher le yield NIM effectivement publié ; spread/margin ne sont pas automatiquement équivalents
+GS,2022,FY,CET1,,,SOURCE_LOCALE_A_EXAMINER,,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,GS_2022_000088698223000003.html,Valeur potentiellement publiée ; extraction et contrôles requis
+GS,2023,FY,total_assets,1641.594,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000886982-25-000005,; SOURCE_A_VERIFIER
+GS,2023,FY,total_liabilities,1524.689,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000886982-25-000005,; SOURCE_A_VERIFIER
+GS,2023,FY,net_income,8.516,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000886982-26-000091,; SOURCE_A_VERIFIER
+GS,2023,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,GS_2023_000088698224000006.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+GS,2023,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,GS_2023_000088698224000006.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+GS,2023,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,GS_2023_000088698224000006.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+GS,2023,FY,NIM,,,DEFINITION_A_ETUDIER,,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,GS_2023_000088698224000006.html,Chercher le yield NIM effectivement publié ; spread/margin ne sont pas automatiquement équivalents
+GS,2023,FY,CET1,,,SOURCE_LOCALE_A_EXAMINER,,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,GS_2023_000088698224000006.html,Valeur potentiellement publiée ; extraction et contrôles requis
+GS,2024,FY,total_assets,1675.972,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000886982-26-000091,; SOURCE_A_VERIFIER
+GS,2024,FY,total_liabilities,1553.976,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000886982-26-000091,; SOURCE_A_VERIFIER
+GS,2024,FY,net_income,14.276,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000886982-26-000091,; SOURCE_A_VERIFIER
+GS,2024,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,GS_2024_000088698225000005.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+GS,2024,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,GS_2024_000088698225000005.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+GS,2024,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,GS_2024_000088698225000005.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+GS,2024,FY,NIM,,,DEFINITION_A_ETUDIER,,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,GS_2024_000088698225000005.html,Chercher le yield NIM effectivement publié ; spread/margin ne sont pas automatiquement équivalents
+GS,2024,FY,CET1,,,SOURCE_LOCALE_A_EXAMINER,,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,GS_2024_000088698225000005.html,Valeur potentiellement publiée ; extraction et contrôles requis
+GS,2025,FY,total_assets,1809.32,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000886982-26-000091,; SOURCE_A_VERIFIER
+GS,2025,FY,total_liabilities,1684.348,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000886982-26-000091,; SOURCE_A_VERIFIER
+GS,2025,FY,net_income,17.176,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000886982-26-000091,; SOURCE_A_VERIFIER
+GS,2025,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,GS_2025_000088698226000091.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+GS,2025,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,GS_2025_000088698226000091.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+GS,2025,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,GS_2025_000088698226000091.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+GS,2025,FY,NIM,,,DEFINITION_A_ETUDIER,,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,GS_2025_000088698226000091.html,Chercher le yield NIM effectivement publié ; spread/margin ne sont pas automatiquement équivalents
+GS,2025,FY,CET1,,,SOURCE_LOCALE_A_EXAMINER,,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,GS_2025_000088698226000091.html,Valeur potentiellement publiée ; extraction et contrôles requis
+MS,2020,FY,total_assets,1115.862,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000895421-22-000400,; SOURCE_A_VERIFIER
+MS,2020,FY,total_liabilities,1012.713,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000895421-22-000400,; SOURCE_A_VERIFIER
+MS,2020,FY,net_income,10.996,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000895421-23-000284,; SOURCE_A_VERIFIER
+MS,2020,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,MS_2020_000089542121000286.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+MS,2020,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,MS_2020_000089542121000286.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+MS,2020,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,MS_2020_000089542121000286.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+MS,2020,FY,NIM,,,DEFINITION_A_ETUDIER,,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,MS_2020_000089542121000286.html,Chercher le yield NIM effectivement publié ; spread/margin ne sont pas automatiquement équivalents
+MS,2020,FY,CET1,,,SOURCE_LOCALE_A_EXAMINER,,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,MS_2020_000089542121000286.html,Valeur potentiellement publiée ; extraction et contrôles requis
+MS,2021,FY,total_assets,1188.14,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000895421-23-000284,; SOURCE_A_VERIFIER
+MS,2021,FY,total_liabilities,1081.542,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000895421-23-000284,; SOURCE_A_VERIFIER
+MS,2021,FY,net_income,15.034,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000895421-24-000300,; SOURCE_A_VERIFIER
+MS,2021,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,MS_2021_000089542122000400.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+MS,2021,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,MS_2021_000089542122000400.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+MS,2021,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,MS_2021_000089542122000400.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+MS,2021,FY,NIM,,,DEFINITION_A_ETUDIER,,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,MS_2021_000089542122000400.html,Chercher le yield NIM effectivement publié ; spread/margin ne sont pas automatiquement équivalents
+MS,2021,FY,CET1,,,SOURCE_LOCALE_A_EXAMINER,,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,MS_2021_000089542122000400.html,Valeur potentiellement publiée ; extraction et contrôles requis
+MS,2022,FY,total_assets,1180.231,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000895421-24-000300,; SOURCE_A_VERIFIER
+MS,2022,FY,total_liabilities,1079.0,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000895421-24-000300,; SOURCE_A_VERIFIER
+MS,2022,FY,net_income,11.029,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000895421-25-000304,; SOURCE_A_VERIFIER
+MS,2022,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,MS_2022_000089542123000284.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+MS,2022,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,MS_2022_000089542123000284.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+MS,2022,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,MS_2022_000089542123000284.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+MS,2022,FY,NIM,,,DEFINITION_A_ETUDIER,,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,MS_2022_000089542123000284.html,Chercher le yield NIM effectivement publié ; spread/margin ne sont pas automatiquement équivalents
+MS,2022,FY,CET1,,,SOURCE_LOCALE_A_EXAMINER,,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,MS_2022_000089542123000284.html,Valeur potentiellement publiée ; extraction et contrôles requis
+MS,2023,FY,total_assets,1193.693,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000895421-25-000304,; SOURCE_A_VERIFIER
+MS,2023,FY,total_liabilities,1093.711,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000895421-25-000304,; SOURCE_A_VERIFIER
+MS,2023,FY,net_income,9.087,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000895421-26-000086,; SOURCE_A_VERIFIER
+MS,2023,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,MS_2023_000089542124000300.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+MS,2023,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,MS_2023_000089542124000300.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+MS,2023,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,MS_2023_000089542124000300.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+MS,2023,FY,NIM,,,DEFINITION_A_ETUDIER,,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,MS_2023_000089542124000300.html,Chercher le yield NIM effectivement publié ; spread/margin ne sont pas automatiquement équivalents
+MS,2023,FY,CET1,,,SOURCE_LOCALE_A_EXAMINER,,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,MS_2023_000089542124000300.html,Valeur potentiellement publiée ; extraction et contrôles requis
+MS,2024,FY,total_assets,1215.071,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000895421-26-000086,; SOURCE_A_VERIFIER
+MS,2024,FY,total_liabilities,1109.643,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000895421-26-000086,; SOURCE_A_VERIFIER
+MS,2024,FY,net_income,13.39,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000895421-26-000086,; SOURCE_A_VERIFIER
+MS,2024,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,MS_2024_000089542125000304.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+MS,2024,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,MS_2024_000089542125000304.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+MS,2024,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,MS_2024_000089542125000304.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+MS,2024,FY,NIM,,,DEFINITION_A_ETUDIER,,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,MS_2024_000089542125000304.html,Chercher le yield NIM effectivement publié ; spread/margin ne sont pas automatiquement équivalents
+MS,2024,FY,CET1,,,SOURCE_LOCALE_A_EXAMINER,,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,MS_2024_000089542125000304.html,Valeur potentiellement publiée ; extraction et contrôles requis
+MS,2025,FY,total_assets,1420.27,Md$,DISPONIBLE_API,,P1,Taille du bilan : contextualiser les autres indicateurs,0000895421-26-000086,; SOURCE_A_VERIFIER
+MS,2025,FY,total_liabilities,1307.618,Md$,DISPONIBLE_API,,P2,"Structure du bilan / financement, sans conclure seul sur le risque",0000895421-26-000086,; SOURCE_A_VERIFIER
+MS,2025,FY,net_income,16.861,Md$,DISPONIBLE_API,,P1,Rentabilité absolue et évolution historique,0000895421-26-000086,; SOURCE_A_VERIFIER
+MS,2025,FY,roa,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux actifs ; formule / périodes à auditer,MS_2025_000089542126000086.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+MS,2025,FY,roe,,,API_AVANCEE_A_AUDITER,,P1,Rentabilité rapportée aux fonds propres ; formule / périodes à auditer,MS_2025_000089542126000086.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+MS,2025,FY,nii,,,API_AVANCEE_A_AUDITER,,P2,Revenu net d'intérêts ; ne pas confondre avec NIM,MS_2025_000089542126000086.html,ROA/ROE/NII visibles dans le dashboard ; vérifier l'API avancée et les formules
+MS,2025,FY,NIM,,,DEFINITION_A_ETUDIER,,P1,Marge d'intermédiation ; vérifier la définition et la comparabilité,MS_2025_000089542126000086.html,Chercher le yield NIM effectivement publié ; spread/margin ne sont pas automatiquement équivalents
+MS,2025,FY,CET1,,,SOURCE_LOCALE_A_EXAMINER,,P1,Solvabilité réglementaire : groupe consolidé / approche Standardized,MS_2025_000089542126000086.html,Valeur potentiellement publiée ; extraction et contrôles requis

@@ -1,0 +1,91 @@
+{
+  "generated_at_utc": "2026-11-19T12:14:39.888260+00:00",
+  "method": "SEC submissions API; original 10-K; reportDate -> fiscal year",
+  "filings": [
+    {
+      "ticker": "JPM",
+      "company": "JPMORGAN CHASE & CO",
+      "cik": 19617,
+      "fiscal_year": 2020,
+      "status": "found",
+      "form": "10-K",
+      "filing_date": "2021-02-23",
+      "period_end": "2020-12-31",
+      "accession_number": "0000019617-21-000236",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961721000236/jpm-20201231.htm",
+      "source_api": "https://data.sec.gov/submissions/CIK0000019617.json",
+      "matching_filings": 1
+    },
+    {
+      "ticker": "JPM",
+      "company": "JPMORGAN CHASE & CO",
+      "cik": 19617,
+      "fiscal_year": 2021,
+      "status": "found",
+      "form": "10-K",
+      "filing_date": "2022-02-22",
+      "period_end": "2021-12-31",
+      "accession_number": "0000019617-22-000272",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961722000272/jpm-20211231.htm",
+      "source_api": "https://data.sec.gov/submissions/CIK0000019617.json",
+      "matching_filings": 1
+    },
+    {
+      "ticker": "JPM",
+      "company": "JPMORGAN CHASE & CO",
+      "cik": 19617,
+      "fiscal_year": 2022,
+      "status": "found",
+      "form": "10-K",
+      "filing_date": "2023-02-21",
+      "period_end": "2022-12-31",
+      "accession_number": "0000019617-23-000231",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961723000231/jpm-20221231.htm",
+      "source_api": "https://data.sec.gov/submissions/CIK0000019617.json",
+      "matching_filings": 1
+    },
+    {
+      "ticker": "JPM",
+      "company": "JPMORGAN CHASE & CO",
+      "cik": 19617,
+      "fiscal_year": 2023,
+      "status": "found",
+      "form": "10-K",
+      "filing_date": "2024-02-16",
+      "period_end": "2023-12-31",
+      "accession_number": "0000019617-24-000225",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961724000225/jpm-20231231.htm",
+      "source_api": "https://data.sec.gov/submissions/CIK0000019617.json",
+      "matching_filings": 1
+    },
+    {
+      "ticker": "JPM",
+      "company": "JPMORGAN CHASE & CO",
+      "cik": 19617,
+      "fiscal_year": 2024,
+      "status": "found",
+      "form": "10-K",
+      "filing_date": "2025-02-14",
+      "period_end": "2024-12-31",
+      "accession_number": "0000019617-25-000270",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961725000270/jpm-20241231.htm",
+      "source_api": "https://data.sec.gov/submissions/CIK0000019617.json",
+      "matching_filings": 1
+    },
+    {
+      "ticker": "JPM",
+      "company": "JPMORGAN CHASE & CO",
+      "cik": 19617,
+      "fiscal_year": 2025,
+      "status": "found",
+      "form": "10-K",
+      "filing_date": "2026-02-13",
+      "period_end": "2025-12-31",
+      "accession_number": "0001628280-26-008131",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+      "source_api": "https://data.sec.gov/submissions/CIK0000019617.json",
+      "matching_filings": 1
+    }
+  ],
+  "errors": []
+}

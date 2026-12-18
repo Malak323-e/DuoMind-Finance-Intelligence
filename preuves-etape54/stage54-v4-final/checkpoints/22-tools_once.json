@@ -1,0 +1,217 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "plan": {
+      "task": "SEC_DOCUMENT_RESEARCH",
+      "bank": "BAC",
+      "year": 2024,
+      "requires_sources": true,
+      "allow_estimates": false,
+      "rank_complete_passages": true
+    },
+    "sources": [
+      {
+        "source_id": "S1",
+        "bank": "BAC",
+        "year": 2024,
+        "document": "BAC_2024_000007085825000139.html",
+        "accession_number": "0000070858-25-000139",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000139/bac-20241231.htm",
+        "sha256": "877139afcf546ba36f10b441336e1a457fc81a389cd46eeb78674f1c51197629",
+        "doc_type": "10-K",
+        "chunk_id": 7323,
+        "excerpt": "ility to monitor liquidity requirements, maximizes access to funding sources, minimizes borrowing costs and facilitates timely responses to liquidity events. We provide centralized funding and liquidity management through a variety of activities, including monitoring of 53 Bank of America established limits and liquidity risk appetites, reviews of liquidity risk management controls and production, and reviews of regulatory and internally defined liquidity risk metrics. In addition, GRM provides oversight of centralized liquidity and funding management as well as oversight of liquidity management across FLUs and legal entities. GRM oversees the liquidity risk management governance structure, establishes liquidity risk policies, reports and monitors liquidity risk limits and provides review and challenge of the Corporation's liquidity risk management processes. The Board, its risk committee and various management committees oversee the Corporation’s liquidity activities and risk governance. The Board and/or ERC approve our liquidity risk policy, Financial Contingency and Recovery Plan and liquidity risk appetite limits. Management committees responsible for liquidity governance include the Corporation’s Management Risk Committee, Asset and Liability Governance Committee, Liquidity Risk Committee and Asset and Liability Management Investment Committee. For more information, see Managing Risk on page 45. Under this governance framework, we developed certain funding and liquidity risk management practices which include: maintaining liquidity at Bank of America Corporation (Parent) and selected subsidiaries, including our bank subsidiaries and other regulated entities;",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S2",
+        "bank": "BAC",
+        "year": 2024,
+        "document": "BAC_2024_000007085825000139.html",
+        "accession_number": "0000070858-25-000139",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000139/bac-20241231.htm",
+        "sha256": "877139afcf546ba36f10b441336e1a457fc81a389cd46eeb78674f1c51197629",
+        "doc_type": "10-K",
+        "chunk_id": 7322,
+        "excerpt": "t. The entities are also registered as swap dealers with the CFTC and met applicable capital requirements at December 31, 2024. Liquidity Risk Funding and Liquidity Risk Management Our primary liquidity risk management objective is to meet expected or unexpected cash flow and collateral requirements, including payments under long-term debt agreements, commitments to extend credit and customer deposit withdrawals, while continuing to support our businesses and customers under a range of economic conditions. To achieve that objective, we analyze and monitor our liquidity risk under expected and stressed conditions, maintain liquidity and access to diverse funding sources, including our stable deposit base, and seek to align liquidity-related incentives and risks. These liquidity risk management practices have allowed us to effectively manage market fluctuations from the elevated interest rate environment, inflationary pressures and changes in the macroeconomic environment. We define liquidity as readily available assets, limited to cash and high-quality, liquid, unencumbered securities that we can use to meet our contractual and contingent financial obligations as they arise. We manage our liquidity position through line-of-business and ALM activities, as well as through our legal entity funding strategy, on both a forward and current (including intraday) basis under both expected and stressed conditions. We believe that a centralized approach to funding and liquidity management enhances our ability to monitor liquidity requirements, maximizes access to funding sources, minimizes borrowing costs and facilitates timely responses to liquidity events. We provide centralized",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      },
+      {
+        "source_id": "S3",
+        "bank": "BAC",
+        "year": 2024,
+        "document": "BAC_2024_000007085825000139.html",
+        "accession_number": "0000070858-25-000139",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000139/bac-20241231.htm",
+        "sha256": "877139afcf546ba36f10b441336e1a457fc81a389cd46eeb78674f1c51197629",
+        "doc_type": "10-K",
+        "chunk_id": 7183,
+        "excerpt": ", outstanding loans or afford new products. This could also cause insurability risk and/or increased insurance costs to clients. Economic weaknesses, particularly from increases in inflation or sustained elevated inflation, adverse business conditions, market disruptions, adverse economic or market events, rising interest or capitalization rates, declining asset prices, greater volatility in areas where we have concentrated credit risk or deterioration in real estate values or household incomes may cause us to experience higher credit losses in our portfolios or write down the value of certain assets. We could also experience continued and long-term negative impacts to our commercial credit exposure and an increase in credit losses within those industries that may be permanently impacted by a change in consumer preferences or other industry disruptions. We also enter into transactions with sovereign nations, U.S. states and municipalities. Uncertain economic or political conditions or policies, such as economic sanctions or increased tariffs, disruptions to capital markets, currency fluctuations, changes in commodity prices and social instability, could adversely impact the operating budgets or credit ratings of government entities and expose us to credit and liquidity risk. Liquidity disruptions in the financial markets may result in our inability to sell, syndicate or realize the value of our positions, increasing concentrations, which could increase RWA and the credit and market risk associated with our positions, and increase operational and litigation costs. We may be adversely affected by weaknesses in the U.S. housing market. During 2024, the U.S. housing market",
+        "quarter": null,
+        "section": null,
+        "section_anchor": null
+      }
+    ],
+    "agent_trace": [
+      {
+        "agent": "PlannerAgent",
+        "status": "done"
+      },
+      {
+        "agent": "RetrievalAgent",
+        "status": "done",
+        "retrieved": 3
+      },
+      {
+        "agent": "CitationSelector",
+        "status": "candidates_ready",
+        "candidate_count": 7
+      },
+      {
+        "agent": "AnalystAgent",
+        "status": "done",
+        "attempt": 1
+      },
+      {
+        "agent": "VerificationAgent",
+        "status": "passed",
+        "attempt": 1,
+        "reason": "EVIDENCE_CHECKS_PASSED",
+        "rejected_claims": []
+      },
+      {
+        "agent": "CitationDisplayGuard",
+        "status": "passed",
+        "attempt": 1,
+        "discarded": 0,
+        "rejected_claims": []
+      }
+    ],
+    "execution_mode": "agentic",
+    "warning": "Extraits sélectionnés par le modèle et vérifiés textuellement ; leur pertinence et leur interprétation ne sont pas certifiées.",
+    "llm_error": null,
+    "citation_method": "indexed_sentence_ids",
+    "status": "generated_grounded_checks_passed",
+    "answer": "Extrait SEC : « We provide centralized funding and liquidity management through a variety of activities, including monitoring of 53 Bank of America established limits and liquidity risk appetites, reviews of liquidity risk management controls and production, and reviews of regulatory and internally defined liquidity risk metrics. » [SEC:S1]\nExtrait SEC : « Liquidity Risk Funding and Liquidity Risk Management Our primary liquidity risk management objective is to meet expected or unexpected cash flow and collateral requirements, including payments under long-term debt agreements, commitments to extend credit and customer deposit withdrawals, while continuing to support our businesses and customers under a range of economic conditions. » [SEC:S2]",
+    "verification": {
+      "passed": true,
+      "valid_claims": 2,
+      "rejected_claims": [],
+      "partial": false,
+      "reason": "EVIDENCE_CHECKS_PASSED",
+      "warning": "Citations et chiffres contrôlés textuellement ; pas de validation sémantique ou financière indépendante."
+    },
+    "claims": [
+      {
+        "text": "We provide centralized funding and liquidity management through a variety of activities, including monitoring of 53 Bank of America established limits and liquidity risk appetites, reviews of liquidity risk management controls and production, and reviews of regulatory and internally defined liquidity risk metrics.",
+        "evidence_quote": "We provide centralized funding and liquidity management through a variety of activities, including monitoring of 53 Bank of America established limits and liquidity risk appetites, reviews of liquidity risk management controls and production, and reviews of regulatory and internally defined liquidity risk metrics.",
+        "source_id": "S1",
+        "quote_start": 158,
+        "quote_end": 473,
+        "sentence_id": "S1-P1",
+        "document_fiscal_year": 2024
+      },
+      {
+        "text": "Liquidity Risk Funding and Liquidity Risk Management Our primary liquidity risk management objective is to meet expected or unexpected cash flow and collateral requirements, including payments under long-term debt agreements, commitments to extend credit and customer deposit withdrawals, while continuing to support our businesses and customers under a range of economic conditions.",
+        "evidence_quote": "Liquidity Risk Funding and Liquidity Risk Management Our primary liquidity risk management objective is to meet expected or unexpected cash flow and collateral requirements, including payments under long-term debt agreements, commitments to extend credit and customer deposit withdrawals, while continuing to support our businesses and customers under a range of economic conditions.",
+        "source_id": "S2",
+        "quote_start": 128,
+        "quote_end": 511,
+        "sentence_id": "S2-P1",
+        "document_fiscal_year": 2024
+      }
+    ],
+    "protocol": "stage54-v4-final",
+    "case": 22,
+    "strategy": "tools_once",
+    "question": "What does BAC report about liquidity risk in 2024?",
+    "recorded_at_utc": "2026-12-16T20:59:36.159171+00:00",
+    "bank": "BAC",
+    "year": 2024,
+    "topic": "liquidity risk",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "timeout_s": 18.0,
+    "attempts_allowed": 1,
+    "source_sha256": "66732195a91bf9dc8d2e2e89ea1308891f69a2dd423fda383c60deada4937656",
+    "ms": 289.21,
+    "calls": [
+      {
+        "request_sha256": "6cd9053dd04a8c95d25529a2c0439d2fa88df752ec851b5eae3960b8e8dac733",
+        "options": {
+          "temperature": 0,
+          "num_predict": 200,
+          "num_ctx": 8192
+        },
+        "candidate_ids": [
+          "S1-P2",
+          "S1-P1",
+          "S2-P2",
+          "S1-P3",
+          "S2-P3",
+          "S2-P1",
+          "S3-P1"
+        ],
+        "ms": 277.05,
+        "selected_ids": [
+          "S1-P1",
+          "S2-P1"
+        ]
+      }
+    ],
+    "model_calls": 1,
+    "verified_citations": true,
+    "selection_exact": true,
+    "fallback": false,
+    "checks": {
+      "bank_match": true,
+      "year_match": true,
+      "document_identity_match": true,
+      "accession_match": true,
+      "sha256_match": true,
+      "provenance_match": true,
+      "passage_authentic": true,
+      "bank_period_match": true,
+      "passages": 3,
+      "source_ids_unique": true,
+      "citations": 2,
+      "resolved_references": 2,
+      "citation_resolution": true,
+      "citations_valid": 2,
+      "topic_hits": 2,
+      "topic_match": true,
+      "displayed_quotes_valid": 2,
+      "displayed_quotes_authentic": true,
+      "unmatched_quotes": 0,
+      "claims_aligned": true,
+      "documentary_pass": true
+    },
+    "partial": false,
+    "success": true,
+    "revisions": 0,
+    "corrected": null,
+    "rejections": [],
+    "failed_attempts": 0,
+    "tool_calls": 1,
+    "mode": "llm_sentence_selection",
+    "group": "documentary",
+    "sequence": 26,
+    "load_before": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 8192,
+      "size_vram": 3118863482
+    },
+    "load_after": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 8192,
+      "size_vram": 3118863482
+    }
+  },
+  "digest": "f5c2935936bcd0353bf08f462c74d81d17b797b0568d04dd8bb48446b7fa2186"
+}

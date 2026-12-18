@@ -1,0 +1,36 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "answer": "I don't have any information about JPM's 2025 credit risk report. My training data only goes up to 2023, and I don't have the ability to predict the future or access information that has not been publicly released.\n\nHowever, I can suggest some possible sources where you may be able to find information about JPM's credit risk report for 2025:\n\n1. JPMorgan Chase's official website: You can check JPMorgan Chase's investor relations website for any press releases or reports that may be available for 2025.\n2. Financial news websites: Websites",
+    "model": "llama3.2:3b",
+    "status": "unverified",
+    "tool_calls": 0,
+    "model_calls": 1,
+    "verified_citations": null,
+    "corrected": null,
+    "ms": 7194.56,
+    "mode": "free_generation_unverified",
+    "success": null,
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "protocol": "stage54-v4-final",
+    "case": 21,
+    "group": "documentary",
+    "question": "What does JPM report about credit risk in 2025?",
+    "strategy": "llm_only",
+    "sequence": 71,
+    "recorded_at_utc": "2026-12-16T20:59:52.271370+00:00",
+    "load_before": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 8192,
+      "size_vram": 3118863482
+    },
+    "load_after": {
+      "resident": true,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "context_length": 4096,
+      "size_vram": 2561000078
+    }
+  },
+  "digest": "fa02830229b8067e67b46d7cfe8669e83783a47b3e6ab8a019fed60b8b973c79"
+}

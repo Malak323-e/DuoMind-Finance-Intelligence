@@ -1,0 +1,155 @@
+{
+  "signature": "80aac7a382bb2f3b768513525b75730cc2b449421ca19e8f2134976b8b1851ec",
+  "row": {
+    "status": "completed",
+    "trace": [
+      {
+        "tool": "analyst",
+        "status": "completed",
+        "elapsed_ms": 371
+      }
+    ],
+    "plan": {
+      "clarification": null,
+      "method": "routage déterministe par règles",
+      "banks": [
+        "BAC",
+        "MS"
+      ],
+      "intent": "quantitative",
+      "quarters": [],
+      "overview": false,
+      "comparison": true,
+      "resolved_question": "Compare total liabilities of BAC and MS in 2020",
+      "years": [
+        2020
+      ],
+      "metrics": [
+        "total_liabilities"
+      ],
+      "topics": [],
+      "steps": [
+        {
+          "tool": "analyst",
+          "arguments": {
+            "question": "Compare total liabilities of BAC and MS in 2020",
+            "bank": null,
+            "year": null
+          }
+        }
+      ]
+    },
+    "tool_calls": 1,
+    "model_calls": 0,
+    "reference": [
+      {
+        "bank": "BAC",
+        "year": 2020,
+        "metric": "total_liabilities",
+        "usd": "2546703000000",
+        "fact": "id3VybDovL2RvY3MudjEvZG9jOmE5ZGVjZGZhNTUxMzQyZmVhNzEzNTg2NGE1MTVhN2M0L3NlYzphOWRlY2RmYTU1MTM0MmZlYTcxMzU4NjRhNTE1YTdjNF8yODYvZnJhZzpiNmFlZDliMmEwMWE0MzE1YmEzMmJjYThiYjM3MDIxZS90YWJsZTo5NTNkMzcyZTdkYTM0MmZjYTc5ZjI4ZDNkODQ3MmY1MS90YWJsZXJhbmdlOjk1M2QzNzJlN2RhMzQyZmNhNzlmMjhkM2Q4NDcyZjUxXzQyLTItMS0xLTA_9fb5d7ff-4aa3-4b44-b3b6-0674157183f7",
+        "context_id": "id26d31c826324409a9070cb416e3eb54_I20201231",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "id3VybDovL2RvY3MudjEvZG9jOmE5ZGVjZGZhNTUxMzQyZmVhNzEzNTg2NGE1MTVhN2M0L3NlYzphOWRlY2RmYTU1MTM0MmZlYTcxMzU4NjRhNTE1YTdjNF8yODYvZnJhZzpiNmFlZDliMmEwMWE0MzE1YmEzMmJjYThiYjM3MDIxZS90YWJsZTo5NTNkMzcyZTdkYTM0MmZjYTc5ZjI4ZDNkODQ3MmY1MS90YWJsZXJhbmdlOjk1M2QzNzJlN2RhMzQyZmNhNzlmMjhkM2Q4NDcyZjUxXzQyLTItMS0xLTA_9fb5d7ff-4aa3-4b44-b3b6-0674157183f7",
+            "context_id": "id26d31c826324409a9070cb416e3eb54_I20201231",
+            "decimals": "-6"
+          }
+        ],
+        "document": "BAC_2020_000007085821000023.html",
+        "sha256": "3c406c5ff63b096616b4950f9cb1fad669699021772132985052e8001faac3f5"
+      },
+      {
+        "bank": "MS",
+        "year": 2020,
+        "metric": "total_liabilities",
+        "usd": "1012713000000",
+        "fact": "id3VybDovL2RvY3MudjEvZG9jOjM0MDliOTMyYzRlNzQ0MGI5NDRjM2EzOWQ0NWE1NjdkL3NlYzozNDA5YjkzMmM0ZTc0NDBiOTQ0YzNhMzlkNDVhNTY3ZF8xMDkvZnJhZzowZDU2ODg5OWZkYmU0ZDE4OWQwMGIzN2MxZmNlMDkzYy90YWJsZToyZWJlOTM1MTM2YTY0MDQ1ODViZWQ1OTQ2ZDc4NWJkYS90YWJsZXJhbmdlOjJlYmU5MzUxMzZhNjQwNDU4NWJlZDU5NDZkNzg1YmRhXzI3LTEtMS0xLTA_ad44fd45-0d46-425c-821a-3cbbcc9d8d08",
+        "context_id": "ia7a818788a74457cb5549b0b4b78d3c8_I20201231",
+        "decimals": "-6",
+        "equivalent_locators": [
+          {
+            "fact_id": "id3VybDovL2RvY3MudjEvZG9jOjM0MDliOTMyYzRlNzQ0MGI5NDRjM2EzOWQ0NWE1NjdkL3NlYzozNDA5YjkzMmM0ZTc0NDBiOTQ0YzNhMzlkNDVhNTY3ZF8xMDkvZnJhZzowZDU2ODg5OWZkYmU0ZDE4OWQwMGIzN2MxZmNlMDkzYy90YWJsZToyZWJlOTM1MTM2YTY0MDQ1ODViZWQ1OTQ2ZDc4NWJkYS90YWJsZXJhbmdlOjJlYmU5MzUxMzZhNjQwNDU4NWJlZDU5NDZkNzg1YmRhXzI3LTEtMS0xLTA_ad44fd45-0d46-425c-821a-3cbbcc9d8d08",
+            "context_id": "ia7a818788a74457cb5549b0b4b78d3c8_I20201231",
+            "decimals": "-6"
+          }
+        ],
+        "document": "MS_2020_000089542121000286.html",
+        "sha256": "e18255a88973a2317dee6893aaaed8d0fecac7ab132362bd4296669a6f8e7835"
+      }
+    ],
+    "numeric_observed": [
+      {
+        "id": "E1",
+        "ticker": "BAC",
+        "metric": "total_liabilities",
+        "metric_label": "Total des passifs",
+        "period": "FY2020",
+        "period_start": null,
+        "period_end": "2020-12-31",
+        "value": "2546703000000",
+        "display": "2 546,70 Md$",
+        "display_exact": "2 546 703 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Liabilities",
+        "document": "BAC_2020_000007085821000023.html",
+        "doc_type": "10-K",
+        "accession_number": "0000070858-21-000023",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085821000023/bac-20201231.htm",
+        "sha256": "3c406c5ff63b096616b4950f9cb1fad669699021772132985052e8001faac3f5",
+        "fact_id": "id3VybDovL2RvY3MudjEvZG9jOmE5ZGVjZGZhNTUxMzQyZmVhNzEzNTg2NGE1MTVhN2M0L3NlYzphOWRlY2RmYTU1MTM0MmZlYTcxMzU4NjRhNTE1YTdjNF8yODYvZnJhZzpiNmFlZDliMmEwMWE0MzE1YmEzMmJjYThiYjM3MDIxZS90YWJsZTo5NTNkMzcyZTdkYTM0MmZjYTc5ZjI4ZDNkODQ3MmY1MS90YWJsZXJhbmdlOjk1M2QzNzJlN2RhMzQyZmNhNzlmMjhkM2Q4NDcyZjUxXzQyLTItMS0xLTA_9fb5d7ff-4aa3-4b44-b3b6-0674157183f7",
+        "context_id": "id26d31c826324409a9070cb416e3eb54_I20201231",
+        "decimals": "-6",
+        "form": "10-K"
+      },
+      {
+        "id": "E2",
+        "ticker": "MS",
+        "metric": "total_liabilities",
+        "metric_label": "Total des passifs",
+        "period": "FY2020",
+        "period_start": null,
+        "period_end": "2020-12-31",
+        "value": "1012713000000",
+        "display": "1 012,71 Md$",
+        "display_exact": "1 012 713 M$",
+        "unit": "USD",
+        "method": "reported_xbrl",
+        "confidence": "reported",
+        "warnings": [],
+        "concept": "us-gaap:Liabilities",
+        "document": "MS_2020_000089542121000286.html",
+        "doc_type": "10-K",
+        "accession_number": "0000895421-21-000286",
+        "official_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542121000286/ms-20201231.htm",
+        "sha256": "e18255a88973a2317dee6893aaaed8d0fecac7ab132362bd4296669a6f8e7835",
+        "fact_id": "id3VybDovL2RvY3MudjEvZG9jOjM0MDliOTMyYzRlNzQ0MGI5NDRjM2EzOWQ0NWE1NjdkL3NlYzozNDA5YjkzMmM0ZTc0NDBiOTQ0YzNhMzlkNDVhNTY3ZF8xMDkvZnJhZzowZDU2ODg5OWZkYmU0ZDE4OWQwMGIzN2MxZmNlMDkzYy90YWJsZToyZWJlOTM1MTM2YTY0MDQ1ODViZWQ1OTQ2ZDc4NWJkYS90YWJsZXJhbmdlOjJlYmU5MzUxMzZhNjQwNDU4NWJlZDU5NDZkNzg1YmRhXzI3LTEtMS0xLTA_ad44fd45-0d46-425c-821a-3cbbcc9d8d08",
+        "context_id": "ia7a818788a74457cb5549b0b4b78d3c8_I20201231",
+        "decimals": "-6",
+        "form": "10-K"
+      }
+    ],
+    "numeric_hits": 2,
+    "numeric_provenance_hits": 2,
+    "numeric_total": 2,
+    "bank_period_match": true,
+    "success": true,
+    "topic_each_bank": null,
+    "research": [],
+    "ms": 394.88,
+    "mode": "deterministic_financial",
+    "protocol": "stage54-v4-final",
+    "case": 15,
+    "group": "comparison",
+    "question": "Compare total liabilities of BAC and MS in 2020",
+    "strategy": "assistant_documentary",
+    "sequence": 15,
+    "recorded_at_utc": "2026-12-16T20:59:28.218666+00:00",
+    "load_before": null
+  },
+  "digest": "a6e19b291a4a05477527857aa06ca1b95876681b4426a0672c939ba7d9482ac3"
+}
